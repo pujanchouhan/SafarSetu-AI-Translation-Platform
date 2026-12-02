@@ -1,0 +1,257 @@
+{
+  "language": "hi",
+  "architecture": "bahdanau",
+  "evaluated_at": "2026-12-02T18:10:05Z",
+  "dataset_dir": "C:\\Users\\pujan\\OneDrive\\Documents\\Desktop\\New folder\\safarsetu\\datasets\\finetune\\hi",
+  "base_checkpoint_dir": "C:\\Users\\pujan\\OneDrive\\Documents\\Desktop\\New folder\\safarsetu\\ml\\checkpoints\\hi\\bahdanau",
+  "finetuned_checkpoint_dir": "C:\\Users\\pujan\\OneDrive\\Documents\\Desktop\\New folder\\safarsetu\\ml\\checkpoints\\hi\\bahdanau_finetuned",
+  "passed_evaluation": true,
+  "gate_checks": {
+    "val_loss_improved": true,
+    "travel_bleu_improved": true,
+    "val_loss_delta": -0.1147,
+    "travel_bleu_delta": 0.95
+  },
+  "validation": {
+    "original": {
+      "val_loss": 5.3556,
+      "val_accuracy": 0.1939
+    },
+    "finetuned": {
+      "val_loss": 5.2409,
+      "val_accuracy": 0.2735
+    }
+  },
+  "travel_test": {
+    "test_path": "C:\\Users\\pujan\\OneDrive\\Documents\\Desktop\\New folder\\safarsetu\\datasets\\finetune\\hi\\test.csv",
+    "original": {
+      "samples": 191,
+      "corpus_bleu": 0.11,
+      "bleu_1": 13.13,
+      "bleu_2": 0.06,
+      "brevity_penalty": 0.6234,
+      "sacrebleu_signature": "BLEU = 0.11 13.1/0.1/0.0/0.0 (BP = 0.623 ratio = 0.679 hyp_len = 1005 ref_len = 1480)",
+      "oov_rate_percent": 11.2,
+      "valid_output_rate_percent": 98.95
+    },
+    "finetuned": {
+      "samples": 191,
+      "corpus_bleu": 1.06,
+      "bleu_1": 18.93,
+      "bleu_2": 3.37,
+      "brevity_penalty": 0.8169,
+      "sacrebleu_signature": "BLEU = 1.06 18.9/3.4/0.6/0.1 (BP = 0.817 ratio = 0.832 hyp_len = 1231 ref_len = 1480)",
+      "oov_rate_percent": 6.73,
+      "valid_output_rate_percent": 97.38
+    }
+  },
+  "processed_test": {
+    "test_path": "C:\\Users\\pujan\\OneDrive\\Documents\\Desktop\\New folder\\safarsetu\\datasets\\processed\\hi\\test.csv",
+    "original": {
+      "samples": 282,
+      "corpus_bleu": 0.12,
+      "bleu_1": 14.31,
+      "bleu_2": 0.14,
+      "brevity_penalty": 0.5775,
+      "sacrebleu_signature": "BLEU = 0.12 14.3/0.1/0.0/0.0 (BP = 0.577 ratio = 0.646 hyp_len = 1761 ref_len = 2728)",
+      "oov_rate_percent": 16.76,
+      "valid_output_rate_percent": 99.65
+    },
+    "finetuned": {
+      "samples": 282,
+      "corpus_bleu": 0.47,
+      "bleu_1": 13.83,
+      "bleu_2": 1.81,
+      "brevity_penalty": 0.8421,
+      "sacrebleu_signature": "BLEU = 0.47 13.8/1.8/0.1/0.0 (BP = 0.842 ratio = 0.853 hyp_len = 2328 ref_len = 2728)",
+      "oov_rate_percent": 10.94,
+      "valid_output_rate_percent": 98.23
+    }
+  },
+  "sample_translations": [
+    {
+      "category": "Railway Stations",
+      "english": "I lost my train ticket.",
+      "reference": "मेरा ट्रेन का टिकट खो गया है।",
+      "original_predicted": "क्या में के में है।",
+      "finetuned_predicted": "मुझे एक लिए बहुत नहीं है।",
+      "original_oov": "",
+      "finetuned_oov": ""
+    },
+    {
+      "category": "Restaurants",
+      "english": "Ganga is longest whereas Brahmaputra is the largest in terms of it's waterflow.",
+      "reference": "गंगा सबसे लंबी है जबकि ब्रह्मपुत्र अपने जलप्रवाह के कारण सबसे बड़ी है।",
+      "original_predicted": "क्या मुझे में के में के में है।",
+      "finetuned_predicted": "क्या आप के लिए पानी के लिए पानी में लिए है।",
+      "original_oov": "ganga, longest, whereas, brahmaputra, waterflow",
+      "finetuned_oov": "longest, whereas, waterflow"
+    },
+    {
+      "category": "General communication",
+      "english": "Please close the window.",
+      "reference": "कृपया खिड़की बंद कर दीजिए।",
+      "original_predicted": "क्या में के है।",
+      "finetuned_predicted": "कृपया मुझे एक दीजिए।",
+      "original_oov": "",
+      "finetuned_oov": ""
+    },
+    {
+      "category": "Police",
+      "english": "Here is my hotel address.",
+      "reference": "यह मेरे होटल का पता है।",
+      "original_predicted": "क्या में के में है।",
+      "finetuned_predicted": "क्या मुझे एक लिए बहुत है।",
+      "original_oov": "",
+      "finetuned_oov": ""
+    },
+    {
+      "category": "Hotels",
+      "english": "Is parking available near the hotel?",
+      "reference": "क्या होटल के पास पार्किंग उपलब्ध है?",
+      "original_predicted": "क्या मुझे में के है।",
+      "finetuned_predicted": "क्या आप पास कहाँ है?",
+      "original_oov": "",
+      "finetuned_oov": ""
+    },
+    {
+      "category": "Daily Communication",
+      "english": "Nice meeting you during this trip.",
+      "reference": "इस यात्रा के दौरान आपसे मिलकर अच्छा लगा।",
+      "original_predicted": "क्या मुझे में के है।",
+      "finetuned_predicted": "क्या, एक लिए नहीं है।",
+      "original_oov": "",
+      "finetuned_oov": ""
+    },
+    {
+      "category": "Medical",
+      "english": "Thank you doctor for your care.",
+      "reference": "डॉक्टर आपकी देखभाल के लिए धन्यवाद।",
+      "original_predicted": "क्या मुझे में के है।",
+      "finetuned_predicted": "मुझे एक लिए बहुत नहीं है।",
+      "original_oov": "",
+      "finetuned_oov": ""
+    },
+    {
+      "category": "Greetings",
+      "english": "Please come inside.",
+      "reference": "कृपया अंदर आइए।",
+      "original_predicted": "क्या में है।",
+      "finetuned_predicted": "कृपया मुझे।",
+      "original_oov": "",
+      "finetuned_oov": ""
+    },
+    {
+      "category": "Emergencies",
+      "english": "Someone stole my bag and wallet.",
+      "reference": "किसी ने मेरा बैग और बटुआ चुरा लिया है।",
+      "original_predicted": "क्या मुझे में के है।",
+      "finetuned_predicted": "मुझे एक लिए एक लिए में लिए चाहिए।",
+      "original_oov": "",
+      "finetuned_oov": ""
+    },
+    {
+      "category": "Transportation",
+      "english": "Stop the bus at the next stop.",
+      "reference": "अगले स्टॉप पर बस रोकिए।",
+      "original_predicted": "क्या मुझे में के में है।",
+      "finetuned_predicted": "क्या आप में लिए बहुत है।",
+      "original_oov": "",
+      "finetuned_oov": ""
+    },
+    {
+      "category": "Shopping",
+      "english": "This fabric is very soft.",
+      "reference": "यह कपड़ा बहुत मुलायम है।",
+      "original_predicted": "क्या में के में है।",
+      "finetuned_predicted": "क्या मुझे एक लिए बहुत है।",
+      "original_oov": "",
+      "finetuned_oov": ""
+    },
+    {
+      "category": "Directions",
+      "english": "Thus, he fought for the rights of the lower class.",
+      "reference": "इसलिए इन्होंने निचली जाति के लोगों के अधिकारों के लिए लड़ाई लड़ी।",
+      "original_predicted": "क्या मुझे में के में के में है।",
+      "finetuned_predicted": "हाँ, पुलिस के लिए के लिए में लिए में लिए चाहिए।",
+      "original_oov": "thus, fought, class",
+      "finetuned_oov": "thus"
+    },
+    {
+      "category": "Hospitals",
+      "english": "I am feeling dizzy and weak.",
+      "reference": "मुझे चक्कर आ रहे हैं और कमज़ोरी लग रही है।",
+      "original_predicted": "क्या मुझे में के है।",
+      "finetuned_predicted": "मुझे एक लिए एक लिए चाहिए।",
+      "original_oov": "feeling",
+      "finetuned_oov": ""
+    },
+    {
+      "category": "Food",
+      "english": "Please bring two plain dosas and sambar.",
+      "reference": "कृपया दो प्लेन डोसा और सांभर ले आइए।",
+      "original_predicted": "क्या मुझे में के में है।",
+      "finetuned_predicted": "कृपया मुझे एक लिए एक लिए दीजिए।",
+      "original_oov": "dosas, sambar",
+      "finetuned_oov": "dosas, sambar"
+    },
+    {
+      "category": "General communication",
+      "english": "It's not really the case.",
+      "reference": "ऐसी बात नहीं है।",
+      "original_predicted": "क्या में के में है।",
+      "finetuned_predicted": "मुझे एक लिए बहुत नहीं है।",
+      "original_oov": "",
+      "finetuned_oov": ""
+    },
+    {
+      "category": "Restaurants",
+      "english": "Please give me a fork.",
+      "reference": "कृपया मुझे एक काँटा दीजिए।",
+      "original_predicted": "क्या में के में है।",
+      "finetuned_predicted": "कृपया मुझे एक लिए दीजिए।",
+      "original_oov": "fork",
+      "finetuned_oov": "fork"
+    },
+    {
+      "category": "General communication",
+      "english": "No talking with other inmates.",
+      "reference": "अन्य कैदियों से बात नहीं करते।",
+      "original_predicted": "क्या में के में है।",
+      "finetuned_predicted": "मुझे एक लिए नहीं है।",
+      "original_oov": "",
+      "finetuned_oov": ""
+    },
+    {
+      "category": "Hotels",
+      "english": "Please change the bed sheets.",
+      "reference": "कृपया बिस्तर की चादर बदल दीजिए।",
+      "original_predicted": "क्या में के में है।",
+      "finetuned_predicted": "कृपया मुझे एक बहुत दीजिए।",
+      "original_oov": "",
+      "finetuned_oov": ""
+    },
+    {
+      "category": "Restaurants",
+      "english": "Is the kitchen still open?",
+      "reference": "क्या रसोई अभी भी खुली है?",
+      "original_predicted": "क्या में के में है।",
+      "finetuned_predicted": "क्या आप कहाँ है?",
+      "original_oov": "",
+      "finetuned_oov": ""
+    },
+    {
+      "category": "General communication",
+      "english": "People need not worry.",
+      "reference": "लोग किसी तरह की चिंता न करें।",
+      "original_predicted": "क्या में के है।",
+      "finetuned_predicted": "मुझे एक लिए नहीं है।",
+      "original_oov": "",
+      "finetuned_oov": ""
+    }
+  ],
+  "plots": {
+    "loss_curve_plot": "C:\\Users\\pujan\\OneDrive\\Documents\\Desktop\\New folder\\safarsetu\\ml\\checkpoints\\hi\\bahdanau_finetuned\\plots\\training_validation_loss.png",
+    "comparison_plot": "C:\\Users\\pujan\\OneDrive\\Documents\\Desktop\\New folder\\safarsetu\\ml\\checkpoints\\hi\\bahdanau_finetuned\\plots\\original_vs_finetuned_comparison.png"
+  }
+}

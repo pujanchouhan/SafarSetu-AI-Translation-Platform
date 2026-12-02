@@ -1,0 +1,27 @@
+{
+  "target_lang": "hi",
+  "architecture": "bahdanau",
+  "embedding_dim": 128,
+  "encoder_units": 192,
+  "decoder_units": 192,
+  "dropout_rate": 0.2,
+  "batch_size": 16,
+  "epochs": 50,
+  "learning_rate": 0.0007,
+  "early_stopping_patience": 10,
+  "max_source_len": 24,
+  "max_target_len": 28,
+  "min_word_freq": 1,
+  "seed": 42,
+  "src_vocab_size": 2904,
+  "tgt_vocab_size": 3235,
+  "src_seq_len": 24,
+  "tgt_seq_len": 27,
+  "init_mode": "warm_start_extend_vocab",
+  "dataset_dir": "C:\\Users\\pujan\\OneDrive\\Documents\\Desktop\\New folder\\safarsetu\\datasets\\finetune\\hi",
+  "weight_transfer": {
+    "transferred_src_embeddings": 2004,
+    "transferred_tgt_embeddings": 2302,
+    "transferred_vocab_logits": 2302
+  }
+}

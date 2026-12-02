@@ -1,0 +1,24 @@
+{
+  "language": "hi",
+  "language_name": "Hindi",
+  "total_verified_pairs": 2818,
+  "train_pairs": 2254,
+  "validation_pairs": 282,
+  "test_pairs": 282,
+  "categories": {
+    "General communication": 1793,
+    "Restaurants": 183,
+    "Greetings": 138,
+    "Transportation": 134,
+    "Directions": 129,
+    "Police": 119,
+    "Medical": 108,
+    "Hotels": 82,
+    "Shopping": 68,
+    "Emergencies": 64
+  },
+  "rejected_records": {
+    "duplicates_removed": 2
+  },
+  "unicode_normalization": "NFC"
+}

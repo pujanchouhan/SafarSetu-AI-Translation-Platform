@@ -1,0 +1,4 @@
+language,architecture,corpus_bleu,bleu_1,bleu_2,test_samples,best_train_loss,best_val_loss,epochs_completed,best_epoch,embedding_dim,encoder_units,decoder_units,batch_size,learning_rate,total_parameters,training_seconds
+hi,baseline,0.22,7.23,0.14,133,5.092,5.8784,16,4,128,192,192,32,0.0015,1488510,60.84
+hi,bahdanau,0.13,9.38,0.09,133,5.2081,5.8695,15,3,128,192,192,32,0.0015,2151870,98.03
+hi,luong,0.11,5.71,0.05,133,5.2123,6.0559,16,4,128,192,192,32,0.0015,1599294,73.82

@@ -1,0 +1,50 @@
+English,Target_Language,Category
+"Hello, how are you?","வணக்கம், நீங்கள் எப்படி இருக்கிறீர்கள்?",Greetings
+Good morning,காலை வணக்கம்,Greetings
+Thank you very much,மிக்க நன்றி,Greetings
+Please help me,தயவுசெய்து எனக்கு உதவுங்கள்,Greetings
+Excuse me,மன்னிக்கவும்,Greetings
+Do you speak English?,நீங்கள் ஆங்கிலம் பேசுவீர்களா?,Greetings
+I do not understand,எனக்குப் புரியவில்லை,Greetings
+Nice to meet you,உங்களைச் சந்தித்ததில் மகிழ்ச்சி,Greetings
+Where is the railway station?,ரயில் நிலையம் எங்கே உள்ளது?,Directions
+Where is the nearest hospital?,அருகிலுள்ள மருத்துவமனை எங்கே உள்ளது?,Directions
+Go straight ahead,நேராக முன்னால் செல்லுங்கள்,Directions
+Turn left at the next corner,அடுத்த முனையில் இடதுபுறம் திரும்பவும்,Directions
+Turn right here,இங்கே வலதுபுறம் திரும்பவும்,Directions
+How far is the airport?,விமான நிலையம் எவ்வளவு தூரத்தில் உள்ளது?,Directions
+"I am lost, please show me the way","நான் வழி தவறிவிட்டேன், தயவுசெய்து வழி காட்டுங்கள்",Directions
+Where is the bus stand?,பேருந்து நிலையம் எங்கே உள்ளது?,Transportation
+How much is the taxi fare?,டாக்ஸி கட்டணம் எவ்வளவு?,Transportation
+Please take me to this address,தயவுசெய்து என்னை இந்த முகவரிக்கு அழைத்துச் செல்லுங்கள்,Transportation
+When does the next train leave?,அடுத்த ரயில் எப்போது புறப்படும்?,Transportation
+Stop the vehicle here please,தயவுசெய்து வண்டியை இங்கே நிறுத்துங்கள்,Transportation
+"I missed my train, where is the ticket counter?","நான் ரயிலைத் தவறவிட்டேன், டிக்கெட் கவுண்டர் எங்கே?",Transportation
+I have a hotel reservation,எனக்கு ஹோட்டலில் முன்பதிவு உள்ளது,Hotels
+Do you have a room available tonight?,இன்று இரவு தங்குவதற்கு அறை உள்ளதா?,Hotels
+What is the price per night?,ஒரு இரவுக்குக் கட்டணம் எவ்வளவு?,Hotels
+I locked my key inside the room,என் சாவி அறைக்குள் சிக்கிவிட்டது,Hotels
+What is the Wi-Fi password?,வை-பை கடவுச்சொல் என்ன?,Hotels
+Please give me drinking water,தயவுசெய்து குடிநீர் கொடுங்கள்,Restaurants
+I am vegetarian,நான் சைவ உணவு சாப்பிடுபவன்,Restaurants
+Please make it less spicy,தயவுசெய்து காரம் குறைவாகச் செய்யுங்கள்,Restaurants
+Please bring the bill,தயவுசெய்து பில் கொண்டு வாருங்கள்,Restaurants
+I have a food allergy to nuts,எனக்கு கொட்டை வகைகளால் ஒவ்வாமை உள்ளது,Restaurants
+I need a doctor immediately,எனக்கு உடனடியாக மருத்துவர் தேவை,Medical
+Please take me to the hospital,தயவுசெய்து என்னை மருத்துவமனைக்கு அழைத்துச் செல்லுங்கள்,Medical
+I am having chest pain,எனக்கு நெஞ்சு வலி உள்ளது,Medical
+I am allergic to this medicine,எனக்கு இந்த மருந்தால் ஒவ்வாமை ஏற்படுகிறது,Medical
+Where is the nearest pharmacy?,அருகிலுள்ள மருந்தகம் எங்கே உள்ளது?,Medical
+I cannot breathe properly,என்னால் சரியாக மூச்சு விட முடியவில்லை,Medical
+Call an ambulance right now,உடனே ஆம்புலன்ஸை அழையுங்கள்,Emergencies
+Call the police,காவல்துறையை அழையுங்கள்,Emergencies
+Help! It is an emergency,உதவி! இது அவசர நிலை,Emergencies
+Someone stole my bag and passport,யாரோ என் பை மற்றும் பாஸ்போர்ட்டை திருடிவிட்டார்கள்,Emergencies
+Where is the nearest police station?,அருகிலுள்ள காவல் நிலையம் எங்கே உள்ளது?,Emergencies
+There has been a road accident,இங்கே சாலை விபத்து நடந்துள்ளது,Emergencies
+"My friend is missing, please help us find them","என் நண்பரைக் காணவில்லை, கண்டுபிடிக்க உதவுங்கள்",Emergencies
+Please let me use your phone to call my family,என் குடும்பத்தை அழைக்க உங்கள் தொலைபேசியை தர முடியுமா?,Emergencies
+How much does this cost?,இதன் விலை என்ன?,Shopping
+Do you accept digital payment or UPI?,நீங்கள் டிஜிட்டல் பணம் அல்லது யூபிஐ ஏற்கிறீர்களா?,Shopping
+Where is the nearest ATM?,அருகிலுள்ள ஏடிஎம் எங்கே உள்ளது?,Shopping
+Can you reduce the price a little?,விலையைக் கொஞ்சம் குறைக்க முடியுமா?,Shopping

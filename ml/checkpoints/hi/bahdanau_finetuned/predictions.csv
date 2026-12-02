@@ -1,0 +1,192 @@
+English,Reference,Predicted,Category,OOV_Tokens,OOV_Count,Degenerate
+I lost my train ticket.,मेरा ट्रेन का टिकट खो गया है।,मुझे एक लिए बहुत नहीं है।,Railway Stations,,0,False
+Ganga is longest whereas Brahmaputra is the largest in terms of it's waterflow.,गंगा सबसे लंबी है जबकि ब्रह्मपुत्र अपने जलप्रवाह के कारण सबसे बड़ी है।,क्या आप के लिए पानी के लिए पानी में लिए है।,Restaurants,"longest, whereas, waterflow",3,False
+Please close the window.,कृपया खिड़की बंद कर दीजिए।,कृपया मुझे एक दीजिए।,General communication,,0,False
+It's not really the case.,ऐसी बात नहीं है।,मुझे एक लिए बहुत नहीं है।,General communication,,0,False
+Here is my hotel address.,यह मेरे होटल का पता है।,क्या मुझे एक लिए बहुत है।,Police,,0,False
+Is parking available near the hotel?,क्या होटल के पास पार्किंग उपलब्ध है?,क्या आप पास कहाँ है?,Hotels,,0,False
+Please give me a fork.,कृपया मुझे एक काँटा दीजिए।,कृपया मुझे एक लिए दीजिए।,Restaurants,fork,1,False
+No talking with other inmates.,अन्य कैदियों से बात नहीं करते।,मुझे एक लिए नहीं है।,General communication,,0,False
+Please change the bed sheets.,कृपया बिस्तर की चादर बदल दीजिए।,कृपया मुझे एक बहुत दीजिए।,Hotels,,0,False
+Is the kitchen still open?,क्या रसोई अभी भी खुली है?,क्या आप कहाँ है?,Restaurants,,0,False
+People need not worry.,लोग किसी तरह की चिंता न करें।,मुझे एक लिए नहीं है।,General communication,,0,False
+Nice meeting you during this trip.,इस यात्रा के दौरान आपसे मिलकर अच्छा लगा।,"क्या, एक लिए नहीं है।",Daily Communication,,0,False
+"I prefer non-vegetarian food, that's why.","मुझे माँसाहार ज़्यादा पसंद है, इसलिए।",मुझे एक मेरा लिए में लिए चाहिए।,Restaurants,non-vegetarian,1,False
+The Congress only bagged 52 seats.,ना सिर्फ कांग्रेस पार्टी 52 सीटों पर सिमट गई है.,"हाँ, एक लिए नहीं है।",Restaurants,,0,False
+Thank you doctor for your care.,डॉक्टर आपकी देखभाल के लिए धन्यवाद।,मुझे एक लिए बहुत नहीं है।,Medical,,0,False
+Somebody is following me.,कोई मेरा पीछा कर रहा है।,क्या मुझे बहुत है।,Police,,0,False
+I have a toothache.,मेरे दाँत में दर्द है।,मुझे एक लिए नहीं है।,Medical,,0,False
+Check out this video-,यह देखें वीडियो-,क्या!,General communication,,0,True
+I think Bollywood spoils us.,मुझे लगता है कि बॉलीवुड ने हमें बिगाड़कर रख दिया है।,मुझे एक लिए बहुत चाहिए।,General communication,spoils,1,False
+Call the police.,पुलिस को बुलाइए।,मुझे एक लिए नहीं।,Police,,0,False
+Where is the emergency ward?,आपातकालीन वार्ड कहाँ है?,क्या कहाँ है कहाँ है?,Medical,,0,False
+Please come inside.,कृपया अंदर आइए।,कृपया मुझे।,Greetings,,0,False
+Someone stole my bag and wallet.,किसी ने मेरा बैग और बटुआ चुरा लिया है।,मुझे एक लिए एक लिए में लिए चाहिए।,Emergencies,,0,False
+Stop the bus at the next stop.,अगले स्टॉप पर बस रोकिए।,क्या आप में लिए बहुत है।,Transportation,,0,False
+There is no water in the bathroom.,बाथरूम में पानी नहीं आ रहा है।,क्या आप में लिए कहाँ है?,Hotels,,0,False
+When does the next train leave?,अगली ट्रेन कब छूटेगी?,क्या आप कहाँ है?,Transportation,,0,False
+Me too.,मैं भी।,कृपया मुझे धन्यवाद।,General communication,,0,False
+Hence the confusion persists.,इसीलिए भ्रम की स्थिति बनी रहती है।,मुझे एक लिए नहीं है।,General communication,,0,False
+Please visit their website for details.,अधिक जानकारी के लिए उनकी वेबसाइट देख लेना प्लीज़।,कृपया मुझे एक लिए ले दीजिए।,General communication,,0,False
+that acts as a digital eye.,जो एक डिजिट्ल आँख का काम करता है।,मुझे एक लिए में लिए चाहिए।,General communication,"acts, eye",2,False
+He met with an accident last fortnight.,दो हफ़्ते पहले उसका एक्सीडेंट हो गया था।,मुझे अपने एक लिए में लिए चाहिए।,Emergencies,fortnight,1,False
+I have heard that this restaurant has very healthy food.,मैंने सुना है कि इस रेस्तराँ में बहुत हेल्दी खाना मिलता है।,"क्या, एक लिए एक लिए पानी में लिए चाहिए।",Medical,,0,False
+The couple has to fill an application form and submit it along with two photographs of their wedding ceremony and an invitation card for the same.,पति-पत्नी दोनों को एक आवेदन पत्र भरना पड़ता है और उनके विवाह समारोह की दो तस्वीरें तथा शादी का कार्ड जमा करना होता है।,"क्या, पुलिस के लिए पानी के लिए पानी में लिए के लिए भी में लिए भी चाहिए।",Transportation,"submit, photographs, wedding, invitation",4,False
+So what do you prefer?,सो क्या है पसंद?,क्या आप कहाँ है?,General communication,,0,False
+This fabric is very soft.,यह कपड़ा बहुत मुलायम है।,क्या मुझे एक लिए बहुत है।,Shopping,,0,False
+There is a fire in the building.,इमारत में आग लग गई है।,क्या आप कहाँ में लिए कहाँ है?,Emergencies,,0,False
+Can you keep my luggage after check-out?,क्या चेक-आउट के बाद आप मेरा सामान रख सकते हैं?,क्या आप यह लिए पास में लिए सकते है?,Hotels,,0,False
+I will forward your complaint to the supervisor immediately.,मैं आपकी शिकायत तुरंत ही सुपरवाइज़र को भेज देता हूँ।,मुझे एक पुलिस के लिए में लिए चाहिए।,Police,,0,False
+Excuse me,माफ़ कीजिए,क्या,Greetings,,0,False
+Thank you for guiding me today.,आज मेरा मार्गदर्शन करने के लिए धन्यवाद।,मुझे एक लिए बहुत नहीं है।,General communication,,0,False
+"Thus, he fought for the rights of the lower class.",इसलिए इन्होंने निचली जाति के लोगों के अधिकारों के लिए लड़ाई लड़ी।,"हाँ, पुलिस के लिए के लिए में लिए में लिए चाहिए।",Directions,thus,1,False
+Is this price fixed?,क्या यह दाम तय है?,क्या आप कहाँ है?,Shopping,,0,False
+Please make yourself comfortable.,आप आराम से बैठिए।,कृपया मुझे बहुत ले।,General communication,comfortable,1,False
+Still thousands of litre of water goes waste.,वहीं हजारों लीटर पानी बर्बाद हो रहा है।,"हाँ, पुलिस के लिए के लिए में लिए चाहिए।",Restaurants,,0,False
+What are the benefits?,क्या फ़ायदे हैं इसके?,क्या कहाँ है?,General communication,,0,False
+Why are they so important?,इनका इतना नाम क्यों है?,क्या आप कहाँ है?,General communication,,0,False
+Separate panel sought for Haryana gurdwaras,हरियाणा के लिए अलग गुरुद्वारा प्रबंधक कमेटी की मांग,"क्या, बहुत कहाँ है।",General communication,,0,False
+He was produced in court.,उसे कोर्ट में पेश कर दिया गया।,मुझे एक लिए नहीं में।,Police,,0,False
+I am lost please help me.,मैं रास्ता भटक गया हूँ कृपया मेरी मदद करें।,मुझे एक लिए बहुत नहीं है।,Directions,,0,False
+Alright! The Scheme's principal goal is to provide financial help to underprivileged and deserving students from minority populations.,ठीक है! इस योजना का मुख्य उद्देश्य है अल्पसंख्यक समुदायों के वंचित और काबिल छात्रों को आर्थिक सहायता देना।,"क्या, पुलिस के लिए पानी के लिए पानी में लिए भी के लिए भी में लिए चाहिए।",Directions,"scheme's, principal, goal, underprivileged, deserving, minority, populations",7,False
+"Shah challenges Rahul, Mamata on CAA","CAA पर शाह ने ममता और राहुल को दी चुनौती, बताएं कहां लिखा .","क्या, एक लिए में लिए है।",General communication,,0,False
+I will call you in the evening.,मैं आपको शाम को फ़ोन करूँगा।,मुझे एक लिए एक लिए चाहिए।,General communication,,0,False
+I need a doctor.,मुझे डॉक्टर की ज़रूरत है।,मुझे एक लिए नहीं है।,Medical,,0,False
+How long does it take to walk there?,वहाँ पैदल जाने में कितना समय लगता है?,क्या आप पास में लिए कहाँ है?,Directions,,0,False
+What is it about?,यह किस बारे में है?,क्या कहाँ है?,General communication,,0,False
+I am really excited about it.,मैं इसे लेकर बहुत एक्साइटेड हूँ।,मुझे एक लिए बहुत नहीं है।,General communication,,0,False
+How have you been doing?,कैसे हो?,क्या आप कहाँ है?,General communication,,0,False
+I will ask my brother and get the tickets for you soon.,मैं अपने भाई से पूछूँगी और जल्द ही तुम्हारे लिए टिकट ले लूँगी।,मुझे अपने एक लिए पानी में लिए भी लिए चाहिए।,Transportation,,0,False
+Please bring the bill.,कृपया बिल ले आइए।,कृपया मुझे एक दीजिए।,Restaurants,,0,False
+It is in front of the park.,यह पार्क के सामने है।,क्या आप में लिए कहाँ है?,Directions,,0,False
+That's a good news!,यह तो अच्छी खबर है!,क्या आप है।,General communication,,0,False
+Aren't you scared?,आपको डर नहीं लगता?,क्या आप?,Transportation,,0,False
+"Perhaps you're right, this method does help sometimes.","शायद तुम सही कह रहे हो, यह तरीका कभी-कभी मददगार साबित हो सकता है।","क्या, एक लिए के लिए में लिए में लिए है।",Directions,"perhaps, sometimes",2,False
+With flights..boom..you are there!,"फ़्लाइट से तो बस उड़े, और...लो..पहुँच गए!",मुझे एक पुलिस के लिए के लिए को लिए भी चाहिए।,Transportation,boom,1,False
+He assumed this pen name later.,बाद में उन्होने उस कलम का मान रखा।,मुझे एक लिए में लिए चाहिए।,General communication,,0,False
+I am feeling dizzy and weak.,मुझे चक्कर आ रहे हैं और कमज़ोरी लग रही है।,मुझे एक लिए एक लिए चाहिए।,Hospitals,,0,False
+Then policemen also started beating him.,पुलिसकर्मियों ने भी उन्हें पीटना शुरू कर दिया।,"हाँ, एक लिए में लिए चाहिए।",Police,,0,False
+So you can feel more relaxed.,तो तुम ज़्यादा रिलैक्स महसूस कर सकती हो।,क्या आप यह लिए बहुत है।,General communication,relaxed,1,False
+I don't get it?,मैं समझा नहीं?,क्या मुझे एक लिए नहीं है।,General communication,,0,False
+Tell me.,बोलो।,कृपया मुझे धन्यवाद।,General communication,,0,False
+The night curfews will still be on.,रात का कर्फ़्यू अब भी रहेगा।,"क्या, के लिए में लिए चाहिए।",Greetings,curfews,1,False
+Go straight for five hundred meters.,पाँच सौ मीटर सीधे जाइए।,मुझे एक लिए में लिए चाहिए।,Directions,,0,False
+This food is very delicious.,यह खाना बहुत स्वादिष्ट है।,क्या मुझे एक लिए बहुत है।,Restaurants,,0,False
+Their voices are not heard.,उनकी गुहार सुनी नहीं जा रही है.,मुझे एक लिए नहीं है।,General communication,,0,False
+Where should I sign?,मुझे कहाँ हस्ताक्षर करने चाहिए?,क्या आप कहाँ है?,General communication,,0,False
+Please make it less spicy,कृपया इसे कम तीखा बनाइए,कृपया मुझे बहुत दीजिए।,Restaurants,,0,False
+"No ma'am, that's not the case.","नहीं मैम, ऐसा नहीं है।",मुझे एक लिए एक लिए चाहिए।,General communication,,0,False
+It is created to protect the senior citizens from a financial impact of the market.,यह सीनियर सिटिज़न्स को मार्केट के वित्तीय प्रभाव से सुरक्षित रखने के लिए बनाई गई है।,"क्या, पुलिस के लिए पानी के लिए पानी में लिए है।",Restaurants,"protect, senior, citizens",3,False
+Thank you for your patience.,आपके धैर्य के लिए धन्यवाद।,मुझे एक लिए नहीं है।,General communication,,0,False
+Is the museum closed on Mondays?,क्या संग्रहालय सोमवार को बंद रहता है?,क्या आप कहाँ है?,Daily Communication,"closed, mondays",2,False
+Could you repeat that one more time?,क्या आप वह एक बार फिर दोहरा सकते हैं?,क्या आप यह लिए में लिए है?,Daily Communication,,0,False
+How may I help you?,मैं आपकी किस प्रकार सहायता कर सकती हूँ?,क्या आप पास कहाँ है?,General communication,,0,False
+Thank you for your help.,आपकी मदद के लिए धन्यवाद।,मुझे एक लिए बहुत कर है।,Greetings,,0,False
+Can I pay the premiums yearly?,क्या मैं प्रीमियम सालाना भर सकता हूँ?,क्या आप यह लिए कहाँ है?,General communication,"premiums, yearly",2,False
+There has been a road accident,यहाँ सड़क दुर्घटना हो गई है,क्या आप कहाँ है?,Emergencies,,0,False
+I want one sleeper class ticket.,मुझे स्लीपर क्लास का एक टिकट चाहिए।,मुझे एक लिए एक लिए चाहिए।,Railway Stations,,0,False
+I want a single room.,मुझे एक सिंगल कमरा चाहिए।,मुझे एक लिए बहुत चाहिए।,Hotels,,0,False
+Welcome to our city.,हमारे शहर में आपका स्वागत है।,मुझे एक लिए नहीं है।,Greetings,,0,False
+Category: Governorates of Lebanon,श्रेणीःलेबनान के प्रान्त,क्या!,General communication,,0,True
+Why are they doing this?,वे ऐसा क्यों कर रहे हैं?,क्या आप कहाँ है?,General communication,,0,False
+It is raining outside.,बाहर बारिश हो रही है।,क्या मुझे बहुत है।,Greetings,raining,1,False
+"My hand is swollen, it hurts.","मेरे हाथ में सूजन है, दर्द होता है।","क्या, एक लिए में लिए है।",General communication,hurts,1,False
+Where is a twenty four hour pharmacy?,चौबीस घंटे खुला दवाखाना कहाँ है?,सबसे नज़दीकी कहाँ कहाँ है?,Medical,,0,False
+They had been forgotten.,उन्हें याद आ गया।,मुझे एक लिए नहीं है।,General communication,,0,False
+I lost my identity card.,मेरा पहचान पत्र खो गया है।,मुझे एक लिए बहुत नहीं है।,Police,,0,False
+India is a democratic country.,भारत एक लोकतांत्रिक देश है।,क्या आप है?,General communication,,0,False
+There was ongoing recruitment back then.,"""""""वह बताते हैं, """"""""तब एक क़िस्म की भर्ती सी हो रही थी.""""""",मुझे एक लिए में लिए चाहिए।,General communication,,0,False
+Please take me to the airport.,कृपया मुझे हवाई अड्डे ले चलिए।,कृपया मुझे एक लिए दीजिए।,Transportation,,0,False
+The demands are:,क्या हैं मांग :-,क्या!,General communication,,0,True
+Do you have questions?,क्या तुम कुछ पूछना चाहते हो?,क्या आप कहाँ है?,General communication,,0,False
+Is the train on time?,क्या ट्रेन समय पर है?,क्या आप कहाँ है?,Transportation,,0,False
+That sun of righteousness is none other than Jesus Christ himself.,धर्म का वह सूर्य स्वयं यीशु मसीह के सिवाय कोई दूसरा नहीं है ।,"हाँ, पुलिस के लिए के लिए में लिए में लिए चाहिए।",Directions,"sun, righteousness, none, jesus, christ",5,False
+world sanskrit committee,लोकरंग सांस्कृतिक समिति,क्या!,General communication,,0,True
+I'll make a note of them.,मैं इन्हें ध्यान में रखूँगा।,मुझे एक लिए में लिए चाहिए।,General communication,,0,False
+What is it made of?,किस चीज़ से बनती है ये ?,क्या आप कहाँ है?,General communication,,0,False
+You mean Doctor Strange and the Multiverse of Madness?,तुम्हारा मतलब है डॉक्टर स्ट्रेंज और मल्टीवर्स ऑफ मैडनेस?,"क्या, आप के लिए के लिए में लिए कर है।",Medical,"strange, multiverse, madness",3,False
+Please bring the dessert menu.,कृपया मिठाई का मेन्यू ले आइए।,कृपया मुझे एक लिए दीजिए।,Restaurants,,0,False
+United Arab Emirates's home ground varies.,संयुक्त अरब अमीरात का घरेलु मैदान बदलता रहता है।,मुझे एक लिए में लिए चाहिए।,General communication,,0,False
+Can we walk from here to the temple?,क्या हम यहाँ से मंदिर तक पैदल जा सकते हैं?,क्या आप यह एक लिए पानी में लिए सकता है?,Directions,,0,False
+"Excuse me, this is my berth.","माफ़ कीजिए, यह मेरी बर्थ है।",मुझे एक लिए एक लिए नहीं है।,Railway Stations,berth,1,False
+How can this be accepted.,इसे कैसे स्वीकार किया जा सकता है.,क्या आप कहाँ है?,General communication,accepted,1,False
+I need fresh vegetables.,मुझे ताज़ी सब्ज़ियाँ चाहिए।,मुझे एक लिए नहीं है।,Shopping,,0,False
+Please bring two plain dosas and sambar.,कृपया दो प्लेन डोसा और सांभर ले आइए।,कृपया मुझे एक लिए एक लिए दीजिए।,Food,"dosas, sambar",2,False
+Especially the masses near the coasts.,ख़ासतौर पर तटों के पास रहने वाले लोग।,मुझे एक लिए में लिए चाहिए।,Directions,coasts,1,False
+What is the case?,फिर क्या है?,क्या कहाँ है?,General communication,,0,False
+My phone battery is dead.,मेरे फ़ोन की बैटरी खत्म हो गई है।,"क्या, एक लिए नहीं है।",Emergencies,,0,False
+Load FreeBSD kernel module (ELF).,स्वतंत्र बीएसडी कर्नल मॉड्यूल को लोड करें (ईएलएफ).,मुझे एक लिए में लिए चाहिए।,General communication,,0,False
+How often should I take this?,मुझे यह दवाई कितनी बार लेनी चाहिए?,क्या आप पास कहाँ है?,Medical,,0,False
+Stop the vehicle here please,कृपया गाड़ी यहीं रोकिए,मुझे एक बहुत नहीं है।,Transportation,,0,False
+Did the parade start?,परेड शुरू हो गई क्या?,क्या कहाँ है?,General communication,parade,1,False
+I am just looking around.,मैं बस देख रहा हूँ।,मुझे एक लिए बहुत नहीं है।,Shopping,,0,False
+What was India's first literary language?,भारत की पहली साहित्यिक भाषा कौन-सी थी?,क्या आप कहाँ है?,General communication,india's,1,False
+Which side is the city museum?,शहर का संग्रहालय किस तरफ़ है?,क्या नज़दीकी कहाँ है?,Directions,,0,False
+Thank you for calling.,कॉल करने के लिए धन्यवाद।,मुझे एक लिए नहीं है।,Greetings,,0,False
+I have a high fever.,मुझे तेज़ बुखार है।,मुझे एक लिए बहुत नहीं है।,Medical,,0,False
+"There are some agents who are selling the tickets in black, so you might have heard from them.","कुछ एजेंट हैं जो ब्लैक में टिकट बेच रहे हैं, तो हो सकता है कि तुमने उनसे सुना हो।","क्या, पुलिस के लिए पानी के लिए पानी में लिए के लिए भी में लिए भी है।",Transportation,"agents, selling",2,False
+"Hello sir, I am Adarsh's mother.","हैलो सर, मैं आदर्श की माँ हूँ।",मुझे एक लिए एक लिए नहीं है।,Greetings,"adarsh's, mother",2,False
+"Please be careful about this too, as when an Indian visa has been processed and approved, it will be sent directly to the email address given on the application.","प्लीज़ इसका भी ध्यान रखियेगा क्योंकि जब इंडियन वीज़ा प्रोसेस होकर स्वीकार हो जाता है, तो वह एप्लिकेशन पर दिए गए ईमेल पते पर सीधे भेज दिया जाता है।","कृपया, मुझे एक लिए को लिए को लिए को लिए भी को लिए चाहिए।",Transportation,"visa, processed, sent, directly, email",5,False
+I need to send money home.,मुझे घर पैसे भेजने हैं।,मुझे एक लिए एक लिए चाहिए।,General communication,,0,False
+That will cost you Rs. 500 for Indians and Rs. 1000 for foreigners.,उसमें आपको भारतीयों के लिए 500 रुपये और विदेशियों के लिए 1000 रुपये लगेंगे।,मुझे अपने एक लिए के लिए के लिए को लिए भी में लिए चाहिए।,Shopping,1000,1,False
+"This river gave rise to the largest ancient human civilisations, Indus valley civilisation and holds a great historical value.","इस नदी ने सबसे बड़ी प्राचीन मानव सभ्यता, सिंधु घाटी सभ्यता को बनाया है और इसका बहुत बड़ा ऐतिहासिक महत्व है।",मैं अपने एक लिए पानी के लिए पानी में लिए भी के लिए भी लिए भी है।,Restaurants,"civilisations, valley, civilisation",3,False
+Is there a direct train?,क्या कोई सीधी ट्रेन है?,क्या आप कहाँ है?,Transportation,,0,False
+I have a cold and cough.,मुझे सर्दी और खांसी है।,मुझे एक लिए एक लिए चाहिए।,Medical,,0,False
+I want a quiet room with AC.,मुझे एसी वाला शांत कमरा चाहिए।,मुझे एक लिए एक लिए चाहिए।,Hotels,,0,False
+You never fold the clothes.,तुम कभी कपड़े भी तह नहीं करती हो।,मुझे एक लिए में लिए कर है।,General communication,"fold, clothes",2,False
+Energy Minister Priyavrat Singh was present in the meeting.,बैठक में ऊर्जा विभाग के मंत्री प्रियव्रत सिंह सहित विभाग के अधिकारी मौजूद हैं।,"क्या, के लिए के लिए में लिए चाहिए।",Greetings,,0,False
+Why is this door open?,यह दरवाजा खुला क्यों है?,क्या आप कहाँ है?,General communication,,0,False
+What more do you want?,और क्या चाहिए तुझे।,क्या आप कहाँ है?,General communication,,0,False
+Where re they?,वे कहां हैं?,क्या कहाँ है?,General communication,,0,False
+Please give me the room key.,कृपया मुझे कमरे की चाबी दीजिए।,कृपया मुझे एक लिए दीजिए।,Hotels,,0,False
+Turn off the main power switch.,मुख्य बिजली स्विच बंद कर दीजिए।,"हाँ, बहुत कहाँ",Emergencies,,0,False
+"On death during first five years, sum assured on death shall be payble.","पहले पांच वर्षों के दौरान मृत्यु होने पर, मृत्यु पर बीमा किया गया धन देय होगा।","हाँ, पुलिस के लिए के लिए के लिए को लिए में लिए चाहिए।",Restaurants,payble,1,False
+Please bring the bill,कृपया बिल ले आइए,कृपया मुझे कृपया।,Restaurants,,0,False
+"So, how long is the drive?","तो, ड्राइव कितनी लंबी है?",क्या आप पास में लिए नहीं है?,General communication,,0,False
+What is the room tariff per night?,एक रात का कमरे का किराया कितना है?,क्या आप कहाँ है?,Hotels,tariff,1,False
+Police is investigating the case from many angles.,पुलिस कई कोणों से इस मामले की जांच कर रही है।,क्या आप के लिए पानी में लिए है।,Police,,0,False
+Where is the emergency department?,आपातकालीन विभाग कहाँ है?,खोया-पाया कहाँ है?,Hospitals,,0,False
+We have seen good growth.,हमें अच्छी वृद्धि नजर आ रही है।,मुझे एक लिए में लिए चाहिए।,General communication,,0,False
+"May I come in, sir?","क्या मैं अंदर आ सकती हूँ, सर?","क्या, एक लिए बहुत नहीं है।",General communication,,0,False
+What are the most important characteristics of painting?,चित्रकला की सबसे बड़ी खूबियाँ क्या हैं?,क्या आप पास में लिए कहाँ है?,Medical,characteristics,1,False
+I am hungry please recommend a good restaurant.,मुझे भूख लगी है कृपया कोई अच्छा रेस्टोरेंट बताइए।,मुझे एक मुझे एक लिए नहीं चाहिए।,Food,recommend,1,False
+Turn right at the next intersection.,अगले चौराहे पर दाएँ मुड़िए।,"हाँ, एक लिए नहीं है।",Directions,intersection,1,False
+It functions as an antidepressant.,यह ऐंटीडिप्रेसेंट के तरह भी काम करता है।,मुझे एक लिए बहुत चाहिए।,General communication,"functions, antidepressant",2,False
+The train is delayed by thirty minutes.,ट्रेन तीस मिनट लेट है।,क्या आप में कहाँ है?,Railway Stations,delayed,1,False
+Please keep my belongings safe.,कृपया मेरा सामान सुरक्षित रखिए।,कृपया मुझे एक लिए दीजिए।,Police,belongings,1,False
+"Good morning, how was your trip to Maharashtra?","गुड मॉर्निंग, तुम्हारी महाराष्ट्र की ट्रिप कैसी रही?","क्या, के लिए के लिए में लिए चाहिए।",Greetings,maharashtra,1,False
+Help me please it is an emergency!,कृपया मेरी मदद कीजिए यह एक आपात स्थिति है!,कृपया मुझे एक लिए एक लिए चाहिए।,Emergencies,,0,False
+"Following this, the police were informed.",इस मैसेज के बाद पुलिस को सूचना दी गई।,मुझे एक लिए एक लिए में लिए चाहिए।,Police,,0,False
+"You can, that is another package.","हाँ आप जा सकते हैं, वो एक अलग पैकेज है।",क्या आप यह लिए में लिए सकते है?,General communication,,0,False
+Do you accept health insurance here?,क्या यहाँ स्वास्थ्य बीमा स्वीकार किया जाता है?,क्या आप पास कहाँ है?,Hospitals,,0,False
+We have plenty of time.,हमारे पास पर्याप्त समय है।,मुझे एक लिए में लिए चाहिए।,General communication,plenty,1,False
+The details can be found online.,डीटेल ऑनलाइन मिल सकते हैं।,क्या आप में लिए कहाँ है।,General communication,,0,False
+The fans are so crazy that they buy from them anyway.,फैन पागल होते हैं कि वो तब भी उनसे ख़रीद लेते हैं।,"क्या, के लिए के लिए में लिए में लिए चाहिए।",Shopping,"fans, crazy",2,False
+You should try that; it is peaceful when the road is empty and beautiful.,"आपको कभी ट्राई करना चाहिए; रास्ता खाली और सुंदर हो, तो इससे बहुत सुकून मिलता है।","क्या, पुलिस के लिए पानी के लिए पानी में लिए भी लिए कर है।",Directions,peaceful,1,False
+I would like hot masala chai.,मुझे गरम मसाला चाय चाहिए।,मुझे एक लिए बहुत चाहिए।,Food,"masala, chai",2,False
+The train is delayed by one hour.,ट्रेन एक घंटे देरी से है।,क्या आप पास कहाँ है?,Transportation,delayed,1,False
+Are you busy right now?,अभी तुम बिज़ी हो क्या?,क्या आप पास कहाँ है?,Transportation,,0,False
+Please let me use your phone to call my family,कृपया मुझे अपने परिवार को फ़ोन करने के लिए अपना फ़ोन दें,कृपया मुझे एक लिए एक लिए चाहिए।,Emergencies,,0,False
+Cross the road carefully.,सड़क ध्यान से पार कीजिए।,मुझे बहुत में लिए है।,Directions,,0,False
+The door lock is broken.,दरवाज़े का ताला टूटा हुआ है।,क्या में बहुत है।,Hotels,,0,False
+"Yes, that will be alright.","हाँ, ऐसा ठीक रहेगा।",मुझे एक लिए में लिए चाहिए।,Directions,,0,False
+Which village are you from?,आप किस गांव से हैं?,क्या आप पास कहाँ है?,General communication,,0,False
+Please bring one cup of coffee.,कृपया एक कप कॉफ़ी ले आइए।,कृपया मुझे एक लिए ले दीजिए।,Restaurants,,0,False
+Young woman steers Chennai's first Metro train,चेन्नई में महिला ने चलाई पहली मेट्रो ट्रेन,"क्या, एक लिए में लिए चाहिए।",Transportation,,0,False
+Thank you for using our cab service.,हमारी कैब सर्विस का इस्तेमाल करने के लिए धन्यवाद।,"क्या, एक लिए में लिए कर है।",Greetings,using,1,False
+Take this map with you.,यह नक्शा अपने साथ ले जाइए।,मुझे एक लिए बहुत चाहिए।,General communication,,0,False
+Thank you so much for your assurance.,आपके आश्वासन के लिए बहुत-बहुत धन्यवाद।,मुझे एक लिए में लिए चाहिए।,Greetings,assurance,1,False
+Where is the luggage counter?,सामान घर कहाँ है?,क्या कहाँ है?,Transportation,,0,False
+"Cinema is the most recent of the seven art forms, having been created barely over a century ago.",मुश्किल से एक सदी पहले बना होने के कारण सिनेमा सात तरह की कलाओं में से सबसे नया है।,"क्या, स्टेशन के लिए पानी के लिए पानी में लिए पानी में लिए है।",Restaurants,"cinema, recent, forms",3,False
+"Hello, I am getting married in the coming month.","नमस्कार, अगले महीने मेरी शादी होने वाली है।",मुझे एक लिए एक लिए पानी में लिए है।,Greetings,,0,False
+Police have asked the public to exercise caution.,"इस बीच, पुलिस ने लोगों से सचेत रहने को कहा है।",मुझे अपने एक लिए में लिए में लिए चाहिए।,Police,"exercise, caution",2,False
+I want one ticket to Jaipur.,मुझे जयपुर का एक टिकट चाहिए।,मुझे एक लिए एक लिए चाहिए।,Transportation,,0,False
+I smell gas leak in the room.,कमरे में गैस लीक की बदबू आ रही है।,मुझे एक लिए एक लिए चाहिए।,Emergencies,smell,1,False
+Woman arrested for beating husband,सास की पिटाई करने के आरोप में महिला गिरफ्तार,"क्या, बहुत नहीं है।",Restaurants,,0,False
+I will hear about it at bedtime.,रात को सोने से पहले उसके बारे में सुनूंगी।,मुझे एक लिए एक लिए चाहिए।,Hotels,bedtime,1,False
+Please clean this table.,कृपया यह मेज़ साफ़ कर दीजिए।,कृपया मुझे एक लिए दीजिए।,Restaurants,,0,False
+He has got a Padma Shri.,उन्हें पद्म श्री मिला है।,"हाँ, बहुत नहीं है।",General communication,"padma, shri",2,False
+Private DSA Key,निजी DSA कुंजी,क्या,Hotels,,0,True
+Why are you going there though?,वैसे तुम वहाँ जा क्यों रहे हो?,क्या आप में लिए कहाँ है?,General communication,,0,False
+Police said there has been no complaint in the matter.,पुलिस का कहना है कि इस तरह की कोई शिकायत नहीं मिली है।,"पुलिस, पुलिस के लिए के लिए में लिए चाहिए।",Police,,0,False
+"Most welcome, lets catchup soon.","मोस्ट वेलकम, जल्द मिलते हैं।",मुझे अपने एक लिए में लिए चाहिए।,Greetings,catchup,1,False

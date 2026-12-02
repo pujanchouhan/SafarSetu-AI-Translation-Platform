@@ -1,0 +1,50 @@
+English,Target_Language,Category
+"Hello, how are you?","నమస్కారం, మీరు ఎలా ఉన్నారు?",Greetings
+Good morning,శుభోదయం,Greetings
+Thank you very much,చాలా ధన్యవాదాలు,Greetings
+Please help me,దయచేసి నాకు సహాయం చేయండి,Greetings
+Excuse me,క్షమించండి,Greetings
+Do you speak English?,మీరు ఇంగ్లీష్ మాట్లాడతారా?,Greetings
+I do not understand,నాకు అర్థం కాలేదు,Greetings
+Nice to meet you,మిమ్మల్ని కలవడం సంతోషంగా ఉంది,Greetings
+Where is the railway station?,రైల్వే స్టేషన్ ఎక్కడ ఉంది?,Directions
+Where is the nearest hospital?,దగ్గరలో ఉన్న ఆసుపత్రి ఎక్కడ ఉంది?,Directions
+Go straight ahead,తిన్నగా ముందుకు వెళ్ళండి,Directions
+Turn left at the next corner,తరువాతి మలుపులో ఎడమవైపు తిరగండి,Directions
+Turn right here,ఇక్కడ కుడివైపు తిరగండి,Directions
+How far is the airport?,విమానాశ్రయం ఎంత దూరంలో ఉంది?,Directions
+"I am lost, please show me the way","నేను దారి తప్పాను, దయచేసి దారి చూపించండి",Directions
+Where is the bus stand?,బస్ స్టాండ్ ఎక్కడ ఉంది?,Transportation
+How much is the taxi fare?,టాక్సీ ఛార్జీ ఎంత?,Transportation
+Please take me to this address,దయచేసి నన్ను ఈ చిరునామాకు తీసుకెళ్ళండి,Transportation
+When does the next train leave?,తదుపరి రైలు ఎప్పుడు బయలుదేరుతుంది?,Transportation
+Stop the vehicle here please,దయచేసి వాహనాన్ని ఇక్కడ ఆపండి,Transportation
+"I missed my train, where is the ticket counter?","నా రైలు మిస్ అయింది, టికెట్ కౌంటర్ ఎక్కడ ఉంది?",Transportation
+I have a hotel reservation,నాకు హోటల్‌లో రిజర్వేషన్ ఉంది,Hotels
+Do you have a room available tonight?,ఈ రాత్రికి గది అందుబాటులో ఉందా?,Hotels
+What is the price per night?,ఒక రాత్రికి ధర ఎంత?,Hotels
+I locked my key inside the room,నా తాళం చెవి గది లోపల ఉండిపోయింది,Hotels
+What is the Wi-Fi password?,వై-ఫై పాస్‌వర్డ్ ఏమిటి?,Hotels
+Please give me drinking water,దయచేసి తాగే నీళ్ళు ఇవ్వండి,Restaurants
+I am vegetarian,నేను శాకాహారిని,Restaurants
+Please make it less spicy,దయచేసి కారం తక్కువగా వేయండి,Restaurants
+Please bring the bill,దయచేసి బిల్లు తీసుకురండి,Restaurants
+I have a food allergy to nuts,నాకు గింజల వల్ల అలర్జీ ఉంది,Restaurants
+I need a doctor immediately,నాకు వెంటనే డాక్టర్ అవసరం,Medical
+Please take me to the hospital,దయచేసి నన్ను ఆసుపత్రికి తీసుకెళ్ళండి,Medical
+I am having chest pain,నాకు ఛాతీలో నొప్పిగా ఉంది,Medical
+I am allergic to this medicine,"నాకు ఈ మందు పడదు, అలర్జీ ఉంది",Medical
+Where is the nearest pharmacy?,దగ్గరలో ఉన్న మందుల షాపు ఎక్కడ ఉంది?,Medical
+I cannot breathe properly,నాకు సరిగ్గా ఊపిరి అందడం లేదు,Medical
+Call an ambulance right now,వెంటనే ఆంబులెన్స్‌ను పిలవండి,Emergencies
+Call the police,పోలీసులను పిలవండి,Emergencies
+Help! It is an emergency,సహాయం! ఇది అత్యవసర పరిస్థితి,Emergencies
+Someone stole my bag and passport,ఎవరో నా బ్యాగ్ మరియు పాస్‌పోర్ట్ దొంగిలించారు,Emergencies
+Where is the nearest police station?,దగ్గరలో ఉన్న పోలీస్ స్టేషన్ ఎక్కడ ఉంది?,Emergencies
+There has been a road accident,ఇక్కడ రోడ్డు ప్రమాదం జరిగింది,Emergencies
+"My friend is missing, please help us find them","నా స్నేహితుడు కనిపించడం లేదు, వెతకడానికి సహాయం చేయండి",Emergencies
+Please let me use your phone to call my family,నా కుటుంబానికి ఫోన్ చేయడానికి మీ ఫోన్ ఇస్తారా?,Emergencies
+How much does this cost?,దీని ధర ఎంత?,Shopping
+Do you accept digital payment or UPI?,మీరు డిజిటల్ పేమెంట్ లేదా యూపీఐ తీసుకుంటారా?,Shopping
+Where is the nearest ATM?,దగ్గరలో ఉన్న ఏటీఎం ఎక్కడ ఉంది?,Shopping
+Can you reduce the price a little?,ధర కొంచెం తగ్గించగలరా?,Shopping

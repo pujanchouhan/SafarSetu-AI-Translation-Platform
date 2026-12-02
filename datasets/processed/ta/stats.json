@@ -1,0 +1,24 @@
+{
+  "language": "ta",
+  "language_name": "Tamil",
+  "total_verified_pairs": 2260,
+  "train_pairs": 1807,
+  "validation_pairs": 227,
+  "test_pairs": 226,
+  "categories": {
+    "General communication": 1735,
+    "Restaurants": 125,
+    "Greetings": 88,
+    "Transportation": 71,
+    "Directions": 63,
+    "Police": 59,
+    "Medical": 49,
+    "Shopping": 31,
+    "Hotels": 21,
+    "Emergencies": 18
+  },
+  "rejected_records": {
+    "duplicates_removed": 0
+  },
+  "unicode_normalization": "NFC"
+}

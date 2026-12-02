@@ -1,0 +1,38 @@
+{
+  "language": "hi",
+  "language_name": "Hindi",
+  "total_verified_pairs": 1729,
+  "train_pairs": 1348,
+  "validation_pairs": 190,
+  "test_pairs": 191,
+  "zero_overlap_with_finetune_test": true,
+  "zero_overlap_with_processed_test": true,
+  "categories": {
+    "General communication": 591,
+    "Restaurants": 165,
+    "Transportation": 148,
+    "Directions": 136,
+    "Greetings": 124,
+    "Police": 106,
+    "Hotels": 102,
+    "Medical": 98,
+    "Emergencies": 80,
+    "Shopping": 58,
+    "Railway Stations": 34,
+    "Hospitals": 31,
+    "Food": 27,
+    "Daily Communication": 27,
+    "Basic Greetings": 2
+  },
+  "sources": {
+    "processed_train.csv": 882,
+    "raw_en_hi_travel": 513,
+    "travel_finetune_curated": 220,
+    "processed_validation.csv": 108,
+    "phrasebook_multilingual": 6
+  },
+  "rejected_records": {
+    "excluded_processed_test_overlap": 57,
+    "duplicates_removed": 575
+  }
+}

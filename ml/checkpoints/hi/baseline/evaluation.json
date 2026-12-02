@@ -1,0 +1,648 @@
+{
+  "language": "hi",
+  "architecture": "baseline",
+  "test_samples": 133,
+  "corpus_bleu": 0.22,
+  "bleu_1": 7.23,
+  "bleu_2": 0.14,
+  "brevity_penalty": 0.8195,
+  "sacrebleu_signature": "BLEU = 0.22 7.2/0.1/0.1/0.1 (BP = 0.820 ratio = 0.834 hyp_len = 844 ref_len = 1012)",
+  "sample_translations": [
+    {
+      "english": "However, it might take some more time.",
+      "reference": "हालांकि इसमें थोड़ा और समय लग सकता है.",
+      "predicted": "क्या के के के के के के है।",
+      "category": "General communication",
+      "oov_tokens": [
+        "might"
+      ],
+      "source_tokens": [
+        "<SOS>",
+        "however",
+        ",",
+        "it",
+        "might",
+        "take",
+        "some",
+        "more",
+        "time",
+        ".",
+        "<EOS>"
+      ],
+      "target_tokens": [
+        "क्या",
+        "के",
+        "के",
+        "के",
+        "के",
+        "के",
+        "के",
+        "है",
+        "।"
+      ],
+      "attention_matrix": []
+    },
+    {
+      "english": "These schools dont impart religious education.",
+      "reference": "''स्कूलों में धार्मिक शिक्षा नहीं दी जाती.",
+      "predicted": "क्या के के के के है।",
+      "category": "General communication",
+      "oov_tokens": [
+        "impart"
+      ],
+      "source_tokens": [
+        "<SOS>",
+        "these",
+        "schools",
+        "dont",
+        "impart",
+        "religious",
+        "education",
+        ".",
+        "<EOS>"
+      ],
+      "target_tokens": [
+        "क्या",
+        "के",
+        "के",
+        "के",
+        "के",
+        "है",
+        "।"
+      ],
+      "attention_matrix": []
+    },
+    {
+      "english": "But how on earth was this possible?",
+      "reference": "पर बीच रास्ते में यह कहां संभव था?",
+      "predicted": "क्या के के के के के है।",
+      "category": "General communication",
+      "oov_tokens": [
+        "earth",
+        "possible"
+      ],
+      "source_tokens": [
+        "<SOS>",
+        "but",
+        "how",
+        "on",
+        "earth",
+        "was",
+        "this",
+        "possible",
+        "?",
+        "<EOS>"
+      ],
+      "target_tokens": [
+        "क्या",
+        "के",
+        "के",
+        "के",
+        "के",
+        "के",
+        "है",
+        "।"
+      ],
+      "attention_matrix": []
+    },
+    {
+      "english": "Is there an elevator in the hotel?",
+      "reference": "क्या होटल में लिफ़्ट है?",
+      "predicted": "क्या के के के के के है।",
+      "category": "Hotels",
+      "oov_tokens": [
+        "elevator"
+      ],
+      "source_tokens": [
+        "<SOS>",
+        "is",
+        "there",
+        "an",
+        "elevator",
+        "in",
+        "the",
+        "hotel",
+        "?",
+        "<EOS>"
+      ],
+      "target_tokens": [
+        "क्या",
+        "के",
+        "के",
+        "के",
+        "के",
+        "के",
+        "है",
+        "।"
+      ],
+      "attention_matrix": []
+    },
+    {
+      "english": "Let us agree on two hundred rupees.",
+      "reference": "दो सौ रुपये में तय करते हैं।",
+      "predicted": "क्या के के के के के है।",
+      "category": "Transportation",
+      "oov_tokens": [
+        "agree",
+        "rupees"
+      ],
+      "source_tokens": [
+        "<SOS>",
+        "let",
+        "us",
+        "agree",
+        "on",
+        "two",
+        "hundred",
+        "rupees",
+        ".",
+        "<EOS>"
+      ],
+      "target_tokens": [
+        "क्या",
+        "के",
+        "के",
+        "के",
+        "के",
+        "के",
+        "है",
+        "।"
+      ],
+      "attention_matrix": []
+    },
+    {
+      "english": "All fathers usually bequeath their property to their sons.",
+      "reference": "सभी पिता सामान्यतया अपने पुत्रों को अपनी सम्पत्ति व़सीयत द्वारा देते हैं।",
+      "predicted": "क्या के के के के के के लिए है।",
+      "category": "Restaurants",
+      "oov_tokens": [
+        "fathers",
+        "bequeath",
+        "sons"
+      ],
+      "source_tokens": [
+        "<SOS>",
+        "all",
+        "fathers",
+        "usually",
+        "bequeath",
+        "their",
+        "property",
+        "to",
+        "their",
+        "sons",
+        ".",
+        "<EOS>"
+      ],
+      "target_tokens": [
+        "क्या",
+        "के",
+        "के",
+        "के",
+        "के",
+        "के",
+        "के",
+        "लिए",
+        "है",
+        "।"
+      ],
+      "attention_matrix": []
+    },
+    {
+      "english": "Where can I find an internet cafe?",
+      "reference": "मुझे इंटरनेट कैफ़े कहाँ मिल सकता है?",
+      "predicted": "क्या के के के के के है।",
+      "category": "General communication",
+      "oov_tokens": [
+        "internet",
+        "cafe"
+      ],
+      "source_tokens": [
+        "<SOS>",
+        "where",
+        "can",
+        "i",
+        "find",
+        "an",
+        "internet",
+        "cafe",
+        "?",
+        "<EOS>"
+      ],
+      "target_tokens": [
+        "क्या",
+        "के",
+        "के",
+        "के",
+        "के",
+        "के",
+        "है",
+        "।"
+      ],
+      "attention_matrix": []
+    },
+    {
+      "english": "Shahjahan's tomb is also similar to this.o.",
+      "reference": "इसके बराबर ही में शाहजहां की भी कब्र है।",
+      "predicted": "क्या के के के के के के लिए है।",
+      "category": "General communication",
+      "oov_tokens": [
+        "shahjahan's",
+        "tomb",
+        "similar"
+      ],
+      "source_tokens": [
+        "<SOS>",
+        "shahjahan's",
+        "tomb",
+        "is",
+        "also",
+        "similar",
+        "to",
+        "this",
+        ".",
+        "o",
+        ".",
+        "<EOS>"
+      ],
+      "target_tokens": [
+        "क्या",
+        "के",
+        "के",
+        "के",
+        "के",
+        "के",
+        "के",
+        "लिए",
+        "है",
+        "।"
+      ],
+      "attention_matrix": []
+    },
+    {
+      "english": "Please check my temperature.",
+      "reference": "कृपया मेरा तापमान जांचिए।",
+      "predicted": "क्या के के है।",
+      "category": "Medical",
+      "oov_tokens": [
+        "temperature"
+      ],
+      "source_tokens": [
+        "<SOS>",
+        "please",
+        "check",
+        "my",
+        "temperature",
+        ".",
+        "<EOS>"
+      ],
+      "target_tokens": [
+        "क्या",
+        "के",
+        "के",
+        "है",
+        "।"
+      ],
+      "attention_matrix": []
+    },
+    {
+      "english": "Ekta Kapoor, producer",
+      "reference": "एकता कपूर हैं इसकी प्रोड्यूसर",
+      "predicted": "क्या में है।",
+      "category": "General communication",
+      "oov_tokens": [
+        "ekta"
+      ],
+      "source_tokens": [
+        "<SOS>",
+        "ekta",
+        "kapoor",
+        ",",
+        "producer",
+        "<EOS>"
+      ],
+      "target_tokens": [
+        "क्या",
+        "में",
+        "है",
+        "।"
+      ],
+      "attention_matrix": []
+    },
+    {
+      "english": "I am ready to leave now.",
+      "reference": "मैं अब निकलने के लिए तैयार हूँ।",
+      "predicted": "क्या के के के के है।",
+      "category": "General communication",
+      "oov_tokens": [],
+      "source_tokens": [
+        "<SOS>",
+        "i",
+        "am",
+        "ready",
+        "to",
+        "leave",
+        "now",
+        ".",
+        "<EOS>"
+      ],
+      "target_tokens": [
+        "क्या",
+        "के",
+        "के",
+        "के",
+        "के",
+        "है",
+        "।"
+      ],
+      "attention_matrix": []
+    },
+    {
+      "english": "Everything is good here.",
+      "reference": "यहाँ सब कुछ ठीक है।",
+      "predicted": "क्या के के है।",
+      "category": "Greetings",
+      "oov_tokens": [],
+      "source_tokens": [
+        "<SOS>",
+        "everything",
+        "is",
+        "good",
+        "here",
+        ".",
+        "<EOS>"
+      ],
+      "target_tokens": [
+        "क्या",
+        "के",
+        "के",
+        "है",
+        "।"
+      ],
+      "attention_matrix": []
+    },
+    {
+      "english": "Where can I buy a SIM card?",
+      "reference": "मैं सिम कार्ड कहाँ से खरीद सकता हूँ?",
+      "predicted": "क्या के के के के के है।",
+      "category": "Shopping",
+      "oov_tokens": [
+        "sim"
+      ],
+      "source_tokens": [
+        "<SOS>",
+        "where",
+        "can",
+        "i",
+        "buy",
+        "a",
+        "sim",
+        "card",
+        "?",
+        "<EOS>"
+      ],
+      "target_tokens": [
+        "क्या",
+        "के",
+        "के",
+        "के",
+        "के",
+        "के",
+        "है",
+        "।"
+      ],
+      "attention_matrix": []
+    },
+    {
+      "english": "I am not feeling well.",
+      "reference": "मेरी तबीयत ठीक नहीं है।",
+      "predicted": "क्या के के के है।",
+      "category": "Medical",
+      "oov_tokens": [
+        "feeling"
+      ],
+      "source_tokens": [
+        "<SOS>",
+        "i",
+        "am",
+        "not",
+        "feeling",
+        "well",
+        ".",
+        "<EOS>"
+      ],
+      "target_tokens": [
+        "क्या",
+        "के",
+        "के",
+        "के",
+        "है",
+        "।"
+      ],
+      "attention_matrix": []
+    },
+    {
+      "english": "A filter which aids in removal of bacteria from solutions.",
+      "reference": "ऐसा फिल्टर जो विलयन से जीवाणु को हटाने में मदद करता है।",
+      "predicted": "क्या के के के के के के के लिए है।",
+      "category": "General communication",
+      "oov_tokens": [
+        "filter",
+        "aids",
+        "removal",
+        "bacteria",
+        "solutions"
+      ],
+      "source_tokens": [
+        "<SOS>",
+        "a",
+        "filter",
+        "which",
+        "aids",
+        "in",
+        "removal",
+        "of",
+        "bacteria",
+        "from",
+        "solutions",
+        ".",
+        "<EOS>"
+      ],
+      "target_tokens": [
+        "क्या",
+        "के",
+        "के",
+        "के",
+        "के",
+        "के",
+        "के",
+        "के",
+        "लिए",
+        "है",
+        "।"
+      ],
+      "attention_matrix": []
+    },
+    {
+      "english": "That is why he made that statement.",
+      "reference": "यही वजह है कि उन्होंने खुद ही बयान दे डाला.",
+      "predicted": "क्या के के के के के है।",
+      "category": "General communication",
+      "oov_tokens": [],
+      "source_tokens": [
+        "<SOS>",
+        "that",
+        "is",
+        "why",
+        "he",
+        "made",
+        "that",
+        "statement",
+        ".",
+        "<EOS>"
+      ],
+      "target_tokens": [
+        "क्या",
+        "के",
+        "के",
+        "के",
+        "के",
+        "के",
+        "है",
+        "।"
+      ],
+      "attention_matrix": []
+    },
+    {
+      "english": "Police have registered a case on the complaint of the woman.",
+      "reference": "पुलिस ने सास की शिकायत पर प्राथमिकी दर्ज कर ली है।",
+      "predicted": "क्या के के के के के के के लिए है।",
+      "category": "Police",
+      "oov_tokens": [],
+      "source_tokens": [
+        "<SOS>",
+        "police",
+        "have",
+        "registered",
+        "a",
+        "case",
+        "on",
+        "the",
+        "complaint",
+        "of",
+        "the",
+        "woman",
+        ".",
+        "<EOS>"
+      ],
+      "target_tokens": [
+        "क्या",
+        "के",
+        "के",
+        "के",
+        "के",
+        "के",
+        "के",
+        "के",
+        "लिए",
+        "है",
+        "।"
+      ],
+      "attention_matrix": []
+    },
+    {
+      "english": "Im Antnio, and I live just up the street.",
+      "reference": "“ मैं आँटॉन्यू हूँ, और मैं इस सड़क पर वहाँ रहता हूँ ।",
+      "predicted": "क्या के के के के के के के लिए है।",
+      "category": "Directions",
+      "oov_tokens": [
+        "antnio"
+      ],
+      "source_tokens": [
+        "<SOS>",
+        "im",
+        "antnio",
+        ",",
+        "and",
+        "i",
+        "live",
+        "just",
+        "up",
+        "the",
+        "street",
+        ".",
+        "<EOS>"
+      ],
+      "target_tokens": [
+        "क्या",
+        "के",
+        "के",
+        "के",
+        "के",
+        "के",
+        "के",
+        "के",
+        "लिए",
+        "है",
+        "।"
+      ],
+      "attention_matrix": []
+    },
+    {
+      "english": "The sale will go on till November 4.",
+      "reference": "बैठकें 12 नवंबर तक चलेंगी।",
+      "predicted": "क्या के के के के के के है।",
+      "category": "General communication",
+      "oov_tokens": [
+        "sale"
+      ],
+      "source_tokens": [
+        "<SOS>",
+        "the",
+        "sale",
+        "will",
+        "go",
+        "on",
+        "till",
+        "november",
+        "4",
+        ".",
+        "<EOS>"
+      ],
+      "target_tokens": [
+        "क्या",
+        "के",
+        "के",
+        "के",
+        "के",
+        "के",
+        "के",
+        "है",
+        "।"
+      ],
+      "attention_matrix": []
+    },
+    {
+      "english": "Money is like water",
+      "reference": "पैसा पानी की तरह बहाइए।",
+      "predicted": "क्या में है।",
+      "category": "Restaurants",
+      "oov_tokens": [],
+      "source_tokens": [
+        "<SOS>",
+        "money",
+        "is",
+        "like",
+        "water",
+        "<EOS>"
+      ],
+      "target_tokens": [
+        "क्या",
+        "में",
+        "है",
+        "।"
+      ],
+      "attention_matrix": []
+    }
+  ]
+}

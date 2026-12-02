@@ -1,0 +1,56 @@
+{
+  "language": "hi",
+  "models": {
+    "baseline": {
+      "corpus_bleu": 0.22,
+      "bleu_1": 7.23,
+      "bleu_2": 0.14,
+      "test_samples": 133,
+      "best_train_loss": 5.092,
+      "best_val_loss": 5.8784,
+      "epochs_completed": 16,
+      "best_epoch": 4,
+      "embedding_dim": 128,
+      "encoder_units": 192,
+      "decoder_units": 192,
+      "batch_size": 32,
+      "learning_rate": 0.0015,
+      "total_parameters": 1488510,
+      "training_seconds": 60.84
+    },
+    "bahdanau": {
+      "corpus_bleu": 0.13,
+      "bleu_1": 9.38,
+      "bleu_2": 0.09,
+      "test_samples": 133,
+      "best_train_loss": 5.2081,
+      "best_val_loss": 5.8695,
+      "epochs_completed": 15,
+      "best_epoch": 3,
+      "embedding_dim": 128,
+      "encoder_units": 192,
+      "decoder_units": 192,
+      "batch_size": 32,
+      "learning_rate": 0.0015,
+      "total_parameters": 2151870,
+      "training_seconds": 98.03
+    },
+    "luong": {
+      "corpus_bleu": 0.11,
+      "bleu_1": 5.71,
+      "bleu_2": 0.05,
+      "test_samples": 133,
+      "best_train_loss": 5.2123,
+      "best_val_loss": 6.0559,
+      "epochs_completed": 16,
+      "best_epoch": 4,
+      "embedding_dim": 128,
+      "encoder_units": 192,
+      "decoder_units": 192,
+      "batch_size": 32,
+      "learning_rate": 0.0015,
+      "total_parameters": 1599294,
+      "training_seconds": 73.82
+    }
+  }
+}

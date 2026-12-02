@@ -1,0 +1,39 @@
+{
+  "language": "pa",
+  "models": {
+    "bahdanau": {
+      "corpus_bleu": 1.32,
+      "bleu_1": 13.47,
+      "bleu_2": 3.36,
+      "test_samples": 88,
+      "best_train_loss": 3.872,
+      "best_val_loss": 5.5988,
+      "epochs_completed": 23,
+      "best_epoch": 11,
+      "embedding_dim": 128,
+      "encoder_units": 192,
+      "decoder_units": 192,
+      "batch_size": 32,
+      "learning_rate": 0.0015,
+      "total_parameters": 1520703,
+      "training_seconds": 90.15
+    },
+    "luong": {
+      "corpus_bleu": 0.1,
+      "bleu_1": 3.38,
+      "bleu_2": 0.06,
+      "test_samples": 88,
+      "best_train_loss": 5.0685,
+      "best_val_loss": 5.6707,
+      "epochs_completed": 17,
+      "best_epoch": 5,
+      "embedding_dim": 128,
+      "encoder_units": 192,
+      "decoder_units": 192,
+      "batch_size": 32,
+      "learning_rate": 0.0015,
+      "total_parameters": 1164543,
+      "training_seconds": 57.37
+    }
+  }
+}

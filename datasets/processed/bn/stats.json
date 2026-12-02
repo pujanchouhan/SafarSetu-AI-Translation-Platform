@@ -1,0 +1,24 @@
+{
+  "language": "bn",
+  "language_name": "Bengali",
+  "total_verified_pairs": 2244,
+  "train_pairs": 1794,
+  "validation_pairs": 225,
+  "test_pairs": 225,
+  "categories": {
+    "General communication": 1771,
+    "Restaurants": 119,
+    "Greetings": 89,
+    "Transportation": 76,
+    "Directions": 73,
+    "Medical": 42,
+    "Shopping": 26,
+    "Hotels": 22,
+    "Emergencies": 13,
+    "Police": 13
+  },
+  "rejected_records": {
+    "duplicates_removed": 0
+  },
+  "unicode_normalization": "NFC"
+}

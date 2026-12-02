@@ -1,0 +1,2 @@
+language,architecture,corpus_bleu,bleu_1,bleu_2,test_samples,best_train_loss,best_val_loss,epochs_completed,best_epoch,embedding_dim,encoder_units,decoder_units,batch_size,learning_rate,total_parameters,training_seconds
+ta,bahdanau,0.25,19.84,0.28,77,7.0672,6.7455,13,1,128,192,192,32,0.0015,2015307,46.21

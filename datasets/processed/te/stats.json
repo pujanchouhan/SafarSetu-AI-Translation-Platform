@@ -1,0 +1,24 @@
+{
+  "language": "te",
+  "language_name": "Telugu",
+  "total_verified_pairs": 2119,
+  "train_pairs": 1695,
+  "validation_pairs": 212,
+  "test_pairs": 212,
+  "categories": {
+    "General communication": 1636,
+    "Restaurants": 126,
+    "Greetings": 86,
+    "Transportation": 66,
+    "Directions": 61,
+    "Medical": 45,
+    "Police": 35,
+    "Shopping": 27,
+    "Emergencies": 19,
+    "Hotels": 18
+  },
+  "rejected_records": {
+    "duplicates_removed": 0
+  },
+  "unicode_normalization": "NFC"
+}

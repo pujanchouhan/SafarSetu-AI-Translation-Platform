@@ -1,0 +1,50 @@
+English,Target_Language,Category
+"Hello, how are you?","নমস্কার, আপনি কেমন আছেন?",Greetings
+Good morning,সুপ্রভাত,Greetings
+Thank you very much,আপনাকে অনেক ধন্যবাদ,Greetings
+Please help me,দয়া করে আমাকে সাহায্য করুন,Greetings
+Excuse me,মাফ করবেন,Greetings
+Do you speak English?,আপনি কি ইংরেজি বলেন?,Greetings
+I do not understand,আমি বুঝতে পারছি না,Greetings
+Nice to meet you,আপনার সাথে দেখা হয়ে ভালো লাগলো,Greetings
+Where is the railway station?,রেলওয়ে স্টেশন কোথায়?,Directions
+Where is the nearest hospital?,সবচেয়ে কাছের হাসপাতাল কোথায়?,Directions
+Go straight ahead,সোজা সামনে যান,Directions
+Turn left at the next corner,পরের মোড়ে বাঁদিকে ঘুরুন,Directions
+Turn right here,এখান থেকে ডানদিকে ঘুরুন,Directions
+How far is the airport?,বিমানবন্দর কত দূরে?,Directions
+"I am lost, please show me the way","আমি পথ হারিয়েছি, দয়া করে পথ দেখান",Directions
+Where is the bus stand?,বাস স্ট্যান্ড কোথায়?,Transportation
+How much is the taxi fare?,ট্যাক্সি ভাড়া কত?,Transportation
+Please take me to this address,দয়া করে আমাকে এই ঠিকানায় নিয়ে চলুন,Transportation
+When does the next train leave?,পরের ট্রেন কখন ছাড়বে?,Transportation
+Stop the vehicle here please,দয়া করে গাড়িটা এখানে থামান,Transportation
+"I missed my train, where is the ticket counter?","আমার ট্রেন মিস হয়ে গেছে, টিকিট কাউন্টার কোথায়?",Transportation
+I have a hotel reservation,হোটেলে আমার বুকিং আছে,Hotels
+Do you have a room available tonight?,আজ রাতের জন্য কি ঘর খালি আছে?,Hotels
+What is the price per night?,প্রতি রাতের ভাড়া কত?,Hotels
+I locked my key inside the room,আমার চাবি ঘরের ভেতরে আটকে গেছে,Hotels
+What is the Wi-Fi password?,ওয়াই-ফাই পাসওয়ার্ড কী?,Hotels
+Please give me drinking water,দয়া করে আমাকে খাবার জল দিন,Restaurants
+I am vegetarian,আমি নিরামিষাশী,Restaurants
+Please make it less spicy,দয়া করে ঝাল কম দেবেন,Restaurants
+Please bring the bill,দয়া করে বিলটা আনুন,Restaurants
+I have a food allergy to nuts,বাদামে আমার অ্যালার্জি আছে,Restaurants
+I need a doctor immediately,আমার এখনই ডাক্তার দরকার,Medical
+Please take me to the hospital,দয়া করে আমাকে হাসপাতালে নিয়ে চলুন,Medical
+I am having chest pain,আমার বুকে ব্যথা হচ্ছে,Medical
+I am allergic to this medicine,এই ওষুধে আমার অ্যালার্জি আছে,Medical
+Where is the nearest pharmacy?,সবচেয়ে কাছের ওষুধের দোকান কোথায়?,Medical
+I cannot breathe properly,আমি ঠিকমতো শ্বাস নিতে পারছি না,Medical
+Call an ambulance right now,এখনই অ্যাম্বুলেন্স ডাকুন,Emergencies
+Call the police,পুলিশকে ডাকুন,Emergencies
+Help! It is an emergency,বাঁচান! এটি একটি জরুরি অবস্থা,Emergencies
+Someone stole my bag and passport,কেউ আমার ব্যাগ এবং পাসপোর্ট চুরি করেছে,Emergencies
+Where is the nearest police station?,সবচেয়ে কাছের থানা কোথায়?,Emergencies
+There has been a road accident,এখানে একটি সড়ক দুর্ঘটনা ঘটেছে,Emergencies
+"My friend is missing, please help us find them","আমার বন্ধু নিখোঁজ, দয়া করে তাকে খুঁজতে সাহায্য করুন",Emergencies
+Please let me use your phone to call my family,দয়া করে আমার পরিবারকে ফোন করার জন্য আপনার ফোনটি দিন,Emergencies
+How much does this cost?,এটার দাম কত?,Shopping
+Do you accept digital payment or UPI?,আপনি কি ডিজিটাল পেমেন্ট বা ইউপিআই নেন?,Shopping
+Where is the nearest ATM?,সবচেয়ে কাছের এটিএম কোথায়?,Shopping
+Can you reduce the price a little?,দামটা কি একটু কমানো যাবে?,Shopping

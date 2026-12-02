@@ -1,0 +1,21 @@
+{
+  "target_lang": "ta",
+  "architecture": "bahdanau",
+  "embedding_dim": 128,
+  "encoder_units": 192,
+  "decoder_units": 192,
+  "dropout_rate": 0.2,
+  "batch_size": 32,
+  "epochs": 45,
+  "learning_rate": 0.0015,
+  "early_stopping_patience": 12,
+  "max_source_len": 24,
+  "max_target_len": 28,
+  "min_word_freq": 1,
+  "seed": 42,
+  "effective_min_word_freq": 1,
+  "src_vocab_size": 1398,
+  "tgt_vocab_size": 2187,
+  "src_seq_len": 24,
+  "tgt_seq_len": 27
+}

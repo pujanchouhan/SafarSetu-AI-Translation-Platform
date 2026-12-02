@@ -1,0 +1,50 @@
+English,Target_Language,Category
+"Hello, how are you?","नमस्कार, तुम्ही कसे आहात?",Greetings
+Good morning,शुभ सकाळ,Greetings
+Thank you very much,खूप खूप धन्यवाद,Greetings
+Please help me,कृपया मला मदत करा,Greetings
+Excuse me,माफ करा,Greetings
+Do you speak English?,तुम्ही इंग्रजी बोलता का?,Greetings
+I do not understand,मला समजले नाही,Greetings
+Nice to meet you,तुम्हाला भेटून आनंद झाला,Greetings
+Where is the railway station?,रेल्वे स्टेशन कुठे आहे?,Directions
+Where is the nearest hospital?,सर्वात जवळचे रुग्णालय कुठे आहे?,Directions
+Go straight ahead,सरळ पुढे जा,Directions
+Turn left at the next corner,पुढच्या कोपऱ्यावर डावीकडे वळा,Directions
+Turn right here,इथून उजवीकडे वळा,Directions
+How far is the airport?,विमानतळ किती दूर आहे?,Directions
+"I am lost, please show me the way","मी रस्ता चुकलो आहे, कृपया मला मार्ग दाखवा",Directions
+Where is the bus stand?,बस स्थानक कुठे आहे?,Transportation
+How much is the taxi fare?,टॅक्सीचे भाडे किती आहे?,Transportation
+Please take me to this address,कृपया मला या पत्त्यावर घेऊन चला,Transportation
+When does the next train leave?,पुढची ट्रेन कधी सुटेल?,Transportation
+Stop the vehicle here please,कृपया गाडी इथे थांबवा,Transportation
+"I missed my train, where is the ticket counter?","माझी ट्रेन चुकली आहे, तिकीट काउंटर कुठे आहे?",Transportation
+I have a hotel reservation,माझे हॉटेलमध्ये आरक्षण आहे,Hotels
+Do you have a room available tonight?,आज रात्रीसाठी खोली उपलब्ध आहे का?,Hotels
+What is the price per night?,एका रात्रीचे भाडे किती आहे?,Hotels
+I locked my key inside the room,माझी चावी खोलीच्या आत राहिली आहे,Hotels
+What is the Wi-Fi password?,वाय-फायचा पासवर्ड काय आहे?,Hotels
+Please give me drinking water,कृपया मला पिण्याचे पाणी द्या,Restaurants
+I am vegetarian,मी शाकाहारी आहे,Restaurants
+Please make it less spicy,कृपया हे कमी तिखट बनवा,Restaurants
+Please bring the bill,कृपया बिल आणा,Restaurants
+I have a food allergy to nuts,मला सुक्या मेव्याची ॲलर्जी आहे,Restaurants
+I need a doctor immediately,मला ताबडतोब डॉक्टरांची गरज आहे,Medical
+Please take me to the hospital,कृपया मला रुग्णालयात घेऊन चला,Medical
+I am having chest pain,माझ्या छातीत दुखत आहे,Medical
+I am allergic to this medicine,मला या औषधाची ॲलर्जी आहे,Medical
+Where is the nearest pharmacy?,जवळचे औषधाचे दुकान कुठे आहे?,Medical
+I cannot breathe properly,मला नीट श्वास घेता येत नाहीये,Medical
+Call an ambulance right now,लगेच रुग्णवाहिका बोलवा,Emergencies
+Call the police,पोलिसांना बोलवा,Emergencies
+Help! It is an emergency,वाचवा! ही आणीबाणीची परिस्थिती आहे,Emergencies
+Someone stole my bag and passport,कोणीतरी माझी बॅग आणि पासपोर्ट चोरला आहे,Emergencies
+Where is the nearest police station?,सर्वात जवळचे पोलीस स्टेशन कुठे आहे?,Emergencies
+There has been a road accident,इथे रस्ता अपघात झाला आहे,Emergencies
+"My friend is missing, please help us find them","माझा मित्र हरवला आहे, कृपया शोधायला मदत करा",Emergencies
+Please let me use your phone to call my family,कृपया माझ्या कुटुंबाला फोन करण्यासाठी तुमचा फोन द्या,Emergencies
+How much does this cost?,याची किंमत किती आहे?,Shopping
+Do you accept digital payment or UPI?,तुम्ही डिजिटल पेमेंट किंवा यूपीआय स्वीकारता का?,Shopping
+Where is the nearest ATM?,सर्वात जवळचे एटीएम कुठे आहे?,Shopping
+Can you reduce the price a little?,किंमत थोडी कमी करू शकता का?,Shopping

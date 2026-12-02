@@ -1,0 +1,790 @@
+{
+  "version": "1.0.0",
+  "description": "Curated multilingual Indian travel and emergency phrasebook across 6 regional languages.",
+  "phrases": [
+    {
+      "id": "greet-01",
+      "category": "Basic Greetings",
+      "emergency": false,
+      "english": "Hello, how are you?",
+      "translations": {
+        "hi": { "text": "नमस्ते, आप कैसे हैं?", "transliteration": "Namaste, aap kaise hain?" },
+        "pa": { "text": "ਸਤ ਸ੍ਰੀ ਅਕਾਲ, ਤੁਸੀਂ ਕਿਵੇਂ ਹੋ?", "transliteration": "Sat sri akal, tusi kiven ho?" },
+        "bn": { "text": "নমস্কার, আপনি কেমন আছেন?", "transliteration": "Nomoshkar, apni kemon achhen?" },
+        "ta": { "text": "வணக்கம், நீங்கள் எப்படி இருக்கிறீர்கள்?", "transliteration": "Vanakkam, neengal eppadi irukkireergal?" },
+        "te": { "text": "నమస్కారం, మీరు ఎలా ఉన్నారు?", "transliteration": "Namaskaram, meeru ela unnaru?" },
+        "mr": { "text": "नमस्कार, तुम्ही कसे आहात?", "transliteration": "Namaskar, tumhi kase aahat?" }
+      }
+    },
+    {
+      "id": "greet-02",
+      "category": "Basic Greetings",
+      "emergency": false,
+      "english": "Good morning",
+      "translations": {
+        "hi": { "text": "सुप्रभात", "transliteration": "Suprabhat" },
+        "pa": { "text": "ਸ਼ੁਭ ਸਵੇਰ", "transliteration": "Shubh saver" },
+        "bn": { "text": "সুপ্রভাত", "transliteration": "Suprobhat" },
+        "ta": { "text": "காலை வணக்கம்", "transliteration": "Kaalai vanakkam" },
+        "te": { "text": "శుభోదయం", "transliteration": "Shubhodayam" },
+        "mr": { "text": "शुभ सकाळ", "transliteration": "Shubh sakal" }
+      }
+    },
+    {
+      "id": "greet-03",
+      "category": "Basic Greetings",
+      "emergency": false,
+      "english": "Thank you very much",
+      "translations": {
+        "hi": { "text": "आपका बहुत धन्यवाद", "transliteration": "Aapka bahut dhanyavaad" },
+        "pa": { "text": "ਤੁਹਾਡਾ ਬਹੁਤ ਧੰਨਵਾਦ", "transliteration": "Tuhada bahut dhanvaad" },
+        "bn": { "text": "আপনাকে অনেক ধন্যবাদ", "transliteration": "Apnake onek dhonyobad" },
+        "ta": { "text": "மிக்க நன்றி", "transliteration": "Mikka nandri" },
+        "te": { "text": "చాలా ధన్యవాదాలు", "transliteration": "Chaala dhanyavaadaalu" },
+        "mr": { "text": "खूप खूप धन्यवाद", "transliteration": "Khoop khoop dhanyavaad" }
+      }
+    },
+    {
+      "id": "greet-04",
+      "category": "Basic Greetings",
+      "emergency": false,
+      "english": "Please help me",
+      "translations": {
+        "hi": { "text": "कृपया मेरी मदद कीजिए", "transliteration": "Kripaya meri madad kijiye" },
+        "pa": { "text": "ਕਿਰਪਾ ਕਰਕੇ ਮੇਰੀ ਮਦਦ ਕਰੋ", "transliteration": "Kirpa karke meri madad karo" },
+        "bn": { "text": "দয়া করে আমাকে সাহায্য করুন", "transliteration": "Doya kore amake sahajyo korun" },
+        "ta": { "text": "தயவுசெய்து எனக்கு உதவுங்கள்", "transliteration": "Dayavuseydu enakku udavungal" },
+        "te": { "text": "దయచేసి నాకు సహాయం చేయండి", "transliteration": "Dayachesi naaku sahaayam cheyandi" },
+        "mr": { "text": "कृपया मला मदत करा", "transliteration": "Kripaya mala madat kara" }
+      }
+    },
+    {
+      "id": "greet-05",
+      "category": "Basic Greetings",
+      "emergency": false,
+      "english": "Excuse me",
+      "translations": {
+        "hi": { "text": "माफ़ कीजिए", "transliteration": "Maaf kijiye" },
+        "pa": { "text": "ਮਾਫ਼ ਕਰਨਾ", "transliteration": "Maaf karna" },
+        "bn": { "text": "মাফ করবেন", "transliteration": "Maaf korben" },
+        "ta": { "text": "மன்னிக்கவும்", "transliteration": "Mannikkavum" },
+        "te": { "text": "క్షమించండి", "transliteration": "Kshaminchandi" },
+        "mr": { "text": "माफ करा", "transliteration": "Maaf kara" }
+      }
+    },
+    {
+      "id": "greet-06",
+      "category": "Basic Greetings",
+      "emergency": false,
+      "english": "Do you speak English?",
+      "translations": {
+        "hi": { "text": "क्या आप अंग्रेज़ी बोलते हैं?", "transliteration": "Kya aap angrezi bolte hain?" },
+        "pa": { "text": "ਕੀ ਤੁਸੀਂ ਅੰਗਰੇਜ਼ੀ ਬੋਲਦੇ ਹੋ?", "transliteration": "Ki tusi angrezi bolde ho?" },
+        "bn": { "text": "আপনি কি ইংরেজি বলেন?", "transliteration": "Apni ki ingreji bolen?" },
+        "ta": { "text": "நீங்கள் ஆங்கிலம் பேசுவீர்களா?", "transliteration": "Neengal aangilam pesuveergala?" },
+        "te": { "text": "మీరు ఇంగ్లీష్ మాట్లాడతారా?", "transliteration": "Meeru English maatlaadathaara?" },
+        "mr": { "text": "तुम्ही इंग्रजी बोलता का?", "transliteration": "Tumhi ingraji bolta ka?" }
+      }
+    },
+    {
+      "id": "greet-07",
+      "category": "Basic Greetings",
+      "emergency": false,
+      "english": "I do not understand",
+      "translations": {
+        "hi": { "text": "मुझे समझ नहीं आया", "transliteration": "Mujhe samajh nahin aaya" },
+        "pa": { "text": "ਮੈਨੂੰ ਸਮਝ ਨਹੀਂ ਆਇਆ", "transliteration": "Mainu samajh nahin aaya" },
+        "bn": { "text": "আমি বুঝতে পারছি না", "transliteration": "Ami bujhte parchi na" },
+        "ta": { "text": "எனக்குப் புரியவில்லை", "transliteration": "Enakku puriyavillai" },
+        "te": { "text": "నాకు అర్థం కాలేదు", "transliteration": "Naaku ardham kaaledu" },
+        "mr": { "text": "मला समजले नाही", "transliteration": "Mala samajle nahi" }
+      }
+    },
+    {
+      "id": "greet-08",
+      "category": "Basic Greetings",
+      "emergency": false,
+      "english": "Nice to meet you",
+      "translations": {
+        "hi": { "text": "आपसे मिलकर अच्छा लगा", "transliteration": "Aapse milkar achha laga" },
+        "pa": { "text": "ਤੁਹਾਨੂੰ ਮਿਲ ਕੇ ਵਧੀਆ ਲੱਗਿਆ", "transliteration": "Tuhanu mil ke vadhiya laggya" },
+        "bn": { "text": "আপনার সাথে দেখা হয়ে ভালো লাগলো", "transliteration": "Apnar sathe dekha hoye bhalo laglo" },
+        "ta": { "text": "உங்களைச் சந்தித்ததில் மகிழ்ச்சி", "transliteration": "Ungalai sandhithadil magizhchi" },
+        "te": { "text": "మిమ్మల్ని కలవడం సంతోషంగా ఉంది", "transliteration": "Mimmalni kalavadam santhoshanga undi" },
+        "mr": { "text": "तुम्हाला भेटून आनंद झाला", "transliteration": "Tumhala bhetun aanand jhala" }
+      }
+    },
+    {
+      "id": "dir-01",
+      "category": "Directions",
+      "emergency": false,
+      "english": "Where is the railway station?",
+      "translations": {
+        "hi": { "text": "रेलवे स्टेशन कहाँ है?", "transliteration": "Railway station kahan hai?" },
+        "pa": { "text": "ਰੇਲਵੇ ਸਟੇਸ਼ਨ ਕਿੱਥੇ ਹੈ?", "transliteration": "Railway station kitthe hai?" },
+        "bn": { "text": "রেলওয়ে স্টেশন কোথায়?", "transliteration": "Railway station kothay?" },
+        "ta": { "text": "ரயில் நிலையம் எங்கே உள்ளது?", "transliteration": "Rayil nilaiyam enge ulladhu?" },
+        "te": { "text": "రైల్వే స్టేషన్ ఎక్కడ ఉంది?", "transliteration": "Railway station ekkada undi?" },
+        "mr": { "text": "रेल्वे स्टेशन कुठे आहे?", "transliteration": "Railway station kuthe aahe?" }
+      }
+    },
+    {
+      "id": "dir-02",
+      "category": "Directions",
+      "emergency": false,
+      "english": "Where is the nearest hospital?",
+      "translations": {
+        "hi": { "text": "सबसे नज़दीकी अस्पताल कहाँ है?", "transliteration": "Sabse nazdeeki aspatal kahan hai?" },
+        "pa": { "text": "ਸਭ ਤੋਂ ਨੇੜਲਾ ਹਸਪਤਾਲ ਕਿੱਥੇ ਹੈ?", "transliteration": "Sabh ton nerla haspataal kitthe hai?" },
+        "bn": { "text": "সবচেয়ে কাছের হাসপাতাল কোথায়?", "transliteration": "Sobcheye kacher hashpatal kothay?" },
+        "ta": { "text": "அருகிலுள்ள மருத்துவமனை எங்கே உள்ளது?", "transliteration": "Arugilulla maruthuvamanai enge ulladhu?" },
+        "te": { "text": "దగ్గరలో ఉన్న ఆసుపత్రి ఎక్కడ ఉంది?", "transliteration": "Daggaralo unna aasupatri ekkada undi?" },
+        "mr": { "text": "सर्वात जवळचे रुग्णालय कुठे आहे?", "transliteration": "Sarvaat javalche rugnalaya kuthe aahe?" }
+      }
+    },
+    {
+      "id": "dir-03",
+      "category": "Directions",
+      "emergency": false,
+      "english": "Go straight ahead",
+      "translations": {
+        "hi": { "text": "सीधे आगे जाइए", "transliteration": "Seedhe aage jaiye" },
+        "pa": { "text": "ਸਿੱਧੇ ਅੱਗੇ ਜਾਓ", "transliteration": "Sidhe agge jao" },
+        "bn": { "text": "সোজা সামনে যান", "transliteration": "Soja shamne jan" },
+        "ta": { "text": "நேராக முன்னால் செல்லுங்கள்", "transliteration": "Neraaga munnaal sellungal" },
+        "te": { "text": "తిన్నగా ముందుకు వెళ్ళండి", "transliteration": "Thinnaga munduku vellandi" },
+        "mr": { "text": "सरळ पुढे जा", "transliteration": "Saral pudhe ja" }
+      }
+    },
+    {
+      "id": "dir-04",
+      "category": "Directions",
+      "emergency": false,
+      "english": "Turn left at the next corner",
+      "translations": {
+        "hi": { "text": "अगले मोड़ पर बाएँ मुड़ें", "transliteration": "Agle mod par bayen muden" },
+        "pa": { "text": "ਅਗਲੇ ਮੋੜ ਤੋਂ ਖੱਬੇ ਮੁੜੋ", "transliteration": "Agle mor ton khabbe muro" },
+        "bn": { "text": "পরের মোড়ে বাঁদিকে ঘুরুন", "transliteration": "Porer more bandike ghurun" },
+        "ta": { "text": "அடுத்த முனையில் இடதுபுறம் திரும்பவும்", "transliteration": "Adutha munaiyil idadupuram thirumbavum" },
+        "te": { "text": "తరువాతి మలుపులో ఎడమవైపు తిరగండి", "transliteration": "Tharuvaathi malupulo edamavaipu thiragandi" },
+        "mr": { "text": "पुढच्या कोपऱ्यावर डावीकडे वळा", "transliteration": "Pudhchya kopryavar davikade vala" }
+      }
+    },
+    {
+      "id": "dir-05",
+      "category": "Directions",
+      "emergency": false,
+      "english": "Turn right here",
+      "translations": {
+        "hi": { "text": "यहाँ से दाएँ मुड़ें", "transliteration": "Yahan se dayen muden" },
+        "pa": { "text": "ਇੱਥੋਂ ਸੱਜੇ ਮੁੜੋ", "transliteration": "Itthon sajje muro" },
+        "bn": { "text": "এখান থেকে ডানদিকে ঘুরুন", "transliteration": "Ekhan theke dandike ghurun" },
+        "ta": { "text": "இங்கே வலதுபுறம் திரும்பவும்", "transliteration": "Inge valadupuram thirumbavum" },
+        "te": { "text": "ఇక్కడ కుడివైపు తిరగండి", "transliteration": "Ikkada kudivaipu thiragandi" },
+        "mr": { "text": "इथून उजवीकडे वळा", "transliteration": "Ithun ujvikade vala" }
+      }
+    },
+    {
+      "id": "dir-06",
+      "category": "Directions",
+      "emergency": false,
+      "english": "How far is the airport?",
+      "translations": {
+        "hi": { "text": "हवाई अड्डा कितनी दूर है?", "transliteration": "Hawai adda kitni door hai?" },
+        "pa": { "text": "ਹਵਾਈ ਅੱਡਾ ਕਿੰਨੀ ਦੂਰ ਹੈ?", "transliteration": "Hawai adda kinni door hai?" },
+        "bn": { "text": "বিমানবন্দর কত দূরে?", "transliteration": "Bimanbondor koto doore?" },
+        "ta": { "text": "விமான நிலையம் எவ்வளவு தூரத்தில் உள்ளது?", "transliteration": "Vimaana nilaiyam evvalavu doorathil ulladhu?" },
+        "te": { "text": "విమానాశ్రయం ఎంత దూరంలో ఉంది?", "transliteration": "Vimaanaashrayam entha dooramlo undi?" },
+        "mr": { "text": "विमानतळ किती दूर आहे?", "transliteration": "Vimaantal kiti door aahe?" }
+      }
+    },
+    {
+      "id": "dir-07",
+      "category": "Directions",
+      "emergency": true,
+      "english": "I am lost, please show me the way",
+      "translations": {
+        "hi": { "text": "मैं रास्ता भटक गया हूँ, कृपया रास्ता बताइए", "transliteration": "Main rasta bhatak gaya hoon, kripaya rasta bataiye" },
+        "pa": { "text": "ਮੈਂ ਰਸਤਾ ਭੁੱਲ ਗਿਆ ਹਾਂ, ਕਿਰਪਾ ਕਰਕੇ ਰਸਤਾ ਦੱਸੋ", "transliteration": "Main rasta bhull gaya haan, kirpa karke rasta dasso" },
+        "bn": { "text": "আমি পথ হারিয়েছি, দয়া করে পথ দেখান", "transliteration": "Ami poth hariyechhi, doya kore poth dekhan" },
+        "ta": { "text": "நான் வழி தவறிவிட்டேன், தயவுசெய்து வழி காட்டுங்கள்", "transliteration": "Naan vazhi thavarivitten, dayavuseydu vazhi kaattungal" },
+        "te": { "text": "నేను దారి తప్పాను, దయచేసి దారి చూపించండి", "transliteration": "Nenu daari thappaanu, dayachesi daari choopinchandi" },
+        "mr": { "text": "मी रस्ता चुकलो आहे, कृपया मला मार्ग दाखवा", "transliteration": "Mi rasta chuklo aahe, kripaya mala maarg dakhva" }
+      }
+    },
+    {
+      "id": "trans-01",
+      "category": "Transportation",
+      "emergency": false,
+      "english": "Where is the bus stand?",
+      "translations": {
+        "hi": { "text": "बस अड्डा कहाँ है?", "transliteration": "Bus adda kahan hai?" },
+        "pa": { "text": "ਬੱਸ ਅੱਡਾ ਕਿੱਥੇ ਹੈ?", "transliteration": "Bus adda kitthe hai?" },
+        "bn": { "text": "বাস স্ট্যান্ড কোথায়?", "transliteration": "Bus stand kothay?" },
+        "ta": { "text": "பேருந்து நிலையம் எங்கே உள்ளது?", "transliteration": "Perundhu nilaiyam enge ulladhu?" },
+        "te": { "text": "బస్ స్టాండ్ ఎక్కడ ఉంది?", "transliteration": "Bus stand ekkada undi?" },
+        "mr": { "text": "बस स्थानक कुठे आहे?", "transliteration": "Bus sthanak kuthe aahe?" }
+      }
+    },
+    {
+      "id": "trans-02",
+      "category": "Transportation",
+      "emergency": false,
+      "english": "How much is the taxi fare?",
+      "translations": {
+        "hi": { "text": "टैक्सी का किराया कितना है?", "transliteration": "Taxi ka kiraya kitna hai?" },
+        "pa": { "text": "ਟੈਕਸੀ ਦਾ ਕਿਰਾਇਆ ਕਿੰਨਾ ਹੈ?", "transliteration": "Taxi da kiraya kinna hai?" },
+        "bn": { "text": "ট্যাক্সি ভাড়া কত?", "transliteration": "Taxi bhara koto?" },
+        "ta": { "text": "டாக்ஸி கட்டணம் எவ்வளவு?", "transliteration": "Taxi kattanam evvalavu?" },
+        "te": { "text": "టాక్సీ ఛార్జీ ఎంత?", "transliteration": "Taxi chargee entha?" },
+        "mr": { "text": "टॅक्सीचे भाडे किती आहे?", "transliteration": "Taxiche bhade kiti aahe?" }
+      }
+    },
+    {
+      "id": "trans-03",
+      "category": "Transportation",
+      "emergency": false,
+      "english": "Please take me to this address",
+      "translations": {
+        "hi": { "text": "कृपया मुझे इस पते पर ले चलिए", "transliteration": "Kripaya mujhe is pate par le chaliye" },
+        "pa": { "text": "ਕਿਰਪਾ ਕਰਕੇ ਮੈਨੂੰ ਇਸ ਪਤੇ 'ਤੇ ਲੈ ਚੱਲੋ", "transliteration": "Kirpa karke mainu is pate te lai challo" },
+        "bn": { "text": "দয়া করে আমাকে এই ঠিকানায় নিয়ে চলুন", "transliteration": "Doya kore amake ei thikanay niye cholun" },
+        "ta": { "text": "தயவுசெய்து என்னை இந்த முகவரிக்கு அழைத்துச் செல்லுங்கள்", "transliteration": "Dayavuseydu ennai indha mugavarikku azhaithu sellungal" },
+        "te": { "text": "దయచేసి నన్ను ఈ చిరునామాకు తీసుకెళ్ళండి", "transliteration": "Dayachesi nannu ee chirunaamaaku theesukellandi" },
+        "mr": { "text": "कृपया मला या पत्त्यावर घेऊन चला", "transliteration": "Kripaya mala ya pattyavar gheun chala" }
+      }
+    },
+    {
+      "id": "trans-04",
+      "category": "Transportation",
+      "emergency": false,
+      "english": "When does the next train leave?",
+      "translations": {
+        "hi": { "text": "अगली ट्रेन कब छूटेगी?", "transliteration": "Agli train kab chhootegi?" },
+        "pa": { "text": "ਅਗਲੀ ਗੱਡੀ ਕਦੋਂ ਚੱਲੇਗੀ?", "transliteration": "Agli gaddi kadon challegi?" },
+        "bn": { "text": "পরের ট্রেন কখন ছাড়বে?", "transliteration": "Porer train kokhon chharbe?" },
+        "ta": { "text": "அடுத்த ரயில் எப்போது புறப்படும்?", "transliteration": "Adutha rayil eppodhu purappadum?" },
+        "te": { "text": "తదుపరి రైలు ఎప్పుడు బయలుదేరుతుంది?", "transliteration": "Thadupari railu eppudu bayaluderuthundi?" },
+        "mr": { "text": "पुढची ट्रेन कधी सुटेल?", "transliteration": "Pudhchi train kadhi sutel?" }
+      }
+    },
+    {
+      "id": "trans-05",
+      "category": "Transportation",
+      "emergency": false,
+      "english": "Stop the vehicle here please",
+      "translations": {
+        "hi": { "text": "कृपया गाड़ी यहीं रोकिए", "transliteration": "Kripaya gaadi yahin rokiye" },
+        "pa": { "text": "ਕਿਰਪਾ ਕਰਕੇ ਗੱਡੀ ਇੱਥੇ ਰੋਕੋ", "transliteration": "Kirpa karke gaddi itthe roko" },
+        "bn": { "text": "দয়া করে গাড়িটা এখানে থামান", "transliteration": "Doya kore garita ekhane thaman" },
+        "ta": { "text": "தயவுசெய்து வண்டியை இங்கே நிறுத்துங்கள்", "transliteration": "Dayavuseydu vandiyai inge nirutthungal" },
+        "te": { "text": "దయచేసి వాహనాన్ని ఇక్కడ ఆపండి", "transliteration": "Dayachesi vaahananni ikkada aapandi" },
+        "mr": { "text": "कृपया गाडी इथे थांबवा", "transliteration": "Kripaya gaadi ithe thambva" }
+      }
+    },
+    {
+      "id": "trans-06",
+      "category": "Transportation",
+      "emergency": true,
+      "english": "I missed my train, where is the ticket counter?",
+      "translations": {
+        "hi": { "text": "मेरी ट्रेन छूट गई है, टिकट काउंटर कहाँ है?", "transliteration": "Meri train chhoot gayi hai, ticket counter kahan hai?" },
+        "pa": { "text": "ਮੇਰੀ ਗੱਡੀ ਨਿਕਲ ਗਈ ਹੈ, ਟਿਕਟ ਕਾਊਂਟਰ ਕਿੱਥੇ ਹੈ?", "transliteration": "Meri gaddi nikal gayi hai, ticket counter kitthe hai?" },
+        "bn": { "text": "আমার ট্রেন মিস হয়ে গেছে, টিকিট কাউন্টার কোথায়?", "transliteration": "Amar train miss hoye geche, ticket counter kothay?" },
+        "ta": { "text": "நான் ரயிலைத் தவறவிட்டேன், டிக்கெட் கவுண்டர் எங்கே?", "transliteration": "Naan rayilai thavaravitten, ticket counter enge?" },
+        "te": { "text": "నా రైలు మిస్ అయింది, టికెట్ కౌంటర్ ఎక్కడ ఉంది?", "transliteration": "Naa railu miss ayindi, ticket counter ekkada undi?" },
+        "mr": { "text": "माझी ट्रेन चुकली आहे, तिकीट काउंटर कुठे आहे?", "transliteration": "Majhi train chukli aahe, ticket counter kuthe aahe?" }
+      }
+    },
+    {
+      "id": "hotel-01",
+      "category": "Hotels",
+      "emergency": false,
+      "english": "I have a hotel reservation",
+      "translations": {
+        "hi": { "text": "मेरा होटल में आरक्षण है", "transliteration": "Mera hotel mein aarakshan hai" },
+        "pa": { "text": "ਮੇਰੀ ਹੋਟਲ ਵਿੱਚ ਬੁਕਿੰਗ ਹੈ", "transliteration": "Meri hotel vich booking hai" },
+        "bn": { "text": "হোটেলে আমার বুকিং আছে", "transliteration": "Hotele amar booking achhe" },
+        "ta": { "text": "எனக்கு ஹோட்டலில் முன்பதிவு உள்ளது", "transliteration": "Enakku hotelil munpadhivu ulladhu" },
+        "te": { "text": "నాకు హోటల్‌లో రిజర్వేషన్ ఉంది", "transliteration": "Naaku hotello reservation undi" },
+        "mr": { "text": "माझे हॉटेलमध्ये आरक्षण आहे", "transliteration": "Majhe hotelmadhye aarakshan aahe" }
+      }
+    },
+    {
+      "id": "hotel-02",
+      "category": "Hotels",
+      "emergency": false,
+      "english": "Do you have a room available tonight?",
+      "translations": {
+        "hi": { "text": "क्या आज रात के लिए कमरा उपलब्ध है?", "transliteration": "Kya aaj raat ke liye kamra uplabdh hai?" },
+        "pa": { "text": "ਕੀ ਅੱਜ ਰਾਤ ਲਈ ਕਮਰਾ ਖਾਲੀ ਹੈ?", "transliteration": "Ki ajj raat layi kamra khaali hai?" },
+        "bn": { "text": "আজ রাতের জন্য কি ঘর খালি আছে?", "transliteration": "Aaj rater jonno ki ghor khali achhe?" },
+        "ta": { "text": "இன்று இரவு தங்குவதற்கு அறை உள்ளதா?", "transliteration": "Indru iravu thanguvadharku arai ulladhaa?" },
+        "te": { "text": "ఈ రాత్రికి గది అందుబాటులో ఉందా?", "transliteration": "Ee raathriki gadi andubaatulo undaa?" },
+        "mr": { "text": "आज रात्रीसाठी खोली उपलब्ध आहे का?", "transliteration": "Aaj ratrisathi kholi uplabdh aahe ka?" }
+      }
+    },
+    {
+      "id": "hotel-03",
+      "category": "Hotels",
+      "emergency": false,
+      "english": "What is the price per night?",
+      "translations": {
+        "hi": { "text": "एक रात का किराया कितना है?", "transliteration": "Ek raat ka kiraya kitna hai?" },
+        "pa": { "text": "ਇੱਕ ਰਾਤ ਦਾ ਕਿਰਾਇਆ ਕਿੰਨਾ ਹੈ?", "transliteration": "Ikk raat da kiraya kinna hai?" },
+        "bn": { "text": "প্রতি রাতের ভাড়া কত?", "transliteration": "Proti rater bhara koto?" },
+        "ta": { "text": "ஒரு இரவுக்குக் கட்டணம் எவ்வளவு?", "transliteration": "Oru iravukku kattanam evvalavu?" },
+        "te": { "text": "ఒక రాత్రికి ధర ఎంత?", "transliteration": "Oka raathriki dhara entha?" },
+        "mr": { "text": "एका रात्रीचे भाडे किती आहे?", "transliteration": "Eka ratriche bhade kiti aahe?" }
+      }
+    },
+    {
+      "id": "hotel-04",
+      "category": "Hotels",
+      "emergency": true,
+      "english": "I locked my key inside the room",
+      "translations": {
+        "hi": { "text": "मेरी चाबी कमरे के अंदर छूट गई है", "transliteration": "Meri chabi kamre ke andar chhoot gayi hai" },
+        "pa": { "text": "ਮੇਰੀ ਚਾਬੀ ਕਮਰੇ ਦੇ ਅੰਦਰ ਰਹਿ ਗਈ ਹੈ", "transliteration": "Meri chaabi kamre de andar reh gayi hai" },
+        "bn": { "text": "আমার চাবি ঘরের ভেতরে আটকে গেছে", "transliteration": "Amar chabi ghorer bhetore atke geche" },
+        "ta": { "text": "என் சாவி அறைக்குள் சிக்கிவிட்டது", "transliteration": "En saavi araikkul sikkivittadhu" },
+        "te": { "text": "నా తాళం చెవి గది లోపల ఉండిపోయింది", "transliteration": "Naa thaalam chevi gadi lopala undipoyindi" },
+        "mr": { "text": "माझी चावी खोलीच्या आत राहिली आहे", "transliteration": "Majhi chavi kholichya aat rahili aahe" }
+      }
+    },
+    {
+      "id": "hotel-05",
+      "category": "Hotels",
+      "emergency": false,
+      "english": "What is the Wi-Fi password?",
+      "translations": {
+        "hi": { "text": "वाई-फाई का पासवर्ड क्या है?", "transliteration": "Wi-Fi ka password kya hai?" },
+        "pa": { "text": "ਵਾਈ-ਫਾਈ ਦਾ ਪਾਸਵਰਡ ਕੀ ਹੈ?", "transliteration": "Wi-Fi da password ki hai?" },
+        "bn": { "text": "ওয়াই-ফাই পাসওয়ার্ড কী?", "transliteration": "Wi-Fi password ki?" },
+        "ta": { "text": "வை-பை கடவுச்சொல் என்ன?", "transliteration": "Wi-Fi kadavuchol enna?" },
+        "te": { "text": "వై-ఫై పాస్‌వర్డ్ ఏమిటి?", "transliteration": "Wi-Fi password emiti?" },
+        "mr": { "text": "वाय-फायचा पासवर्ड काय आहे?", "transliteration": "Wi-Fi cha password kay aahe?" }
+      }
+    },
+    {
+      "id": "food-01",
+      "category": "Food",
+      "emergency": false,
+      "english": "Please give me drinking water",
+      "translations": {
+        "hi": { "text": "कृपया मुझे पीने का पानी दीजिए", "transliteration": "Kripaya mujhe peene ka paani dijiye" },
+        "pa": { "text": "ਕਿਰਪਾ ਕਰਕੇ ਮੈਨੂੰ ਪੀਣ ਵਾਲਾ ਪਾਣੀ ਦਿਓ", "transliteration": "Kirpa karke mainu peen wala paani dio" },
+        "bn": { "text": "দয়া করে আমাকে খাবার জল দিন", "transliteration": "Doya kore amake khabar jol din" },
+        "ta": { "text": "தயவுசெய்து குடிநீர் கொடுங்கள்", "transliteration": "Dayavuseydu kudineer kodungal" },
+        "te": { "text": "దయచేసి తాగే నీళ్ళు ఇవ్వండి", "transliteration": "Dayachesi thaage neellu ivvandi" },
+        "mr": { "text": "कृपया मला पिण्याचे पाणी द्या", "transliteration": "Kripaya mala pinyache paani dya" }
+      }
+    },
+    {
+      "id": "food-02",
+      "category": "Food",
+      "emergency": false,
+      "english": "I am vegetarian",
+      "translations": {
+        "hi": { "text": "मैं शाकाहारी हूँ", "transliteration": "Main shakahari hoon" },
+        "pa": { "text": "ਮੈਂ ਸ਼ਾਕਾਹਾਰੀ ਹਾਂ", "transliteration": "Main shakahari haan" },
+        "bn": { "text": "আমি নিরামিষাশী", "transliteration": "Ami niramishashi" },
+        "ta": { "text": "நான் சைவ உணவு சாப்பிடுபவன்", "transliteration": "Naan saiva unavu saappidubavan" },
+        "te": { "text": "నేను శాకాహారిని", "transliteration": "Nenu shaakahaarini" },
+        "mr": { "text": "मी शाकाहारी आहे", "transliteration": "Mi shakahari aahe" }
+      }
+    },
+    {
+      "id": "food-03",
+      "category": "Food",
+      "emergency": false,
+      "english": "Please make it less spicy",
+      "translations": {
+        "hi": { "text": "कृपया इसे कम तीखा बनाइए", "transliteration": "Kripaya ise kam teekha banaiye" },
+        "pa": { "text": "ਕਿਰਪਾ ਕਰਕੇ ਇਸਨੂੰ ਘੱਟ ਤਿੱਖਾ ਬਣਾਓ", "transliteration": "Kirpa karke isnu ghatt tikkha banao" },
+        "bn": { "text": "দয়া করে ঝাল কম দেবেন", "transliteration": "Doya kore jhal kom deben" },
+        "ta": { "text": "தயவுசெய்து காரம் குறைவாகச் செய்யுங்கள்", "transliteration": "Dayavuseydu kaaram kuraivaaga seyyungal" },
+        "te": { "text": "దయచేసి కారం తక్కువగా వేయండి", "transliteration": "Dayachesi kaaram thakkuvaga veyandi" },
+        "mr": { "text": "कृपया हे कमी तिखट बनवा", "transliteration": "Kripaya he kami tikhat banva" }
+      }
+    },
+    {
+      "id": "food-04",
+      "category": "Food",
+      "emergency": false,
+      "english": "Please bring the bill",
+      "translations": {
+        "hi": { "text": "कृपया बिल ले आइए", "transliteration": "Kripaya bill le aaiye" },
+        "pa": { "text": "ਕਿਰਪਾ ਕਰਕੇ ਬਿੱਲ ਲੈ ਆਓ", "transliteration": "Kirpa karke bill lai aao" },
+        "bn": { "text": "দয়া করে বিলটা আনুন", "transliteration": "Doya kore bilta anun" },
+        "ta": { "text": "தயவுசெய்து பில் கொண்டு வாருங்கள்", "transliteration": "Dayavuseydu bill kondu vaarungal" },
+        "te": { "text": "దయచేసి బిల్లు తీసుకురండి", "transliteration": "Dayachesi billu theesukurandi" },
+        "mr": { "text": "कृपया बिल आणा", "transliteration": "Kripaya bill aana" }
+      }
+    },
+    {
+      "id": "food-05",
+      "category": "Food",
+      "emergency": true,
+      "english": "I have a food allergy to nuts",
+      "translations": {
+        "hi": { "text": "मुझे मेवों से एलर्जी है", "transliteration": "Mujhe mevon se allergy hai" },
+        "pa": { "text": "ਮੈਨੂੰ ਮੇਵਿਆਂ ਤੋਂ ਐਲਰਜੀ ਹੈ", "transliteration": "Mainu meveyan ton allergy hai" },
+        "bn": { "text": "বাদামে আমার অ্যালার্জি আছে", "transliteration": "Badame amar allergy achhe" },
+        "ta": { "text": "எனக்கு கொட்டை வகைகளால் ஒவ்வாமை உள்ளது", "transliteration": "Enakku kottai vagaigalaal ovvaamai ulladhu" },
+        "te": { "text": "నాకు గింజల వల్ల అలర్జీ ఉంది", "transliteration": "Naaku ginjala valla allergy undi" },
+        "mr": { "text": "मला सुक्या मेव्याची ॲलर्जी आहे", "transliteration": "Mala sukya mevyachi allergy aahe" }
+      }
+    },
+    {
+      "id": "med-01",
+      "category": "Medical",
+      "emergency": true,
+      "english": "I need a doctor immediately",
+      "translations": {
+        "hi": { "text": "मुझे तुरंत डॉक्टर की ज़रूरत है", "transliteration": "Mujhe turant doctor ki zaroorat hai" },
+        "pa": { "text": "ਮੈਨੂੰ ਤੁਰੰਤ ਡਾਕਟਰ ਦੀ ਲੋੜ ਹੈ", "transliteration": "Mainu turant doctor di lod hai" },
+        "bn": { "text": "আমার এখনই ডাক্তার দরকার", "transliteration": "Amar ekhoni daktar dorkar" },
+        "ta": { "text": "எனக்கு உடனடியாக மருத்துவர் தேவை", "transliteration": "Enakku udanadiyaaga maruthuvar thevai" },
+        "te": { "text": "నాకు వెంటనే డాక్టర్ అవసరం", "transliteration": "Naaku ventane doctor avasaram" },
+        "mr": { "text": "मला ताबडतोब डॉक्टरांची गरज आहे", "transliteration": "Mala tabadtob doctoranchi garaj aahe" }
+      }
+    },
+    {
+      "id": "med-02",
+      "category": "Medical",
+      "emergency": true,
+      "english": "Please take me to the hospital",
+      "translations": {
+        "hi": { "text": "कृपया मुझे अस्पताल ले चलिए", "transliteration": "Kripaya mujhe aspatal le chaliye" },
+        "pa": { "text": "ਕਿਰਪਾ ਕਰਕੇ ਮੈਨੂੰ ਹਸਪਤਾਲ ਲੈ ਚੱਲੋ", "transliteration": "Kirpa karke mainu haspataal lai challo" },
+        "bn": { "text": "দয়া করে আমাকে হাসপাতালে নিয়ে চলুন", "transliteration": "Doya kore amake hashpatale niye cholun" },
+        "ta": { "text": "தயவுசெய்து என்னை மருத்துவமனைக்கு அழைத்துச் செல்லுங்கள்", "transliteration": "Dayavuseydu ennai maruthuvamanaikku azhaithu sellungal" },
+        "te": { "text": "దయచేసి నన్ను ఆసుపత్రికి తీసుకెళ్ళండి", "transliteration": "Dayachesi nannu aasupathriki theesukellandi" },
+        "mr": { "text": "कृपया मला रुग्णालयात घेऊन चला", "transliteration": "Kripaya mala rugnalayaat gheun chala" }
+      }
+    },
+    {
+      "id": "med-03",
+      "category": "Medical",
+      "emergency": true,
+      "english": "I am having chest pain",
+      "translations": {
+        "hi": { "text": "मेरे सीने में दर्द हो रहा है", "transliteration": "Mere seene mein dard ho raha hai" },
+        "pa": { "text": "ਮੇਰੀ ਛਾਤੀ ਵਿੱਚ ਦਰਦ ਹੋ ਰਿਹਾ ਹੈ", "transliteration": "Meri chhati vich dard ho riha hai" },
+        "bn": { "text": "আমার বুকে ব্যথা হচ্ছে", "transliteration": "Amar buke byatha hochhe" },
+        "ta": { "text": "எனக்கு நெஞ்சு வலி உள்ளது", "transliteration": "Enakku nenju vali ulladhu" },
+        "te": { "text": "నాకు ఛాతీలో నొప్పిగా ఉంది", "transliteration": "Naaku chaathilo noppiga undi" },
+        "mr": { "text": "माझ्या छातीत दुखत आहे", "transliteration": "Majhya chhatit dukhat aahe" }
+      }
+    },
+    {
+      "id": "med-04",
+      "category": "Medical",
+      "emergency": true,
+      "english": "I am allergic to this medicine",
+      "translations": {
+        "hi": { "text": "मुझे इस दवाई से एलर्जी है", "transliteration": "Mujhe is dawai se allergy hai" },
+        "pa": { "text": "ਮੈਨੂੰ ਇਸ ਦਵਾਈ ਤੋਂ ਐਲਰਜੀ ਹੈ", "transliteration": "Mainu is dawai ton allergy hai" },
+        "bn": { "text": "এই ওষুধে আমার অ্যালার্জি আছে", "transliteration": "Ei oshudhe amar allergy achhe" },
+        "ta": { "text": "எனக்கு இந்த மருந்தால் ஒவ்வாமை ஏற்படுகிறது", "transliteration": "Enakku indha marundhaal ovvaamai erpadugiradhu" },
+        "te": { "text": "నాకు ఈ మందు పడదు, అలర్జీ ఉంది", "transliteration": "Naaku ee mandu padadu, allergy undi" },
+        "mr": { "text": "मला या औषधाची ॲलर्जी आहे", "transliteration": "Mala ya aushadhachi allergy aahe" }
+      }
+    },
+    {
+      "id": "med-05",
+      "category": "Medical",
+      "emergency": false,
+      "english": "Where is the nearest pharmacy?",
+      "translations": {
+        "hi": { "text": "सबसे नज़दीकी दवाखाना कहाँ है?", "transliteration": "Sabse nazdeeki dawakhana kahan hai?" },
+        "pa": { "text": "ਸਭ ਤੋਂ ਨੇੜਲੀ ਦਵਾਈਆਂ ਦੀ ਦੁਕਾਨ ਕਿੱਥੇ ਹੈ?", "transliteration": "Sabh ton nerli dawaaiyan di dukaan kitthe hai?" },
+        "bn": { "text": "সবচেয়ে কাছের ওষুধের দোকান কোথায়?", "transliteration": "Sobcheye kacher oshudher dokan kothay?" },
+        "ta": { "text": "அருகிலுள்ள மருந்தகம் எங்கே உள்ளது?", "transliteration": "Arugilulla marundhagam enge ulladhu?" },
+        "te": { "text": "దగ్గరలో ఉన్న మందుల షాపు ఎక్కడ ఉంది?", "transliteration": "Daggaralo unna mandula shopu ekkada undi?" },
+        "mr": { "text": "जवळचे औषधाचे दुकान कुठे आहे?", "transliteration": "Javalche aushadhache dukaan kuthe aahe?" }
+      }
+    },
+    {
+      "id": "med-06",
+      "category": "Medical",
+      "emergency": true,
+      "english": "I cannot breathe properly",
+      "translations": {
+        "hi": { "text": "मुझे ठीक से साँस नहीं आ रही है", "transliteration": "Mujhe theek se saans nahin aa rahi hai" },
+        "pa": { "text": "ਮੈਨੂੰ ਠੀਕ ਤਰ੍ਹਾਂ ਸਾਹ ਨਹੀਂ ਆ ਰਿਹਾ", "transliteration": "Mainu theek tarah saah nahin aa riha" },
+        "bn": { "text": "আমি ঠিকমতো শ্বাস নিতে পারছি না", "transliteration": "Ami thikmoto shwash nite parchi na" },
+        "ta": { "text": "என்னால் சரியாக மூச்சு விட முடியவில்லை", "transliteration": "Ennaal sariyaaga moochu vida mudiyavillai" },
+        "te": { "text": "నాకు సరిగ్గా ఊపిరి అందడం లేదు", "transliteration": "Naaku sarigga oopiri andadam ledu" },
+        "mr": { "text": "मला नीट श्वास घेता येत नाहीये", "transliteration": "Mala neet shwas gheta yet nahiye" }
+      }
+    },
+    {
+      "id": "emerg-01",
+      "category": "Emergency",
+      "emergency": true,
+      "english": "Call an ambulance right now",
+      "translations": {
+        "hi": { "text": "अभी एम्बुलेंस को बुलाइए", "transliteration": "Abhi ambulance ko bulaiye" },
+        "pa": { "text": "ਹੁਣੇ ਐਂਬੂਲੈਂਸ ਬੁਲਾਓ", "transliteration": "Hune ambulance bulao" },
+        "bn": { "text": "এখনই অ্যাম্বুলেন্স ডাকুন", "transliteration": "Ekhoni ambulance dakun" },
+        "ta": { "text": "உடனே ஆம்புலன்ஸை அழையுங்கள்", "transliteration": "Udane ambulancai azhaiyungal" },
+        "te": { "text": "వెంటనే ఆంబులెన్స్‌ను పిలవండి", "transliteration": "Ventane ambulance-nu pilavandi" },
+        "mr": { "text": "लगेच रुग्णवाहिका बोलवा", "transliteration": "Lagech rugnavahika bolva" }
+      }
+    },
+    {
+      "id": "emerg-02",
+      "category": "Emergency",
+      "emergency": true,
+      "english": "Call the police",
+      "translations": {
+        "hi": { "text": "पुलिस को बुलाइए", "transliteration": "Police ko bulaiye" },
+        "pa": { "text": "ਪੁਲਿਸ ਨੂੰ ਬੁਲਾਓ", "transliteration": "Police nu bulao" },
+        "bn": { "text": "পুলিশকে ডাকুন", "transliteration": "Police-ke dakun" },
+        "ta": { "text": "காவல்துறையை அழையுங்கள்", "transliteration": "Kaavalthuraiyai azhaiyungal" },
+        "te": { "text": "పోలీసులను పిలవండి", "transliteration": "Police-lanu pilavandi" },
+        "mr": { "text": "पोलिसांना बोलवा", "transliteration": "Polisanna bolva" }
+      }
+    },
+    {
+      "id": "emerg-03",
+      "category": "Emergency",
+      "emergency": true,
+      "english": "Help! It is an emergency",
+      "translations": {
+        "hi": { "text": "बचाओ! यह एक आपातकालीन स्थिति है", "transliteration": "Bachao! Yah ek aapatkaleen sthiti hai" },
+        "pa": { "text": "ਬਚਾਓ! ਇਹ ਐਮਰਜੈਂਸੀ ਹੈ", "transliteration": "Bachao! Ih emergency hai" },
+        "bn": { "text": "বাঁচান! এটি একটি জরুরি অবস্থা", "transliteration": "Banchan! Eti ekti joruri obostha" },
+        "ta": { "text": "உதவி! இது அவசர நிலை", "transliteration": "Udhavi! Idhu avasara nilai" },
+        "te": { "text": "సహాయం! ఇది అత్యవసర పరిస్థితి", "transliteration": "Sahaayam! Idi athyavasara paristhithi" },
+        "mr": { "text": "वाचवा! ही आणीबाणीची परिस्थिती आहे", "transliteration": "Vachva! Hi aanibanichi paristhiti aahe" }
+      }
+    },
+    {
+      "id": "emerg-04",
+      "category": "Emergency",
+      "emergency": true,
+      "english": "Someone stole my bag and passport",
+      "translations": {
+        "hi": { "text": "किसी ने मेरा बैग और पासपोर्ट चुरा लिया है", "transliteration": "Kisi ne mera bag aur passport chura liya hai" },
+        "pa": { "text": "ਕਿਸੇ ਨੇ ਮੇਰਾ ਬੈਗ ਅਤੇ ਪਾਸਪੋਰਟ ਚੋਰੀ ਕਰ ਲਿਆ ਹੈ", "transliteration": "Kise ne mera bag ate passport chori kar liya hai" },
+        "bn": { "text": "কেউ আমার ব্যাগ এবং পাসপোর্ট চুরি করেছে", "transliteration": "Keu amar bag ebong passport churi korechhe" },
+        "ta": { "text": "யாரோ என் பை மற்றும் பாஸ்போர்ட்டை திருடிவிட்டார்கள்", "transliteration": "Yaaro en pai matrum passport-ai thirudivittaargal" },
+        "te": { "text": "ఎవరో నా బ్యాగ్ మరియు పాస్‌పోర్ట్ దొంగిలించారు", "transliteration": "Evaro naa bag mariyu passport dongilincharu" },
+        "mr": { "text": "कोणीतरी माझी बॅग आणि पासपोर्ट चोरला आहे", "transliteration": "Konitari majhi bag aani passport chorla aahe" }
+      }
+    },
+    {
+      "id": "emerg-05",
+      "category": "Emergency",
+      "emergency": true,
+      "english": "Where is the nearest police station?",
+      "translations": {
+        "hi": { "text": "सबसे नज़दीकी पुलिस थाना कहाँ है?", "transliteration": "Sabse nazdeeki police thana kahan hai?" },
+        "pa": { "text": "ਸਭ ਤੋਂ ਨੇੜਲਾ ਪੁਲਿਸ ਥਾਣਾ ਕਿੱਥੇ ਹੈ?", "transliteration": "Sabh ton nerla police thana kitthe hai?" },
+        "bn": { "text": "সবচেয়ে কাছের থানা কোথায়?", "transliteration": "Sobcheye kacher thana kothay?" },
+        "ta": { "text": "அருகிலுள்ள காவல் நிலையம் எங்கே உள்ளது?", "transliteration": "Arugilulla kaaval nilaiyam enge ulladhu?" },
+        "te": { "text": "దగ్గరలో ఉన్న పోలీస్ స్టేషన్ ఎక్కడ ఉంది?", "transliteration": "Daggaralo unna police station ekkada undi?" },
+        "mr": { "text": "सर्वात जवळचे पोलीस स्टेशन कुठे आहे?", "transliteration": "Sarvaat javalche police station kuthe aahe?" }
+      }
+    },
+    {
+      "id": "emerg-06",
+      "category": "Emergency",
+      "emergency": true,
+      "english": "There has been a road accident",
+      "translations": {
+        "hi": { "text": "यहाँ सड़क दुर्घटना हो गई है", "transliteration": "Yahan sadak durghatna ho gayi hai" },
+        "pa": { "text": "ਇੱਥੇ ਸੜਕ ਹਾਦਸਾ ਹੋ ਗਿਆ ਹੈ", "transliteration": "Itthe sadak haadsa ho gaya hai" },
+        "bn": { "text": "এখানে একটি সড়ক দুর্ঘটনা ঘটেছে", "transliteration": "Ekhane ekti sorok durghotona ghotechhe" },
+        "ta": { "text": "இங்கே சாலை விபத்து நடந்துள்ளது", "transliteration": "Inge saalai vibathu nadandhulladhu" },
+        "te": { "text": "ఇక్కడ రోడ్డు ప్రమాదం జరిగింది", "transliteration": "Ikkada roddu pramaadam jarigindi" },
+        "mr": { "text": "इथे रस्ता अपघात झाला आहे", "transliteration": "Ithe rasta apghaat jhala aahe" }
+      }
+    },
+    {
+      "id": "emerg-07",
+      "category": "Emergency",
+      "emergency": true,
+      "english": "My friend is missing, please help us find them",
+      "translations": {
+        "hi": { "text": "मेरा दोस्त लापता है, कृपया उन्हें ढूँढने में मदद करें", "transliteration": "Mera dost laapata hai, kripaya unhen dhoondhne mein madad karen" },
+        "pa": { "text": "ਮੇਰਾ ਦੋਸਤ ਗੁੰਮ ਗਿਆ ਹੈ, ਕਿਰਪਾ ਕਰਕੇ ਲੱਭਣ ਵਿੱਚ ਮਦਦ ਕਰੋ", "transliteration": "Mera dost gumm gaya hai, kirpa karke labbhan vich madad karo" },
+        "bn": { "text": "আমার বন্ধু নিখোঁজ, দয়া করে তাকে খুঁজতে সাহায্য করুন", "transliteration": "Amar bondhu nikhonj, doya kore take khunjte sahajyo korun" },
+        "ta": { "text": "என் நண்பரைக் காணவில்லை, கண்டுபிடிக்க உதவுங்கள்", "transliteration": "En nanbarai kaanavillai, kandupidikka udavungal" },
+        "te": { "text": "నా స్నేహితుడు కనిపించడం లేదు, వెతకడానికి సహాయం చేయండి", "transliteration": "Naa snehithudu kanipinchadam ledu, vethakadaaniki sahaayam cheyandi" },
+        "mr": { "text": "माझा मित्र हरवला आहे, कृपया शोधायला मदत करा", "transliteration": "Majha mitra haravla aahe, kripaya shodhayla madat kara" }
+      }
+    },
+    {
+      "id": "emerg-08",
+      "category": "Emergency",
+      "emergency": true,
+      "english": "Please let me use your phone to call my family",
+      "translations": {
+        "hi": { "text": "कृपया मुझे अपने परिवार को फ़ोन करने के लिए अपना फ़ोन दें", "transliteration": "Kripaya mujhe apne parivaar ko phone karne ke liye apna phone den" },
+        "pa": { "text": "ਕਿਰਪਾ ਕਰਕੇ ਮੈਨੂੰ ਆਪਣੇ ਪਰਿਵਾਰ ਨੂੰ ਫ਼ੋਨ ਕਰਨ ਲਈ ਆਪਣਾ ਫ਼ੋਨ ਦਿਓ", "transliteration": "Kirpa karke mainu aapne parivaar nu phone karan layi aapna phone dio" },
+        "bn": { "text": "দয়া করে আমার পরিবারকে ফোন করার জন্য আপনার ফোনটি দিন", "transliteration": "Doya kore amar poribarke phone korar jonno apnar phonti din" },
+        "ta": { "text": "என் குடும்பத்தை அழைக்க உங்கள் தொலைபேசியை தர முடியுமா?", "transliteration": "En kudumbathai azhaikka ungal tholaipesiyai thara mudiyumaa?" },
+        "te": { "text": "నా కుటుంబానికి ఫోన్ చేయడానికి మీ ఫోన్ ఇస్తారా?", "transliteration": "Naa kutumbaaniki phone cheyadaaniki mee phone isthaaraa?" },
+        "mr": { "text": "कृपया माझ्या कुटुंबाला फोन करण्यासाठी तुमचा फोन द्या", "transliteration": "Kripaya majhya kutumbala phone karnyasathi tumcha phone dya" }
+      }
+    },
+    {
+      "id": "shop-01",
+      "category": "Shopping",
+      "emergency": false,
+      "english": "How much does this cost?",
+      "translations": {
+        "hi": { "text": "इसकी कीमत कितनी है?", "transliteration": "Iski keemat kitni hai?" },
+        "pa": { "text": "ਇਸਦੀ ਕੀਮਤ ਕਿੰਨੀ ਹੈ?", "transliteration": "Isdi keemat kinni hai?" },
+        "bn": { "text": "এটার দাম কত?", "transliteration": "Etar daam koto?" },
+        "ta": { "text": "இதன் விலை என்ன?", "transliteration": "Idhan vilai enna?" },
+        "te": { "text": "దీని ధర ఎంత?", "transliteration": "Deeni dhara entha?" },
+        "mr": { "text": "याची किंमत किती आहे?", "transliteration": "Yachi kimmat kiti aahe?" }
+      }
+    },
+    {
+      "id": "shop-02",
+      "category": "Shopping",
+      "emergency": false,
+      "english": "Do you accept digital payment or UPI?",
+      "translations": {
+        "hi": { "text": "क्या आप डिजिटल भुगतान या यूपीआई स्वीकार करते हैं?", "transliteration": "Kya aap digital bhugtaan ya UPI sweekar karte hain?" },
+        "pa": { "text": "ਕੀ ਤੁਸੀਂ ਡਿਜੀਟਲ ਭੁਗਤਾਨ ਜਾਂ ਯੂਪੀਆਈ ਲੈਂਦੇ ਹੋ?", "transliteration": "Ki tusi digital bhugtaan jaan UPI lainde ho?" },
+        "bn": { "text": "আপনি কি ডিজিটাল পেমেন্ট বা ইউপিআই নেন?", "transliteration": "Apni ki digital payment ba UPI nen?" },
+        "ta": { "text": "நீங்கள் டிஜிட்டல் பணம் அல்லது யூபிஐ ஏற்கிறீர்களா?", "transliteration": "Neengal digital panam alladhu UPI erkkireergalaa?" },
+        "te": { "text": "మీరు డిజిటల్ పేమెంట్ లేదా యూపీఐ తీసుకుంటారా?", "transliteration": "Meeru digital payment leda UPI theesukuntaaraa?" },
+        "mr": { "text": "तुम्ही डिजिटल पेमेंट किंवा यूपीआय स्वीकारता का?", "transliteration": "Tumhi digital payment kinva UPI sweekarta ka?" }
+      }
+    },
+    {
+      "id": "shop-03",
+      "category": "Shopping",
+      "emergency": false,
+      "english": "Where is the nearest ATM?",
+      "translations": {
+        "hi": { "text": "सबसे नज़दीकी एटीएम कहाँ है?", "transliteration": "Sabse nazdeeki ATM kahan hai?" },
+        "pa": { "text": "ਸਭ ਤੋਂ ਨੇੜਲਾ ਏਟੀਐਮ ਕਿੱਥੇ ਹੈ?", "transliteration": "Sabh ton nerla ATM kitthe hai?" },
+        "bn": { "text": "সবচেয়ে কাছের এটিএম কোথায়?", "transliteration": "Sobcheye kacher ATM kothay?" },
+        "ta": { "text": "அருகிலுள்ள ஏடிஎம் எங்கே உள்ளது?", "transliteration": "Arugilulla ATM enge ulladhu?" },
+        "te": { "text": "దగ్గరలో ఉన్న ఏటీఎం ఎక్కడ ఉంది?", "transliteration": "Daggaralo unna ATM ekkada undi?" },
+        "mr": { "text": "सर्वात जवळचे एटीएम कुठे आहे?", "transliteration": "Sarvaat javalche ATM kuthe aahe?" }
+      }
+    },
+    {
+      "id": "shop-04",
+      "category": "Shopping",
+      "emergency": false,
+      "english": "Can you reduce the price a little?",
+      "translations": {
+        "hi": { "text": "क्या आप कीमत थोड़ी कम कर सकते हैं?", "transliteration": "Kya aap keemat thodi kam kar sakte hain?" },
+        "pa": { "text": "ਕੀ ਤੁਸੀਂ ਕੀਮਤ ਥੋੜ੍ਹੀ ਘੱਟ ਕਰ ਸਕਦੇ ਹੋ?", "transliteration": "Ki tusi keemat thodi ghatt kar sakde ho?" },
+        "bn": { "text": "দামটা কি একটু কমানো যাবে?", "transliteration": "Daamta ki ektu komano jabe?" },
+        "ta": { "text": "விலையைக் கொஞ்சம் குறைக்க முடியுமா?", "transliteration": "Vilaiyai konjam kuraikka mudiyumaa?" },
+        "te": { "text": "ధర కొంచెం తగ్గించగలరా?", "transliteration": "Dhara konchem thagginchagalaraa?" },
+        "mr": { "text": "किंमत थोडी कमी करू शकता का?", "transliteration": "Kimmat thodi kami karu shakta ka?" }
+      }
+    },
+    {
+      "id": "greet-09",
+      "category": "Basic Greetings",
+      "emergency": false,
+      "english": "Hello",
+      "translations": {
+        "hi": { "text": "नमस्ते", "transliteration": "Namaste" },
+        "pa": { "text": "ਸਤ ਸ੍ਰੀ ਅਕਾਲ", "transliteration": "Sat sri akal" },
+        "bn": { "text": "নমস্কার", "transliteration": "Nomoshkar" },
+        "ta": { "text": "வணக்கம்", "transliteration": "Vanakkam" },
+        "te": { "text": "నమస్కారం", "transliteration": "Namaskaram" },
+        "mr": { "text": "नमस्कार", "transliteration": "Namaskar" }
+      }
+    },
+    {
+      "id": "greet-10",
+      "category": "Basic Greetings",
+      "emergency": false,
+      "english": "How are you?",
+      "translations": {
+        "hi": { "text": "आप कैसे हैं?", "transliteration": "Aap kaise hain?" },
+        "pa": { "text": "ਤੁਸੀਂ ਕਿਵੇਂ ਹੋ?", "transliteration": "Tusi kiven ho?" },
+        "bn": { "text": "আপনি কেমন আছেন?", "transliteration": "Apni kemon achhen?" },
+        "ta": { "text": "நீங்கள் எப்படி இருக்கிறீர்கள்?", "transliteration": "Neengal eppadi irukkireergal?" },
+        "te": { "text": "మీరు ఎలా ఉన్నారు?", "transliteration": "Meeru ela unnaru?" },
+        "mr": { "text": "तुम्ही कसे आहात?", "transliteration": "Tumhi kase aahat?" }
+      }
+    },
+    {
+      "id": "greet-11",
+      "category": "Basic Greetings",
+      "emergency": false,
+      "english": "I am fine, thank you",
+      "translations": {
+        "hi": { "text": "मैं ठीक हूँ, धन्यवाद", "transliteration": "Main theek hoon, dhanyavaad" },
+        "pa": { "text": "ਮੈਂ ਠੀਕ ਹਾਂ, ਧੰਨਵਾਦ", "transliteration": "Main theek haan, dhanvaad" },
+        "bn": { "text": "আমি ভালো আছি, ধন্যবাদ", "transliteration": "Ami bhalo achhi, dhonyobad" },
+        "ta": { "text": "நான் நலமாக இருக்கிறேன், நன்றி", "transliteration": "Naan nalamaaga irukkiren, nandri" },
+        "te": { "text": "నేను బాగున్నాను, ధన్యవాదాలు", "transliteration": "Nenu baagunnaanu, dhanyavaadaalu" },
+        "mr": { "text": "मी ठीक आहे, धन्यवाद", "transliteration": "Mi theek aahe, dhanyavaad" }
+      }
+    },
+    {
+      "id": "med-07",
+      "category": "Medical",
+      "emergency": true,
+      "english": "I need medical help",
+      "translations": {
+        "hi": { "text": "मुझे चिकित्सा सहायता की ज़रूरत है", "transliteration": "Mujhe chikitsa sahayata ki zaroorat hai" },
+        "pa": { "text": "ਮੈਨੂੰ ਡਾਕਟਰੀ ਮਦਦ ਦੀ ਲੋੜ ਹੈ", "transliteration": "Mainu daaktari madad di lod hai" },
+        "bn": { "text": "আমার চিকিৎসা সাহায্য প্রয়োজন", "transliteration": "Amar chikitsha sahajyo proyojon" },
+        "ta": { "text": "எனக்கு மருத்துவ உதவி தேவை", "transliteration": "Enakku maruthuva udhavi thevai" },
+        "te": { "text": "నాకు వైద్య సహాయం అవసరం", "transliteration": "Naaku vaidya sahaayam avasaram" },
+        "mr": { "text": "मला वैद्यकीय मदतीची गरज आहे", "transliteration": "Mala vaidyakiy madatichi garaj aahe" }
+      }
+    },
+    {
+      "id": "hotel-06",
+      "category": "Hotels",
+      "emergency": false,
+      "english": "I want to book a hotel",
+      "translations": {
+        "hi": { "text": "मैं एक होटल बुक करना चाहता हूँ", "transliteration": "Main ek hotel book karna chahta hoon" },
+        "pa": { "text": "ਮੈਂ ਇੱਕ ਹੋਟਲ ਬੁੱਕ ਕਰਨਾ ਚਾਹੁੰਦਾ ਹਾਂ", "transliteration": "Main ikk hotel book karna chahunda haan" },
+        "bn": { "text": "আমি একটি হোটেল বুক করতে চাই", "transliteration": "Ami ekti hotel book korte chai" },
+        "ta": { "text": "நான் ஒரு ஹோட்டல் முன்பதிவு செய்ய விரும்புகிறேன்", "transliteration": "Naan oru hotel munpadhivu seyya virumbugiren" },
+        "te": { "text": "నేను ఒక హోటల్ బుక్ చేయాలనుకుంటున్నాను", "transliteration": "Nenu oka hotel book cheyaalanukuntunnaanu" },
+        "mr": { "text": "मला एक हॉटेल बुक करायचे आहे", "transliteration": "Mala ek hotel book karayche aahe" }
+      }
+    },
+    {
+      "id": "dir-08",
+      "category": "Directions",
+      "emergency": false,
+      "english": "Please help me find the airport",
+      "translations": {
+        "hi": { "text": "कृपया हवाई अड्डा खोजने में मेरी मदद करें", "transliteration": "Kripaya hawai adda khojne mein meri madad karen" },
+        "pa": { "text": "ਕਿਰਪਾ ਕਰਕੇ ਹਵਾਈ ਅੱਡਾ ਲੱਭਣ ਵਿੱਚ ਮੇਰੀ ਮਦਦ ਕਰੋ", "transliteration": "Kirpa karke hawai adda labbhan vich meri madad karo" },
+        "bn": { "text": "দয়া করে বিমানবন্দর খুঁজে পেতে আমাকে সাহায্য করুন", "transliteration": "Doya kore bimanbondor khunje pete amake sahajyo korun" },
+        "ta": { "text": "தயவுசெய்து விமான நிலையத்தைக் கண்டுபிடிக்க எனக்கு உதவுங்கள்", "transliteration": "Dayavuseydu vimaana nilaiyathai kandupidikka enakku udavungal" },
+        "te": { "text": "దయచేసి విమానాశ్రయాన్ని కనుగొనడంలో నాకు సహాయం చేయండి", "transliteration": "Dayachesi vimaanaashrayaanni kanugonadamlo naaku sahaayam cheyandi" },
+        "mr": { "text": "कृपया विमानतळ शोधण्यात मला मदत करा", "transliteration": "Kripaya vimaantal shodhnyat mala madat kara" }
+      }
+    },
+    {
+      "id": "dir-09",
+      "category": "Directions",
+      "emergency": false,
+      "english": "Where is the bathroom?",
+      "translations": {
+        "hi": { "text": "शौचालय कहाँ है?", "transliteration": "Shauchalay kahan hai?" },
+        "pa": { "text": "ਬਾਥਰੂਮ ਕਿੱਥੇ ਹੈ?", "transliteration": "Bathroom kitthe hai?" },
+        "bn": { "text": "বাথরুম কোথায়?", "transliteration": "Bathroom kothay?" },
+        "ta": { "text": "கழிப்பறை எங்கே உள்ளது?", "transliteration": "Kazhipparai enge ulladhu?" },
+        "te": { "text": "బాత్రూమ్ ఎక్కడ ఉంది?", "transliteration": "Bathroom ekkada undi?" },
+        "mr": { "text": "स्वच्छतागृह कुठे आहे?", "transliteration": "Swachhatagruh kuthe aahe?" }
+      }
+    }
+  ]
+}

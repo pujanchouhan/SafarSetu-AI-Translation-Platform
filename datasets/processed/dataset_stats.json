@@ -1,0 +1,146 @@
+{
+  "hi": {
+    "language": "hi",
+    "language_name": "Hindi",
+    "total_verified_pairs": 2818,
+    "train_pairs": 2254,
+    "validation_pairs": 282,
+    "test_pairs": 282,
+    "categories": {
+      "General communication": 1793,
+      "Restaurants": 183,
+      "Greetings": 138,
+      "Transportation": 134,
+      "Directions": 129,
+      "Police": 119,
+      "Medical": 108,
+      "Hotels": 82,
+      "Shopping": 68,
+      "Emergencies": 64
+    },
+    "rejected_records": {
+      "duplicates_removed": 2
+    },
+    "unicode_normalization": "NFC"
+  },
+  "pa": {
+    "language": "pa",
+    "language_name": "Punjabi",
+    "total_verified_pairs": 2368,
+    "train_pairs": 1894,
+    "validation_pairs": 237,
+    "test_pairs": 237,
+    "categories": {
+      "General communication": 1823,
+      "Restaurants": 127,
+      "Greetings": 95,
+      "Transportation": 90,
+      "Directions": 81,
+      "Medical": 47,
+      "Hotels": 39,
+      "Shopping": 26,
+      "Emergencies": 25,
+      "Police": 15
+    },
+    "rejected_records": {
+      "duplicates_removed": 1
+    },
+    "unicode_normalization": "NFC"
+  },
+  "bn": {
+    "language": "bn",
+    "language_name": "Bengali",
+    "total_verified_pairs": 2244,
+    "train_pairs": 1794,
+    "validation_pairs": 225,
+    "test_pairs": 225,
+    "categories": {
+      "General communication": 1771,
+      "Restaurants": 119,
+      "Greetings": 89,
+      "Transportation": 76,
+      "Directions": 73,
+      "Medical": 42,
+      "Shopping": 26,
+      "Hotels": 22,
+      "Emergencies": 13,
+      "Police": 13
+    },
+    "rejected_records": {
+      "duplicates_removed": 0
+    },
+    "unicode_normalization": "NFC"
+  },
+  "ta": {
+    "language": "ta",
+    "language_name": "Tamil",
+    "total_verified_pairs": 2260,
+    "train_pairs": 1807,
+    "validation_pairs": 227,
+    "test_pairs": 226,
+    "categories": {
+      "General communication": 1735,
+      "Restaurants": 125,
+      "Greetings": 88,
+      "Transportation": 71,
+      "Directions": 63,
+      "Police": 59,
+      "Medical": 49,
+      "Shopping": 31,
+      "Hotels": 21,
+      "Emergencies": 18
+    },
+    "rejected_records": {
+      "duplicates_removed": 0
+    },
+    "unicode_normalization": "NFC"
+  },
+  "te": {
+    "language": "te",
+    "language_name": "Telugu",
+    "total_verified_pairs": 2119,
+    "train_pairs": 1695,
+    "validation_pairs": 212,
+    "test_pairs": 212,
+    "categories": {
+      "General communication": 1636,
+      "Restaurants": 126,
+      "Greetings": 86,
+      "Transportation": 66,
+      "Directions": 61,
+      "Medical": 45,
+      "Police": 35,
+      "Shopping": 27,
+      "Emergencies": 19,
+      "Hotels": 18
+    },
+    "rejected_records": {
+      "duplicates_removed": 0
+    },
+    "unicode_normalization": "NFC"
+  },
+  "mr": {
+    "language": "mr",
+    "language_name": "Marathi",
+    "total_verified_pairs": 2244,
+    "train_pairs": 1794,
+    "validation_pairs": 225,
+    "test_pairs": 225,
+    "categories": {
+      "General communication": 1796,
+      "Restaurants": 118,
+      "Greetings": 85,
+      "Transportation": 71,
+      "Directions": 66,
+      "Medical": 38,
+      "Hotels": 28,
+      "Shopping": 24,
+      "Emergencies": 12,
+      "Police": 6
+    },
+    "rejected_records": {
+      "duplicates_removed": 0
+    },
+    "unicode_normalization": "NFC"
+  }
+}

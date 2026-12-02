@@ -1,0 +1,24 @@
+{
+  "language": "mr",
+  "language_name": "Marathi",
+  "total_verified_pairs": 2244,
+  "train_pairs": 1794,
+  "validation_pairs": 225,
+  "test_pairs": 225,
+  "categories": {
+    "General communication": 1796,
+    "Restaurants": 118,
+    "Greetings": 85,
+    "Transportation": 71,
+    "Directions": 66,
+    "Medical": 38,
+    "Hotels": 28,
+    "Shopping": 24,
+    "Emergencies": 12,
+    "Police": 6
+  },
+  "rejected_records": {
+    "duplicates_removed": 0
+  },
+  "unicode_normalization": "NFC"
+}

@@ -1,0 +1,50 @@
+version: "3.9"
+
+services:
+  mongodb:
+    image: mongo:7.0
+    container_name: safarsetu-mongodb
+    restart: unless-stopped
+    ports:
+      - "27017:27017"
+    volumes:
+      - safarsetu_mongo_data:/data/db
+
+  backend:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    container_name: safarsetu-backend
+    restart: unless-stopped
+    depends_on:
+      - mongodb
+    environment:
+      FLASK_ENV: production
+      FLASK_PORT: 5000
+      MONGO_URI: mongodb://mongodb:27017/
+      MONGO_DB_NAME: safarsetu
+      SECRET_KEY: ${SECRET_KEY:-change-me-in-production}
+      JWT_SECRET_KEY: ${JWT_SECRET_KEY:-change-me-jwt-in-production}
+      CORS_ORIGINS: http://localhost:5173,http://localhost:3000
+      ALLOW_MONGOMOCK_FALLBACK: "false"
+    ports:
+      - "5000:5000"
+    volumes:
+      - ./ml/checkpoints:/app/ml/checkpoints
+      - ./datasets:/app/datasets
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    container_name: safarsetu-frontend
+    restart: unless-stopped
+    depends_on:
+      - backend
+    environment:
+      VITE_API_BASE_URL: http://localhost:5000/api
+    ports:
+      - "5173:80"
+
+volumes:
+  safarsetu_mongo_data:

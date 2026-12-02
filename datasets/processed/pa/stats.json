@@ -1,0 +1,24 @@
+{
+  "language": "pa",
+  "language_name": "Punjabi",
+  "total_verified_pairs": 2368,
+  "train_pairs": 1894,
+  "validation_pairs": 237,
+  "test_pairs": 237,
+  "categories": {
+    "General communication": 1823,
+    "Restaurants": 127,
+    "Greetings": 95,
+    "Transportation": 90,
+    "Directions": 81,
+    "Medical": 47,
+    "Hotels": 39,
+    "Shopping": 26,
+    "Emergencies": 25,
+    "Police": 15
+  },
+  "rejected_records": {
+    "duplicates_removed": 1
+  },
+  "unicode_normalization": "NFC"
+}

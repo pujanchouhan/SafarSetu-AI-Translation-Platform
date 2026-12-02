@@ -1,0 +1,576 @@
+English,Target_Language,Category
+Hello,नमस्ते,Greetings
+Hello how are you?,नमस्ते आप कैसे हैं?,Greetings
+I am fine thank you.,मैं ठीक हूँ धन्यवाद।,Greetings
+Good morning,सुप्रभात,Greetings
+Good afternoon,नमस्कार,Greetings
+Good evening,शुभ संध्या,Greetings
+Good night,शुभ रात्रि,Greetings
+Nice to meet you.,आपसे मिलकर अच्छा लगा।,Greetings
+Welcome to our city.,हमारे शहर में आपका स्वागत है।,Greetings
+What is your name?,आपका नाम क्या है?,Greetings
+My name is Rahul.,मेरा नाम राहुल है।,Greetings
+My name is Priya.,मेरा नाम प्रिया है।,Greetings
+Where are you from?,आप कहाँ से हैं?,Greetings
+I am from Delhi.,मैं दिल्ली से हूँ।,Greetings
+I am visiting India.,मैं भारत घूमने आया हूँ।,Greetings
+Thank you very much.,आपका बहुत धन्यवाद।,Greetings
+You are welcome.,आपका स्वागत है।,Greetings
+Excuse me please.,माफ़ कीजिए कृपया।,Greetings
+I am sorry.,मुझे खेद है।,Greetings
+No problem at all.,कोई बात नहीं।,Greetings
+Please speak slowly.,कृपया धीरे बोलिए।,Greetings
+Do you speak English?,क्या आप अंग्रेज़ी बोलते हैं?,Greetings
+I speak a little Hindi.,मैं थोड़ी हिंदी बोलता हूँ।,Greetings
+I do not understand.,मुझे समझ नहीं आया।,Greetings
+Please say that again.,कृपया वह फिर से कहिए।,Greetings
+Have a safe journey.,आपकी यात्रा सुरक्षित हो।,Greetings
+See you soon.,जल्द ही मिलेंगे।,Greetings
+Goodbye,अलविदा,Greetings
+How is your family?,आपका परिवार कैसा है?,Greetings
+Everything is good here.,यहाँ सब कुछ ठीक है।,Greetings
+May I sit here?,क्या मैं यहाँ बैठ सकता हूँ?,Greetings
+Please come inside.,कृपया अंदर आइए।,Greetings
+Have a nice day.,आपका दिन शुभ हो।,Greetings
+Thank you for your help.,आपकी मदद के लिए धन्यवाद।,Greetings
+Can I ask you a question?,क्या मैं आपसे एक सवाल पूछ सकता हूँ?,Greetings
+Yes please ask.,हाँ कृपया पूछिए।,Greetings
+I am a tourist here.,मैं यहाँ एक पर्यटक हूँ।,Greetings
+I came here for work.,मैं यहाँ काम के लिए आया हूँ।,Greetings
+I am new to this place.,मैं इस जगह पर नया हूँ।,Greetings
+It is nice weather today.,आज मौसम बहुत अच्छा है।,Greetings
+It is very hot today.,आज बहुत गर्मी है।,Greetings
+It is raining outside.,बाहर बारिश हो रही है।,Greetings
+Please wait a minute.,कृपया एक मिनट रुकिए।,Greetings
+I am glad to meet you.,मुझे आपसे मिलकर खुशी हुई।,Greetings
+Take care of yourself.,अपना ख्याल रखिए।,Greetings
+See you tomorrow morning.,कल सुबह मिलते हैं।,Greetings
+Good luck with your work.,आपके काम के लिए शुभकामनाएँ।,Greetings
+How long are you staying here?,आप यहाँ कितने दिन रुक रहे हैं?,Greetings
+I am staying for three days.,मैं तीन दिन के लिए रुक रहा हूँ।,Greetings
+Where do you live?,आप कहाँ रहते हैं?,Greetings
+Where is the railway station?,रेलवे स्टेशन कहाँ है?,Directions
+Where is the bus stand?,बस अड्डा कहाँ है?,Directions
+Where is the nearest hospital?,सबसे नज़दीकी अस्पताल कहाँ है?,Directions
+Where is the police station?,पुलिस थाना कहाँ है?,Directions
+Where is the airport?,हवाई अड्डा कहाँ है?,Directions
+Where is the market?,बाज़ार कहाँ है?,Directions
+Where is the nearest pharmacy?,सबसे नज़दीकी दवाखाना कहाँ है?,Directions
+Where is the nearest ATM?,सबसे नज़दीकी एटीएम कहाँ है?,Directions
+Where is the post office?,डाकघर कहाँ है?,Directions
+Where is the main road?,मुख्य सड़क कहाँ है?,Directions
+Where is the metro station?,मेट्रो स्टेशन कहाँ है?,Directions
+Where is the exit gate?,निकास द्वार कहाँ है?,Directions
+Where is the entrance gate?,प्रवेश द्वार कहाँ है?,Directions
+Where is the washroom?,शौचालय कहाँ है?,Directions
+How far is the railway station?,रेलवे स्टेशन कितनी दूर है?,Directions
+How far is the airport?,हवाई अड्डा कितनी दूर है?,Directions
+How far is the hospital?,अस्पताल कितनी दूर है?,Directions
+How far is the city center?,शहर का केंद्र कितनी दूर है?,Directions
+Is it far from here?,क्या वह यहाँ से दूर है?,Directions
+Is it near here?,क्या वह यहाँ के पास है?,Directions
+Can I walk there?,क्या मैं वहाँ पैदल जा सकता हूँ?,Directions
+How many minutes does it take?,वहाँ जाने में कितने मिनट लगते हैं?,Directions
+It takes ten minutes on foot.,पैदल जाने में दस मिनट लगते हैं।,Directions
+Go straight ahead.,सीधे आगे जाइए।,Directions
+Keep going straight.,सीधे चलते रहिए।,Directions
+Turn left at the corner.,मोड़ पर बाएँ मुड़ें।,Directions
+Turn right at the corner.,मोड़ पर दाएँ मुड़ें।,Directions
+Turn left here.,यहाँ से बाएँ मुड़ें।,Directions
+Turn right here.,यहाँ से दाएँ मुड़ें।,Directions
+Take the next left turn.,अगला बायाँ मोड़ लें।,Directions
+Take the next right turn.,अगला दायाँ मोड़ लें।,Directions
+Cross the bridge ahead.,आगे का पुल पार कीजिए।,Directions
+Cross the road carefully.,सड़क ध्यान से पार कीजिए।,Directions
+It is next to the bank.,यह बैंक के बगल में है।,Directions
+It is opposite the temple.,यह मंदिर के सामने है।,Directions
+It is behind the school.,यह स्कूल के पीछे है।,Directions
+It is in front of the park.,यह पार्क के सामने है।,Directions
+Please show me on the map.,कृपया मुझे नक्शे पर दिखाइए।,Directions
+Am I going the right way?,क्या मैं सही रास्ते पर जा रहा हूँ?,Directions
+You are going the wrong way.,आप गलत रास्ते पर जा रहे हैं।,Directions
+Go back two hundred meters.,दो सौ मीटर पीछे जाइए।,Directions
+Stop near that red building.,उस लाल इमारत के पास रुकिए।,Directions
+I am looking for this address.,मैं यह पता ढूँढ रहा हूँ।,Directions
+I am lost please help me.,मैं रास्ता भटक गया हूँ कृपया मेरी मदद करें।,Directions
+Can you show me the way?,क्या आप मुझे रास्ता बता सकते हैं?,Directions
+Which road goes to the station?,स्टेशन के लिए कौन सी सड़क जाती है?,Directions
+Follow this street straight.,इस गली में सीधे चलिए।,Directions
+It is on the left side.,यह बाईं तरफ़ है।,Directions
+It is on the right side.,यह दाईं तरफ़ है।,Directions
+The building is near the gate.,इमारत गेट के पास है।,Directions
+How much is the taxi fare?,टैक्सी का किराया कितना है?,Transportation
+How much is the auto fare?,ऑटो का किराया कितना है?,Transportation
+Please take me to the station.,कृपया मुझे स्टेशन ले चलिए।,Transportation
+Please take me to the airport.,कृपया मुझे हवाई अड्डे ले चलिए।,Transportation
+Please take me to this address.,कृपया मुझे इस पते पर ले चलिए।,Transportation
+Please take me to the hotel.,कृपया मुझे होटल ले चलिए।,Transportation
+Stop the car here please.,कृपया गाड़ी यहीं रोकिए।,Transportation
+Stop the bus at the next stop.,अगले स्टॉप पर बस रोकिए।,Transportation
+When does the next train leave?,अगली ट्रेन कब छूटेगी?,Transportation
+When does the next bus arrive?,अगली बस कब आएगी?,Transportation
+Where is the ticket counter?,टिकट काउंटर कहाँ है?,Transportation
+I want one ticket to Jaipur.,मुझे जयपुर का एक टिकट चाहिए।,Transportation
+I want two tickets to Mumbai.,मुझे मुंबई के दो टिकट चाहिए।,Transportation
+How much does one ticket cost?,एक टिकट की कीमत कितनी है?,Transportation
+Is this seat empty?,क्या यह सीट खाली है?,Transportation
+Which platform is the train on?,ट्रेन किस प्लेटफ़ॉर्म पर है?,Transportation
+Is the train on time?,क्या ट्रेन समय पर है?,Transportation
+The train is thirty minutes late.,ट्रेन तीस मिनट देर से है।,Transportation
+Which bus goes to the market?,बाज़ार के लिए कौन सी बस जाती है?,Transportation
+Does this bus go to the hospital?,क्या यह बस अस्पताल जाती है?,Transportation
+Please turn on the meter.,कृपया मीटर चालू कीजिए।,Transportation
+That fare is too high.,यह किराया बहुत ज़्यादा है।,Transportation
+Let us agree on two hundred rupees.,दो सौ रुपये में तय करते हैं।,Transportation
+How long will the journey take?,यात्रा में कितना समय लगेगा?,Transportation
+It will take one hour.,इसमें एक घंटा लगेगा।,Transportation
+Please drive slowly.,कृपया गाड़ी धीरे चलाइए।,Transportation
+Please wait here for five minutes.,कृपया यहाँ पाँच मिनट इंतज़ार कीजिए।,Transportation
+Put my bag in the trunk.,मेरा बैग डिक्की में रख दीजिए।,Transportation
+I missed my train.,मेरी ट्रेन छूट गई है।,Transportation
+I missed my bus.,मेरी बस छूट गई है।,Transportation
+Where can I find a taxi?,मुझे टैक्सी कहाँ मिल सकती है?,Transportation
+Where is the rickshaw stand?,रिक्शा स्टैंड कहाँ है?,Transportation
+I want to rent a car.,मैं एक कार किराए पर लेना चाहता हूँ।,Transportation
+Is there a direct train?,क्या कोई सीधी ट्रेन है?,Transportation
+Where should I get off?,मुझे कहाँ उतरना चाहिए?,Transportation
+Tell me when my stop comes.,मेरा स्टॉप आने पर मुझे बता दीजिए।,Transportation
+Is parking available here?,क्या यहाँ पार्किंग उपलब्ध है?,Transportation
+Where is the luggage counter?,सामान घर कहाँ है?,Transportation
+My train leaves at six.,मेरी ट्रेन छह बजे छूटती है।,Transportation
+My flight is at ten tonight.,मेरी उड़ान आज रात दस बजे है।,Transportation
+Is this the right bus?,क्या यह सही बस है?,Transportation
+The road is blocked ahead.,आगे सड़क बंद है।,Transportation
+Take the highway to Pune.,पुणे के लिए राजमार्ग लें।,Transportation
+Can you drop me at the gate?,क्या आप मुझे गेट पर छोड़ सकते हैं?,Transportation
+Keep the change.,बाकी पैसे रख लीजिए।,Transportation
+I need a receipt for the ride.,मुझे सवारी की रसीद चाहिए।,Transportation
+The traffic is very heavy today.,आज ट्रैफ़िक बहुत ज़्यादा है।,Transportation
+Where is the waiting room?,प्रतीक्षालय कहाँ है?,Transportation
+Is there a sleeper coach available?,क्या स्लीपर कोच उपलब्ध है?,Transportation
+Please open the window.,कृपया खिड़की खोल दीजिए।,Transportation
+I have a hotel reservation.,मेरा होटल में आरक्षण है।,Hotels
+Do you have a room available?,क्या आपके पास कोई कमरा उपलब्ध है?,Hotels
+Do you have a room for tonight?,क्या आज रात के लिए कमरा उपलब्ध है?,Hotels
+I want a single room.,मुझे एक सिंगल कमरा चाहिए।,Hotels
+I want a double room.,मुझे एक डबल कमरा चाहिए।,Hotels
+What is the price per night?,एक रात का किराया कितना है?,Hotels
+Does the price include breakfast?,क्या इस किराए में नाश्ता शामिल है?,Hotels
+Can I see the room first?,क्या मैं पहले कमरा देख सकता हूँ?,Hotels
+I will stay for two nights.,मैं दो रातों के लिए रुकूँगा।,Hotels
+I will stay for five days.,मैं पाँच दिन के लिए रुकूँगा।,Hotels
+Please give me the room key.,कृपया मुझे कमरे की चाबी दीजिए।,Hotels
+I locked my key inside the room.,मेरी चाबी कमरे के अंदर छूट गई है।,Hotels
+What is the Wi-Fi password?,वाई-फाई का पासवर्ड क्या है?,Hotels
+The Wi-Fi is not working.,वाई-फाई काम नहीं कर रहा है।,Hotels
+The air conditioner is not working.,एयर कंडीशनर काम नहीं कर रहा है।,Hotels
+There is no hot water.,गरम पानी नहीं आ रहा है।,Hotels
+There is no water in the bathroom.,बाथरूम में पानी नहीं आ रहा है।,Hotels
+Please clean my room.,कृपया मेरा कमरा साफ़ करवा दीजिए।,Hotels
+Please bring an extra blanket.,कृपया एक अतिरिक्त कंबल ले आइए।,Hotels
+Please bring two clean towels.,कृपया दो साफ़ तौलिए ले आइए।,Hotels
+Please bring a pillow.,कृपया एक तकिया ले आइए।,Hotels
+What time is check-in?,चेक-इन का समय क्या है?,Hotels
+What time is check-out?,चेक-आउट का समय क्या है?,Hotels
+Can I have a late check-out?,क्या मुझे देर से चेक-आउट मिल सकता है?,Hotels
+Can you keep my luggage here?,क्या आप मेरा सामान यहाँ रख सकते हैं?,Hotels
+Is there an elevator in the hotel?,क्या होटल में लिफ़्ट है?,Hotels
+Which floor is my room on?,मेरा कमरा किस मंज़िल पर है?,Hotels
+My room is on the third floor.,मेरा कमरा तीसरी मंज़िल पर है।,Hotels
+Is the hotel safe at night?,क्या रात में होटल सुरक्षित है?,Hotels
+Please call a taxi for tomorrow morning.,कृपया कल सुबह के लिए टैक्सी बुला दीजिए।,Hotels
+I want to pay by card.,मैं कार्ड से भुगतान करना चाहता हूँ।,Hotels
+I want to pay in cash.,मैं नकद भुगतान करना चाहता हूँ।,Hotels
+Please give me my bill.,कृपया मुझे मेरा बिल दीजिए।,Hotels
+There is a mistake in the bill.,बिल में एक गलती है।,Hotels
+The room is too noisy.,कमरे में बहुत शोर है।,Hotels
+Can I change my room?,क्या मैं अपना कमरा बदल सकता हूँ?,Hotels
+Do you have a quiet room?,क्या आपके पास कोई शांत कमरा है?,Hotels
+The light is not working.,बत्ती नहीं जल रही है।,Hotels
+The door lock is broken.,दरवाज़े का ताला टूटा हुआ है।,Hotels
+Please wake me up at six.,कृपया मुझे छह बजे जगा दीजिए।,Hotels
+Is drinking water provided?,क्या पीने का पानी दिया जाता है?,Hotels
+Where is the dining hall?,भोजन कक्ष कहाँ है?,Hotels
+I am checking out now.,मैं अभी चेक-आउट कर रहा हूँ।,Hotels
+Everything in the hotel was great.,होटल में सब कुछ बहुत अच्छा था।,Hotels
+Can I extend my stay by one day?,क्या मैं अपना प्रवास एक दिन बढ़ा सकता हूँ?,Hotels
+Do you need my ID card?,क्या आपको मेरा पहचान पत्र चाहिए?,Hotels
+Here is my passport.,यह मेरा पासपोर्ट है।,Hotels
+Is room service available?,क्या रूम सर्विस उपलब्ध है?,Hotels
+Please send tea to my room.,कृपया मेरे कमरे में चाय भेज दीजिए।,Hotels
+Thank you for the warm hospitality.,अच्छे आतिथ्य के लिए धन्यवाद।,Hotels
+I am very hungry.,मुझे बहुत भूख लगी है।,Restaurants
+I am thirsty.,मुझे प्यास लगी है।,Restaurants
+Please give me drinking water.,कृपया मुझे पीने का पानी दीजिए।,Restaurants
+Can I see the menu please?,क्या मैं मेन्यू देख सकता हूँ कृपया?,Restaurants
+I am vegetarian.,मैं शाकाहारी हूँ।,Restaurants
+I do not eat meat.,मैं मांस नहीं खाता हूँ।,Restaurants
+Please make it less spicy.,कृपया इसे कम तीखा बनाइए।,Restaurants
+Please do not add sugar.,कृपया चीनी मत डालिए।,Restaurants
+Is this food fresh?,क्या यह खाना ताज़ा है?,Restaurants
+Is this water safe to drink?,क्या यह पानी पीने के लिए सुरक्षित है?,Restaurants
+I want a bottle of mineral water.,मुझे मिनरल वाटर की एक बोतल चाहिए।,Restaurants
+Please bring hot tea.,कृपया गरम चाय ले आइए।,Restaurants
+Please bring one cup of coffee.,कृपया एक कप कॉफ़ी ले आइए।,Restaurants
+What is today's special dish?,आज का विशेष व्यंजन क्या है?,Restaurants
+I would like rice and dal.,मुझे चावल और दाल चाहिए।,Restaurants
+Please bring two rotis.,कृपया दो रोटी ले आइए।,Restaurants
+Can I get some fresh fruit?,क्या मुझे कुछ ताज़े फल मिल सकते हैं?,Restaurants
+This food is very delicious.,यह खाना बहुत स्वादिष्ट है।,Restaurants
+The food is too salty.,खाने में नमक बहुत ज़्यादा है।,Restaurants
+The food is cold.,खाना ठंडा है।,Restaurants
+Please heat this food.,कृपया इस खाने को गरम कर दीजिए।,Restaurants
+Please bring a clean spoon.,कृपया एक साफ़ चम्मच ले आइए।,Restaurants
+Please bring a glass and plate.,कृपया एक गिलास और प्लेट ले आइए।,Restaurants
+Please bring some napkins.,कृपया कुछ नैपकिन ले आइए।,Restaurants
+I have a food allergy to nuts.,मुझे मेवों से एलर्जी है।,Restaurants
+I cannot eat dairy products.,मैं दूध से बनी चीज़ें नहीं खा सकता।,Restaurants
+Can you pack this for takeaway?,क्या आप इसे पैक कर सकते हैं?,Restaurants
+Please bring the bill.,कृपया बिल ले आइए।,Restaurants
+Is service charge included?,क्या इसमें सर्विस चार्ज शामिल है?,Restaurants
+Can I pay with UPI?,क्या मैं यूपीआई से भुगतान कर सकता हूँ?,Restaurants
+Where can I wash my hands?,मैं अपने हाथ कहाँ धो सकता हूँ?,Restaurants
+Is a table for two available?,क्या दो लोगों के लिए मेज़ खाली है?,Restaurants
+We are four people.,हम चार लोग हैं।,Restaurants
+How long will the food take?,खाना आने में कितना समय लगेगा?,Restaurants
+Please bring breakfast quickly.,कृपया नाश्ता जल्दी ले आइए।,Restaurants
+I want vegetarian thali.,मुझे शाकाहारी थाली चाहिए।,Restaurants
+Give me some warm milk.,मुझे थोड़ा गरम दूध दीजिए।,Restaurants
+Do not put ice in my drink.,मेरे पेय में बर्फ़ मत डालिए।,Restaurants
+I only eat cooked vegetables.,मैं केवल पकी हुई सब्ज़ियाँ खाता हूँ।,Restaurants
+Where is a good restaurant nearby?,पास में कोई अच्छा रेस्टोरेंट कहाँ है?,Restaurants
+Is the kitchen still open?,क्या रसोई अभी भी खुली है?,Restaurants
+Can we sit outside?,क्या हम बाहर बैठ सकते हैं?,Restaurants
+That was a wonderful meal.,वह भोजन बहुत शानदार था।,Restaurants
+Please bring the dessert menu.,कृपया मिठाई का मेन्यू ले आइए।,Restaurants
+Please give me a fork.,कृपया मुझे एक काँटा दीजिए।,Restaurants
+No onions or garlic please.,कृपया प्याज़ या लहसुन न डालें।,Restaurants
+I need a cup of ginger tea.,मुझे एक कप अदरक वाली चाय चाहिए।,Restaurants
+Can I get warm water?,क्या मुझे गरम पानी मिल सकता है?,Restaurants
+Please clean this table.,कृपया यह मेज़ साफ़ कर दीजिए।,Restaurants
+Everything was tasty thank you.,सब कुछ स्वादिष्ट था धन्यवाद।,Restaurants
+I need a doctor.,मुझे डॉक्टर की ज़रूरत है।,Medical
+I need a doctor immediately.,मुझे तुरंत डॉक्टर की ज़रूरत है।,Medical
+Please take me to the hospital.,कृपया मुझे अस्पताल ले चलिए।,Medical
+I am not feeling well.,मेरी तबीयत ठीक नहीं है।,Medical
+I have a high fever.,मुझे तेज़ बुखार है।,Medical
+I have a severe headache.,मेरे सिर में तेज़ दर्द है।,Medical
+I have stomach pain.,मेरे पेट में दर्द है।,Medical
+I am having chest pain.,मेरे सीने में दर्द हो रहा है।,Medical
+I cannot breathe properly.,मुझे ठीक से साँस नहीं आ रही है।,Medical
+I feel very dizzy.,मुझे बहुत चक्कर आ रहे हैं।,Medical
+I have been vomiting.,मुझे उल्टी हो रही है।,Medical
+I have an upset stomach.,मेरा पेट खराब है।,Medical
+I hurt my leg.,मेरे पैर में चोट लग गई है।,Medical
+My arm is bleeding.,मेरे हाथ से खून बह रहा है।,Medical
+I burned my hand.,मेरा हाथ जल गया है।,Medical
+I am allergic to this medicine.,मुझे इस दवाई से एलर्जी है।,Medical
+I am diabetic.,मुझे मधुमेह है।,Medical
+I have high blood pressure.,मुझे उच्च रक्तचाप है।,Medical
+I have asthma.,मुझे दमा है।,Medical
+Please give me pain medicine.,कृपया मुझे दर्द की दवाई दीजिए।,Medical
+Please give me fever medicine.,कृपया मुझे बुखार की दवाई दीजिए।,Medical
+How often should I take this?,मुझे यह दवाई कितनी बार लेनी चाहिए?,Medical
+Take this after food.,इसे खाने के बाद लीजिए।,Medical
+Where is the emergency ward?,आपातकालीन वार्ड कहाँ है?,Medical
+Where is the blood bank?,ब्लड बैंक कहाँ है?,Medical
+Please call a female doctor.,कृपया किसी महिला डॉक्टर को बुलाइए।,Medical
+My child is very sick.,मेरा बच्चा बहुत बीमार है।,Medical
+My friend fainted just now.,मेरा दोस्त अभी बेहोश हो गया है।,Medical
+Does the doctor speak English?,क्या डॉक्टर अंग्रेज़ी बोलते हैं?,Medical
+I need a bandage and antiseptic.,मुझे पट्टी और एंटीसेप्टिक चाहिए।,Medical
+I got bitten by a dog.,मुझे कुत्ते ने काट लिया है।,Medical
+I got stung by an insect.,मुझे किसी कीड़े ने काट लिया है।,Medical
+Please check my blood pressure.,कृपया मेरा रक्तचाप जांचिए।,Medical
+Do I need an X-ray?,क्या मुझे एक्स-रे की ज़रूरत है?,Medical
+When will the test report come?,जांच की रिपोर्ट कब आएगी?,Medical
+I have travel health insurance.,मेरे पास यात्रा स्वास्थ्य बीमा है।,Medical
+Please give me a medical certificate.,कृपया मुझे मेडिकल प्रमाणपत्र दीजिए।,Medical
+I forgot my regular medicine.,मैं अपनी नियमित दवाई भूल गया हूँ।,Medical
+Where is a twenty four hour pharmacy?,चौबीस घंटे खुला दवाखाना कहाँ है?,Medical
+Keep him lying down.,उन्हें लेटे रहने दीजिए।,Medical
+Do not move the injured person.,घायल व्यक्ति को मत हिलाइए।,Medical
+Please bring cold water and ice.,कृपया ठंडा पानी और बर्फ़ ले आइए।,Medical
+My ankle is swollen.,मेरा टखना सूज गया है।,Medical
+I have a toothache.,मेरे दाँत में दर्द है।,Medical
+I have a sore throat.,मेरे गले में खराश है।,Medical
+I have a cold and cough.,मुझे सर्दी और खांसी है।,Medical
+Is this medicine safe for children?,क्या यह दवाई बच्चों के लिए सुरक्षित है?,Medical
+I feel much better now.,मैं अब काफी बेहतर महसूस कर रहा हूँ।,Medical
+Thank you doctor for your care.,डॉक्टर आपकी देखभाल के लिए धन्यवाद।,Medical
+Please write the prescription clearly.,कृपया पर्चा साफ़-साफ़ लिखिए।,Medical
+Call the police.,पुलिस को बुलाइए।,Police
+Where is the nearest police station?,सबसे नज़दीकी पुलिस थाना कहाँ है?,Police
+I need police help.,मुझे पुलिस की मदद चाहिए।,Police
+Someone stole my bag.,किसी ने मेरा बैग चुरा लिया है।,Police
+Someone stole my wallet.,किसी ने मेरा बटुआ चुरा लिया है।,Police
+Someone stole my phone.,किसी ने मेरा फ़ोन चुरा लिया है।,Police
+Someone stole my passport.,किसी ने मेरा पासपोर्ट चुरा लिया है।,Police
+I want to file a complaint.,मैं शिकायत दर्ज कराना चाहता हूँ।,Police
+I want to file a police report.,मैं पुलिस रिपोर्ट दर्ज कराना चाहता हूँ।,Police
+I lost my passport.,मेरा पासपोर्ट खो गया है।,Police
+I lost my identity card.,मेरा पहचान पत्र खो गया है।,Police
+I lost my luggage at the station.,स्टेशन पर मेरा सामान खो गया है।,Police
+Somebody is following me.,कोई मेरा पीछा कर रहा है।,Police
+I do not feel safe here.,मैं यहाँ सुरक्षित महसूस नहीं कर रहा हूँ।,Police
+Please help this person.,कृपया इस व्यक्ति की मदद कीजिए।,Police
+That man took my bag.,उस आदमी ने मेरा बैग ले लिया।,Police
+Can you check the security cameras?,क्या आप सुरक्षा कैमरे देख सकते हैं?,Police
+I need a copy of the report.,मुझे रिपोर्ट की एक प्रति चाहिए।,Police
+Please contact my embassy.,कृपया मेरे दूतावास से संपर्क कीजिए।,Police
+Where is the tourist police desk?,पर्यटक पुलिस डेस्क कहाँ है?,Police
+Is there a police officer nearby?,क्या पास में कोई पुलिस अधिकारी है?,Police
+He threatened me.,उसने मुझे धमकी दी।,Police
+Someone broke into my room.,कोई मेरे कमरे में घुस आया।,Police
+My car was hit from behind.,मेरी गाड़ी को पीछे से टक्कर लगी है।,Police
+Here is the vehicle number.,यह गाड़ी का नंबर है।,Police
+I did not do anything wrong.,मैंने कुछ भी गलत नहीं किया है।,Police
+I am cooperating with the police.,मैं पुलिस का सहयोग कर रहा हूँ।,Police
+Please wait until my friend arrives.,कृपया मेरे दोस्त के आने तक रुकिए।,Police
+Can I call my lawyer?,क्या मैं अपने वकील को फ़ोन कर सकता हूँ?,Police
+I need an English translator.,मुझे अंग्रेज़ी अनुवादक की ज़रूरत है।,Police
+Please return my documents.,कृपया मेरे दस्तावेज़ वापस कर दीजिए।,Police
+Someone cheated me with money.,किसी ने मुझसे पैसों की धोखाधड़ी की है।,Police
+The driver refused to stop.,ड्राइवर ने रुकने से मना कर दिया।,Police
+He took extra money from me.,उसने मुझसे ज़्यादा पैसे लिए।,Police
+Please verify my identity.,कृपया मेरी पहचान सत्यापित कीजिए।,Police
+Here is my hotel address.,यह मेरे होटल का पता है।,Police
+My friend is waiting at the station.,मेरा दोस्त स्टेशन पर इंतज़ार कर रहा है।,Police
+Please keep my belongings safe.,कृपया मेरा सामान सुरक्षित रखिए।,Police
+Where can I find the station officer?,थाना प्रभारी मुझे कहाँ मिलेंगे?,Police
+Thank you for protecting us.,हमारी सुरक्षा करने के लिए धन्यवाद।,Police
+Help it is an emergency.,बचाओ यह एक आपातकालीन स्थिति है।,Emergencies
+Help me please.,मेरी मदद कीजिए कृपया।,Emergencies
+Call an ambulance right now.,अभी एम्बुलेंस को बुलाइए।,Emergencies
+Call the fire brigade.,दमकल विभाग को बुलाइए।,Emergencies
+There is a fire in the building.,इमारत में आग लग गई है।,Emergencies
+There has been a road accident.,यहाँ सड़क दुर्घटना हो गई है।,Emergencies
+Someone is badly injured.,कोई गंभीर रूप से घायल है।,Emergencies
+Someone is unconscious here.,यहाँ कोई बेहोश पड़ा है।,Emergencies
+My friend is missing.,मेरा दोस्त लापता है।,Emergencies
+My child is missing.,मेरा बच्चा गुम हो गया है।,Emergencies
+Please help us find my child.,कृपया मेरे बच्चे को ढूँढने में मदद करें।,Emergencies
+I am trapped inside.,मैं अंदर फँस गया हूँ।,Emergencies
+Please open the door quickly.,कृपया जल्दी से दरवाज़ा खोलिए।,Emergencies
+There is a gas leak here.,यहाँ गैस लीक हो रही है।,Emergencies
+Turn off the main power switch.,मुख्य बिजली स्विच बंद कर दीजिए।,Emergencies
+Do not touch that wire.,उस तार को मत छुइए।,Emergencies
+The water level is rising fast.,पानी का स्तर तेज़ी से बढ़ रहा है।,Emergencies
+We need clean drinking water urgently.,हमें तुरंत साफ़ पीने के पानी की ज़रूरत है।,Emergencies
+We need shelter for tonight.,हमें आज रात के लिए आश्रय चाहिए।,Emergencies
+My phone battery is dead.,मेरे फ़ोन की बैटरी खत्म हो गई है।,Emergencies
+Please let me use your phone.,कृपया मुझे अपना फ़ोन इस्तेमाल करने दें।,Emergencies
+I need to call my family urgently.,मुझे तुरंत अपने परिवार को फ़ोन करना है।,Emergencies
+Is there a rescue team coming?,क्या कोई बचाव दल आ रहा है?,Emergencies
+Stay calm everything will be okay.,शांत रहिए सब ठीक हो जाएगा।,Emergencies
+Get out of the building now.,अभी इमारत से बाहर निकलिए।,Emergencies
+Where is the emergency exit?,आपातकालीन निकास कहाँ है?,Emergencies
+Where is the nearest shelter?,सबसे नज़दीकी आश्रय कहाँ है?,Emergencies
+My wallet and phone are gone.,मेरा बटुआ और फ़ोन दोनों गायब हैं।,Emergencies
+I have no money left.,मेरे पास अब पैसे नहीं बचे हैं।,Emergencies
+I need urgent financial help.,मुझे तुरंत आर्थिक मदद की ज़रूरत है।,Emergencies
+Please inform the local authorities.,कृपया स्थानीय अधिकारियों को सूचित कीजिए।,Emergencies
+Someone fell down the stairs.,कोई सीढ़ियों से नीचे गिर गया है।,Emergencies
+He needs oxygen right away.,उसे तुरंत ऑक्सीजन की ज़रूरत है।,Emergencies
+Clear the road for the ambulance.,एम्बुलेंस के लिए रास्ता खाली कीजिए।,Emergencies
+Is everyone safe here?,क्या यहाँ हर कोई सुरक्षित है?,Emergencies
+Do not panic follow me.,घबराइए मत मेरे पीछे आइए।,Emergencies
+I am diabetic and need sugar.,मुझे मधुमेह है और मुझे चीनी चाहिए।,Emergencies
+My bag fell into the river.,मेरा बैग नदी में गिर गया है।,Emergencies
+Please dial one one two.,कृपया एक एक दो डायल कीजिए।,Emergencies
+We are stranded near the highway.,हम राजमार्ग के पास फँसे हुए हैं।,Emergencies
+Please send help to this location.,कृपया इस स्थान पर मदद भेजिए।,Emergencies
+I am alone and scared.,मैं अकेला हूँ और डरा हुआ हूँ।,Emergencies
+Can I stay here until morning?,क्या मैं सुबह तक यहाँ रुक सकता हूँ?,Emergencies
+Please call my emergency contact.,कृपया मेरे आपातकालीन संपर्क को फ़ोन कीजिए।,Emergencies
+Here is my blood group.,यह मेरा रक्त समूह है।,Emergencies
+How much does this cost?,इसकी कीमत कितनी है?,Shopping
+What is the price of this?,इसका दाम क्या है?,Shopping
+That is too expensive.,यह बहुत महँगा है।,Shopping
+Can you reduce the price?,क्या आप कीमत कम कर सकते हैं?,Shopping
+Give me your best price.,अपना सबसे अच्छा दाम बताइए।,Shopping
+I want to buy this one.,मैं यह वाला खरीदना चाहता हूँ।,Shopping
+Do you have another color?,क्या आपके पास दूसरा रंग है?,Shopping
+Do you have a larger size?,क्या आपके पास बड़ा आकार है?,Shopping
+Do you have a smaller size?,क्या आपके पास छोटा आकार है?,Shopping
+Can I try this on?,क्या मैं इसे पहनकर देख सकता हूँ?,Shopping
+Do you accept credit cards?,क्या आप क्रेडिट कार्ड स्वीकार करते हैं?,Shopping
+Do you accept digital payment?,क्या आप डिजिटल भुगतान स्वीकार करते हैं?,Shopping
+Do you have change for five hundred?,क्या आपके पास पाँच सौ के छुट्टे हैं?,Shopping
+Please give me a carry bag.,कृपया मुझे एक थैला दीजिए।,Shopping
+Please give me a bill receipt.,कृपया मुझे रसीद दीजिए।,Shopping
+Is there a warranty on this?,क्या इस पर कोई वारंटी है?,Shopping
+Can I return this tomorrow?,क्या मैं इसे कल वापस कर सकता हूँ?,Shopping
+Where is the grocery store?,किराने की दुकान कहाँ है?,Shopping
+Where can I buy a SIM card?,मैं सिम कार्ड कहाँ से खरीद सकता हूँ?,Shopping
+Where can I buy a phone charger?,मैं फ़ोन चार्जर कहाँ से खरीद सकता हूँ?,Shopping
+I need one kilogram of apples.,मुझे एक किलो सेब चाहिए।,Shopping
+I need fresh vegetables.,मुझे ताज़ी सब्ज़ियाँ चाहिए।,Shopping
+I need toothpaste and soap.,मुझे टूथपेस्ट और साबुन चाहिए।,Shopping
+What time does the market open?,बाज़ार कितने बजे खुलता है?,Shopping
+What time does the shop close?,दुकान कितने बजे बंद होती है?,Shopping
+Is this handmade?,क्या यह हाथ से बना हुआ है?,Shopping
+This fabric is very soft.,यह कपड़ा बहुत मुलायम है।,Shopping
+I am just looking around.,मैं बस देख रहा हूँ।,Shopping
+I will take two of these.,मैं इनमें से दो लूँगा।,Shopping
+Please pack it nicely.,कृपया इसे अच्छे से पैक कर दीजिए।,Shopping
+Where is the nearest clothing shop?,सबसे नज़दीकी कपड़े की दुकान कहाँ है?,Shopping
+Is this price fixed?,क्या यह दाम तय है?,Shopping
+Do you have bottled juice?,क्या आपके पास बोतलबंद जूस है?,Shopping
+I need batteries for my torch.,मुझे अपनी टॉर्च के लिए बैटरी चाहिए।,Shopping
+Please show me something cheaper.,कृपया मुझे कुछ सस्ता दिखाइए।,Shopping
+This is broken please exchange it.,यह टूटा हुआ है कृपया इसे बदल दीजिए।,Shopping
+Can I exchange my currency here?,क्या मैं यहाँ अपनी मुद्रा बदल सकता हूँ?,Shopping
+Where is the money exchange counter?,मुद्रा विनिमय काउंटर कहाँ है?,Shopping
+Thank you for the discount.,छूट देने के लिए धन्यवाद।,Shopping
+Where is the bookstore?,किताबों की दुकान कहाँ है?,Shopping
+What time is it right now?,अभी कितने बजे हैं?,General communication
+Today is Monday.,आज सोमवार है।,General communication
+Tomorrow is Tuesday.,कल मंगलवार है।,General communication
+I need to charge my phone.,मुझे अपना फ़ोन चार्ज करना है।,General communication
+Where is the power socket?,बिजली का सॉकेट कहाँ है?,General communication
+Is there free Wi-Fi here?,क्या यहाँ मुफ़्त वाई-फाई है?,General communication
+The mobile network is very weak.,मोबाइल नेटवर्क बहुत कमज़ोर है।,General communication
+Can you write it down?,क्या आप इसे लिख सकते हैं?,General communication
+Please write the address in Hindi.,कृपया पता हिंदी में लिख दीजिए।,General communication
+I agree with you.,मैं आपसे सहमत हूँ।,General communication
+I do not think so.,मुझे ऐसा नहीं लगता।,General communication
+Maybe later.,शायद बाद में।,General communication
+Wait here for me.,यहाँ मेरा इंतज़ार कीजिए।,General communication
+I will come back soon.,मैं जल्द ही वापस आऊँगा।,General communication
+Where do you work?,आप कहाँ काम करते हैं?,General communication
+I work in construction.,मैं निर्माण कार्य में काम करता हूँ।,General communication
+I work at a factory.,मैं एक कारखाने में काम करता हूँ।,General communication
+When will we get our salary?,हमें वेतन कब मिलेगा?,General communication
+I need to send money home.,मुझे घर पैसे भेजने हैं।,General communication
+Where is the bank branch?,बैंक की शाखा कहाँ है?,General communication
+Can you help me fill this form?,क्या आप यह फ़ॉर्म भरने में मेरी मदद कर सकते हैं?,General communication
+Where should I sign?,मुझे कहाँ हस्ताक्षर करने चाहिए?,General communication
+I need to make a photocopy.,मुझे फ़ोटोकॉपी करानी है।,General communication
+Where is the printing shop?,प्रिंटिंग की दुकान कहाँ है?,General communication
+Please speak clearly.,कृपया साफ़-साफ़ बोलिए।,General communication
+Everything is clear now.,अब सब कुछ स्पष्ट है।,General communication
+Let me check my schedule.,मुझे अपना समय-सारणी देखने दीजिए।,General communication
+I am ready to leave now.,मैं अब निकलने के लिए तैयार हूँ।,General communication
+We have plenty of time.,हमारे पास पर्याप्त समय है।,General communication
+We are running late.,हम देर हो रहे हैं।,General communication
+Do not worry about it.,इसकी चिंता मत कीजिए।,General communication
+That is very kind of you.,यह आपकी बहुत कृपा है।,General communication
+Could you repeat your phone number?,क्या आप अपना फ़ोन नंबर दोहरा सकते हैं?,General communication
+Please save my contact number.,कृपया मेरा संपर्क नंबर सेव कर लीजिए।,General communication
+Send me a message on WhatsApp.,मुझे व्हाट्सएप पर संदेश भेज दीजिए।,General communication
+I will call you in the evening.,मैं आपको शाम को फ़ोन करूँगा।,General communication
+What is the local language here?,यहाँ की स्थानीय भाषा क्या है?,General communication
+India is a beautiful country.,भारत एक सुंदर देश है।,General communication
+The people here are very helpful.,यहाँ के लोग बहुत मददगार हैं।,General communication
+Thank you for your patience.,आपके धैर्य के लिए धन्यवाद।,General communication
+I forgot my umbrella.,मैं अपना छाता भूल गया हूँ।,General communication
+Please close the window.,कृपया खिड़की बंद कर दीजिए।,General communication
+It is getting dark outside.,बाहर अँधेरा हो रहा है।,General communication
+Please switch on the light.,कृपया बत्ती जला दीजिए।,General communication
+Where can I store my bag?,मैं अपना बैग कहाँ रख सकता हूँ?,General communication
+I am waiting for my friend.,मैं अपने दोस्त का इंतज़ार कर रहा हूँ।,General communication
+He will arrive in ten minutes.,वह दस मिनट में आ जाएगा।,General communication
+Let us go together.,चलिए साथ चलते हैं।,General communication
+Have a wonderful trip.,आपकी यात्रा शानदार हो।,General communication
+Take this map with you.,यह नक्शा अपने साथ ले जाइए।,General communication
+Where is the nearest post office?,सबसे नज़दीकी डाकघर कहाँ है?,Directions
+How do I get to the city center?,मैं शहर के केंद्र तक कैसे पहुँच सकता हूँ?,Directions
+Is there a shortcut to the station?,क्या स्टेशन जाने का कोई छोटा रास्ता है?,Directions
+Walk past the traffic signal.,ट्रैफ़िक सिग्नल से आगे चलिए।,Directions
+The market is two kilometers away.,बाज़ार दो किलोमीटर दूर है।,Directions
+Turn around and go back.,पीछे मुड़िए और वापस जाइए।,Directions
+Where does this road lead?,यह सड़क कहाँ जाती है?,Directions
+Is the museum open today?,क्या संग्रहालय आज खुला है?,Directions
+What time does the temple open?,मंदिर कितने बजे खुलता है?,Directions
+Where is the ticket booking office?,टिकट बुकिंग कार्यालय कहाँ है?,Transportation
+Can I book a seat online?,क्या मैं ऑनलाइन सीट बुक कर सकता हूँ?,Transportation
+The train is delayed by one hour.,ट्रेन एक घंटे देरी से है।,Transportation
+Which coach is my seat in?,मेरी सीट किस डिब्बे में है?,Transportation
+Please help me lift this heavy bag.,कृपया यह भारी बैग उठाने में मेरी मदद करें।,Transportation
+Where is the baggage claim area?,सामान लेने की जगह कहाँ है?,Transportation
+My flight has been cancelled.,मेरी उड़ान रद्द हो गई है।,Transportation
+Is there a shuttle bus to the hotel?,क्या होटल के लिए कोई शटल बस है?,Transportation
+How far is the nearest metro station?,सबसे नज़दीकी मेट्रो स्टेशन कितनी दूर है?,Transportation
+I need a taxi to the bus terminal.,मुझे बस टर्मिनल के लिए टैक्सी चाहिए।,Transportation
+Please drive carefully at night.,कृपया रात में ध्यान से गाड़ी चलाइए।,Transportation
+I want to book a room for three nights.,मैं तीन रातों के लिए एक कमरा बुक करना चाहता हूँ।,Hotels
+Is air conditioning available in this room?,क्या इस कमरे में एयर कंडीशनर उपलब्ध है?,Hotels
+Please change the bed sheets.,कृपया बिस्तर की चादर बदल दीजिए।,Hotels
+Where is the reception desk?,रिसेप्शन डेस्क कहाँ है?,Hotels
+Can you arrange airport pickup?,क्या आप हवाई अड्डे से पिकअप की व्यवस्था कर सकते हैं?,Hotels
+I need an extra mattress.,मुझे एक अतिरिक्त गद्दा चाहिए।,Hotels
+The bathroom sink is leaking.,बाथरूम का सिंक टपक रहा है।,Hotels
+Please send housekeeping to my room.,कृपया मेरे कमरे में हाउसकीपिंग भेज दीजिए।,Hotels
+Can I leave my bags after checkout?,क्या मैं चेक-आउट के बाद अपना सामान रख सकता हूँ?,Hotels
+What is the local breakfast dish?,यहाँ का स्थानीय नाश्ता क्या है?,Restaurants
+Please bring some hot soup.,कृपया थोड़ा गरम सूप ले आइए।,Restaurants
+Can I get a glass of buttermilk?,क्या मुझे एक गिलास छाछ मिल सकती है?,Restaurants
+Do you serve South Indian food?,क्या आप दक्षिण भारतीय खाना परोसते हैं?,Restaurants
+Please bring fresh chapatis.,कृपया ताज़ी चपाती ले आइए।,Restaurants
+I want plain boiled rice.,मुझे सादा उबला हुआ चावल चाहिए।,Restaurants
+Is there a vegetarian restaurant nearby?,क्या पास में कोई शाकाहारी रेस्टोरेंट है?,Restaurants
+Please do not put chili in this.,कृपया इसमें मिर्च मत डालिए।,Restaurants
+My stomach is aching badly.,मेरे पेट में बहुत दर्द हो रहा है।,Medical
+I need oral rehydration salts.,मुझे ओआरएस का घोल चाहिए।,Medical
+Please check my temperature.,कृपया मेरा तापमान जांचिए।,Medical
+Where is the nearest clinic?,सबसे नज़दीकी क्लिनिक कहाँ है?,Medical
+I injured my knee while walking.,चलते समय मेरे घुटने में चोट लग गई।,Medical
+I need clean drinking water immediately.,मुझे तुरंत साफ़ पीने का पानी चाहिए।,Medical
+Please stay with me until the doctor comes.,डॉक्टर के आने तक कृपया मेरे साथ रहिए।,Medical
+My wallet was stolen on the bus.,बस में मेरा बटुआ चोरी हो गया।,Police
+Can you help me block my bank card?,क्या आप मेरा बैंक कार्ड ब्लॉक करने में मदद कर सकते हैं?,Police
+I need a police clearance letter.,मुझे पुलिस क्लीयरेंस पत्र चाहिए।,Police
+Please write down the officer's name.,कृपया अधिकारी का नाम लिख दीजिए।,Police
+Where is the lost and found office?,खोया-पाया कार्यालय कहाँ है?,Police
+There is heavy flooding on this street.,इस गली में भारी जलभराव हो गया है।,Emergencies
+Please move to higher ground.,कृपया ऊँचे स्थान पर चले जाइए।,Emergencies
+My elderly parent needs medical help.,मेरे बुज़ुर्ग माता-पिता को चिकित्सा सहायता की ज़रूरत है।,Emergencies
+We need food and water packets.,हमें भोजन और पानी के पैकेट चाहिए।,Emergencies
+Please call the helpline number.,कृपया हेल्पलाइन नंबर पर कॉल कीजिए।,Emergencies
+How much for three pieces?,तीन पीस की कीमत कितनी है?,Shopping
+Can I pay half in cash?,क्या मैं आधा भुगतान नकद कर सकता हूँ?,Shopping
+Do you have fresh mangoes?,क्या आपके पास ताज़े आम हैं?,Shopping
+I need a warm jacket.,मुझे एक गरम जैकेट चाहिए।,Shopping
+Can I get a smaller note for this?,क्या मुझे इसके छुट्टे मिल सकते हैं?,Shopping
+Please help me read this sign.,कृपया यह बोर्ड पढ़ने में मेरी मदद कीजिए।,General communication
+Can you translate this message for me?,क्या आप मेरे लिए इस संदेश का अनुवाद कर सकते हैं?,General communication
+Where can I find an internet cafe?,मुझे इंटरनेट कैफ़े कहाँ मिल सकता है?,General communication
+I have a work permit document.,मेरे पास कार्य अनुमति दस्तावेज़ है।,General communication
+Please tell me when the office opens.,कृपया बताइए कि दफ़्तर कितने बजे खुलता है।,General communication
+Thank you for guiding me today.,आज मेरा मार्गदर्शन करने के लिए धन्यवाद।,General communication
+"Hello, how are you?","नमस्ते, आप कैसे हैं?",Greetings
+Thank you very much,आपका बहुत धन्यवाद,Greetings
+Please help me,कृपया मेरी मदद कीजिए,Greetings
+Excuse me,माफ़ कीजिए,Greetings
+I do not understand,मुझे समझ नहीं आया,Greetings
+Nice to meet you,आपसे मिलकर अच्छा लगा,Greetings
+Go straight ahead,सीधे आगे जाइए,Directions
+Turn left at the next corner,अगले मोड़ पर बाएँ मुड़ें,Directions
+Turn right here,यहाँ से दाएँ मुड़ें,Directions
+"I am lost, please show me the way","मैं रास्ता भटक गया हूँ, कृपया रास्ता बताइए",Directions
+Please take me to this address,कृपया मुझे इस पते पर ले चलिए,Transportation
+Stop the vehicle here please,कृपया गाड़ी यहीं रोकिए,Transportation
+"I missed my train, where is the ticket counter?","मेरी ट्रेन छूट गई है, टिकट काउंटर कहाँ है?",Transportation
+I have a hotel reservation,मेरा होटल में आरक्षण है,Hotels
+Do you have a room available tonight?,क्या आज रात के लिए कमरा उपलब्ध है?,Hotels
+I locked my key inside the room,मेरी चाबी कमरे के अंदर छूट गई है,Hotels
+Please give me drinking water,कृपया मुझे पीने का पानी दीजिए,Restaurants
+I am vegetarian,मैं शाकाहारी हूँ,Restaurants
+Please make it less spicy,कृपया इसे कम तीखा बनाइए,Restaurants
+Please bring the bill,कृपया बिल ले आइए,Restaurants
+I have a food allergy to nuts,मुझे मेवों से एलर्जी है,Restaurants
+I need a doctor immediately,मुझे तुरंत डॉक्टर की ज़रूरत है,Medical
+Please take me to the hospital,कृपया मुझे अस्पताल ले चलिए,Medical
+I am having chest pain,मेरे सीने में दर्द हो रहा है,Medical
+I am allergic to this medicine,मुझे इस दवाई से एलर्जी है,Medical
+I cannot breathe properly,मुझे ठीक से साँस नहीं आ रही है,Medical
+Call an ambulance right now,अभी एम्बुलेंस को बुलाइए,Emergencies
+Call the police,पुलिस को बुलाइए,Emergencies
+Help! It is an emergency,बचाओ! यह एक आपातकालीन स्थिति है,Emergencies
+Someone stole my bag and passport,किसी ने मेरा बैग और पासपोर्ट चुरा लिया है,Emergencies
+There has been a road accident,यहाँ सड़क दुर्घटना हो गई है,Emergencies
+"My friend is missing, please help us find them","मेरा दोस्त लापता है, कृपया उन्हें ढूँढने में मदद करें",Emergencies
+Please let me use your phone to call my family,कृपया मुझे अपने परिवार को फ़ोन करने के लिए अपना फ़ोन दें,Emergencies
+Do you accept digital payment or UPI?,क्या आप डिजिटल भुगतान या यूपीआई स्वीकार करते हैं?,Shopping
+Can you reduce the price a little?,क्या आप कीमत थोड़ी कम कर सकते हैं?,Shopping

@@ -1,0 +1,475 @@
+{
+  "language": "te",
+  "architecture": "bahdanau",
+  "test_samples": 63,
+  "corpus_bleu": 0.0,
+  "bleu_1": 0.0,
+  "bleu_2": 0.0,
+  "brevity_penalty": 0.0,
+  "sacrebleu_signature": "BLEU = 0.00 0.0/0.0/0.0/0.0 (BP = 0.000 ratio = 0.000 hyp_len = 0 ref_len = 379)",
+  "sample_translations": [
+    {
+      "english": "it comes from there.",
+      "reference": "అక్కడి నుండి వచ్చేస్తారు.",
+      "predicted": "",
+      "category": "General communication",
+      "oov_tokens": [],
+      "source_tokens": [
+        "<SOS>",
+        "it",
+        "comes",
+        "from",
+        "there",
+        ".",
+        "<EOS>"
+      ],
+      "target_tokens": [],
+      "attention_matrix": []
+    },
+    {
+      "english": "Please let me use your phone to call my family",
+      "reference": "నా కుటుంబానికి ఫోన్ చేయడానికి మీ ఫోన్ ఇస్తారా?",
+      "predicted": "",
+      "category": "Emergencies",
+      "oov_tokens": [
+        "use"
+      ],
+      "source_tokens": [
+        "<SOS>",
+        "please",
+        "let",
+        "me",
+        "use",
+        "your",
+        "phone",
+        "to",
+        "call",
+        "my",
+        "family",
+        "<EOS>"
+      ],
+      "target_tokens": [],
+      "attention_matrix": []
+    },
+    {
+      "english": "Garlic- 2 teaspoons",
+      "reference": "అల్లంతురుము- 2 టేబుల్‌స్పూన్లు,",
+      "predicted": "",
+      "category": "Restaurants",
+      "oov_tokens": [
+        "garlic-",
+        "teaspoons"
+      ],
+      "source_tokens": [
+        "<SOS>",
+        "garlic-",
+        "2",
+        "teaspoons",
+        "<EOS>"
+      ],
+      "target_tokens": [],
+      "attention_matrix": []
+    },
+    {
+      "english": "We depend on you to build a better India.",
+      "reference": "మెరుగైన దేశాన్ని నిర్మిస్తారని మేము మీపై ఆధారపడ్డాం.",
+      "predicted": "",
+      "category": "General communication",
+      "oov_tokens": [
+        "depend",
+        "build"
+      ],
+      "source_tokens": [
+        "<SOS>",
+        "we",
+        "depend",
+        "on",
+        "you",
+        "to",
+        "build",
+        "a",
+        "better",
+        "india",
+        ".",
+        "<EOS>"
+      ],
+      "target_tokens": [],
+      "attention_matrix": []
+    },
+    {
+      "english": "Then cut the roundels into half.",
+      "reference": "అప్పుడు మిరియాలు సగం వలయాలు లోకి కట్.",
+      "predicted": "",
+      "category": "General communication",
+      "oov_tokens": [
+        "cut",
+        "roundels",
+        "half"
+      ],
+      "source_tokens": [
+        "<SOS>",
+        "then",
+        "cut",
+        "the",
+        "roundels",
+        "into",
+        "half",
+        ".",
+        "<EOS>"
+      ],
+      "target_tokens": [],
+      "attention_matrix": []
+    },
+    {
+      "english": "Our governments do not.",
+      "reference": "ఇందుకు మన ప్రభుత్వాలు ముందుకు రావటం లేదు.",
+      "predicted": "",
+      "category": "General communication",
+      "oov_tokens": [
+        "governments"
+      ],
+      "source_tokens": [
+        "<SOS>",
+        "our",
+        "governments",
+        "do",
+        "not",
+        ".",
+        "<EOS>"
+      ],
+      "target_tokens": [],
+      "attention_matrix": []
+    },
+    {
+      "english": "This takes some practice to do that.",
+      "reference": "దీనికోసం ముందే కొంత కసరత్తు చేసుకోవటం అవసరం.",
+      "predicted": "",
+      "category": "General communication",
+      "oov_tokens": [
+        "takes",
+        "practice"
+      ],
+      "source_tokens": [
+        "<SOS>",
+        "this",
+        "takes",
+        "some",
+        "practice",
+        "to",
+        "do",
+        "that",
+        ".",
+        "<EOS>"
+      ],
+      "target_tokens": [],
+      "attention_matrix": []
+    },
+    {
+      "english": "This happens, but infrequently.",
+      "reference": "ఇది అరుదైనది, కానీ అప్పుడప్పుడు జరుగుతుంది.",
+      "predicted": "",
+      "category": "General communication",
+      "oov_tokens": [
+        "infrequently"
+      ],
+      "source_tokens": [
+        "<SOS>",
+        "this",
+        "happens",
+        ",",
+        "but",
+        "infrequently",
+        ".",
+        "<EOS>"
+      ],
+      "target_tokens": [],
+      "attention_matrix": []
+    },
+    {
+      "english": "This is the debate raging in political circles.",
+      "reference": "…అనేది రాజకీయ శ్రేణుల్లో చర్చనీయాంశంగా మారింది.",
+      "predicted": "",
+      "category": "General communication",
+      "oov_tokens": [
+        "debate",
+        "raging",
+        "circles"
+      ],
+      "source_tokens": [
+        "<SOS>",
+        "this",
+        "is",
+        "the",
+        "debate",
+        "raging",
+        "in",
+        "political",
+        "circles",
+        ".",
+        "<EOS>"
+      ],
+      "target_tokens": [],
+      "attention_matrix": []
+    },
+    {
+      "english": "Locals look forward to it.",
+      "reference": "అని ఆ ప్రాంత ప్రజలు ఆసక్తిగా ఎదురు చూస్తున్నారు.",
+      "predicted": "",
+      "category": "General communication",
+      "oov_tokens": [
+        "locals",
+        "forward"
+      ],
+      "source_tokens": [
+        "<SOS>",
+        "locals",
+        "look",
+        "forward",
+        "to",
+        "it",
+        ".",
+        "<EOS>"
+      ],
+      "target_tokens": [],
+      "attention_matrix": []
+    },
+    {
+      "english": "Is the education system flawed?",
+      "reference": "విద్యా వ్యవస్థ గాడిలో పడేదెట్లా?",
+      "predicted": "",
+      "category": "General communication",
+      "oov_tokens": [
+        "system",
+        "flawed"
+      ],
+      "source_tokens": [
+        "<SOS>",
+        "is",
+        "the",
+        "education",
+        "system",
+        "flawed",
+        "?",
+        "<EOS>"
+      ],
+      "target_tokens": [],
+      "attention_matrix": []
+    },
+    {
+      "english": "I never thought of acting in films.",
+      "reference": "సూర్య సినిమాల్లో నటించాలని ఎప్పుడూ అనుకోలేదు.",
+      "predicted": "",
+      "category": "General communication",
+      "oov_tokens": [
+        "thought"
+      ],
+      "source_tokens": [
+        "<SOS>",
+        "i",
+        "never",
+        "thought",
+        "of",
+        "acting",
+        "in",
+        "films",
+        ".",
+        "<EOS>"
+      ],
+      "target_tokens": [],
+      "attention_matrix": []
+    },
+    {
+      "english": "The death toll is increasing day by day.",
+      "reference": "మృతుల సంఖ్య రోజురోజుకీ పెరిగిపోతోంది.",
+      "predicted": "",
+      "category": "Restaurants",
+      "oov_tokens": [
+        "toll"
+      ],
+      "source_tokens": [
+        "<SOS>",
+        "the",
+        "death",
+        "toll",
+        "is",
+        "increasing",
+        "day",
+        "by",
+        "day",
+        ".",
+        "<EOS>"
+      ],
+      "target_tokens": [],
+      "attention_matrix": []
+    },
+    {
+      "english": "Our sentiments are hurt.",
+      "reference": "మన మనస్సే మనల్ని బాధపెడుతుంది.",
+      "predicted": "",
+      "category": "General communication",
+      "oov_tokens": [
+        "sentiments",
+        "hurt"
+      ],
+      "source_tokens": [
+        "<SOS>",
+        "our",
+        "sentiments",
+        "are",
+        "hurt",
+        ".",
+        "<EOS>"
+      ],
+      "target_tokens": [],
+      "attention_matrix": []
+    },
+    {
+      "english": "The shooting will commence soon.",
+      "reference": "త్వరలో షూటింగ్ ప్రారంభం కానుంది.",
+      "predicted": "",
+      "category": "General communication",
+      "oov_tokens": [
+        "commence"
+      ],
+      "source_tokens": [
+        "<SOS>",
+        "the",
+        "shooting",
+        "will",
+        "commence",
+        "soon",
+        ".",
+        "<EOS>"
+      ],
+      "target_tokens": [],
+      "attention_matrix": []
+    },
+    {
+      "english": "US President Trump, North Korean leader Kim hold talks",
+      "reference": "ఉత్తరకొరియా నేత కిమ్‌, జిన్‌పింగ్‌ చర్చలు",
+      "predicted": "",
+      "category": "General communication",
+      "oov_tokens": [
+        "president",
+        "trump",
+        "korean",
+        "kim",
+        "hold",
+        "talks"
+      ],
+      "source_tokens": [
+        "<SOS>",
+        "us",
+        "president",
+        "trump",
+        ",",
+        "north",
+        "korean",
+        "leader",
+        "kim",
+        "hold",
+        "talks",
+        "<EOS>"
+      ],
+      "target_tokens": [],
+      "attention_matrix": []
+    },
+    {
+      "english": "What is the best time to eat breakfast?",
+      "reference": "ఏ రోజు సమయంలో తినడానికి ఉత్తమం?",
+      "predicted": "",
+      "category": "Restaurants",
+      "oov_tokens": [
+        "eat",
+        "breakfast"
+      ],
+      "source_tokens": [
+        "<SOS>",
+        "what",
+        "is",
+        "the",
+        "best",
+        "time",
+        "to",
+        "eat",
+        "breakfast",
+        "?",
+        "<EOS>"
+      ],
+      "target_tokens": [],
+      "attention_matrix": []
+    },
+    {
+      "english": "We are fortunate to have Mr Modi as our Prime Minister.",
+      "reference": "ప్రధానిగా మోడీ లాంటి వ్యక్తి రావడం మన అదృష్టమని అన్నారు.",
+      "predicted": "",
+      "category": "General communication",
+      "oov_tokens": [
+        "fortunate",
+        "mr"
+      ],
+      "source_tokens": [
+        "<SOS>",
+        "we",
+        "are",
+        "fortunate",
+        "to",
+        "have",
+        "mr",
+        "modi",
+        "as",
+        "our",
+        "prime",
+        "minister",
+        ".",
+        "<EOS>"
+      ],
+      "target_tokens": [],
+      "attention_matrix": []
+    },
+    {
+      "english": "Combating tax evasion",
+      "reference": "పన్ను ఎగవేతపై పోరాటం",
+      "predicted": "",
+      "category": "General communication",
+      "oov_tokens": [
+        "combating",
+        "tax",
+        "evasion"
+      ],
+      "source_tokens": [
+        "<SOS>",
+        "combating",
+        "tax",
+        "evasion",
+        "<EOS>"
+      ],
+      "target_tokens": [],
+      "attention_matrix": []
+    },
+    {
+      "english": "This causes huge loss to the farmers.",
+      "reference": "వీటి ద్వారా రైతన్నలకు లాభం జరగకపోగా భారీ నష్టం వాటిల్లుతుందన్నారు.",
+      "predicted": "",
+      "category": "General communication",
+      "oov_tokens": [
+        "causes",
+        "huge"
+      ],
+      "source_tokens": [
+        "<SOS>",
+        "this",
+        "causes",
+        "huge",
+        "loss",
+        "to",
+        "the",
+        "farmers",
+        ".",
+        "<EOS>"
+      ],
+      "target_tokens": [],
+      "attention_matrix": []
+    }
+  ]
+}

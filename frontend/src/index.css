@@ -1,0 +1,160 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: dark;
+    --safar-bg-void: #090a0d;
+    --safar-bg-base: #101216;
+    --safar-bg-surface: #17191f;
+    --safar-bg-elevated: #1e2129;
+    --safar-border: rgba(161, 161, 170, 0.16);
+    --safar-accent-crimson: #ef4444;
+    --safar-accent-scarlet: #dc2626;
+    --safar-accent-silver: #d4d4d8;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--safar-bg-void);
+    color: #f9fafb;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  html.theme-contrast body {
+    background-color: #050507;
+  }
+
+  ::-webkit-scrollbar {
+    width: 7px;
+    height: 7px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: #090a0d;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: #27272a;
+    border-radius: 9999px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: #3f3f46;
+  }
+}
+
+@keyframes safar-shine {
+  0% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: -100% 50%;
+  }
+}
+
+@keyframes safar-star-movement-bottom {
+  0% {
+    transform: translate(0%, 0%);
+    opacity: 1;
+  }
+  100% {
+    transform: translate(-100%, 0%);
+    opacity: 0;
+  }
+}
+
+@keyframes safar-star-movement-top {
+  0% {
+    transform: translate(0%, 0%);
+    opacity: 1;
+  }
+  100% {
+    transform: translate(100%, 0%);
+    opacity: 0;
+  }
+}
+
+@keyframes safar-aurora-drift {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(2.5%, -2%, 0) scale(1.06);
+  }
+}
+
+@layer components {
+  .safar-grid-bg {
+    background-image:
+      linear-gradient(to right, rgba(161, 161, 170, 0.055) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(161, 161, 170, 0.055) 1px, transparent 1px);
+    background-size: 40px 40px;
+  }
+
+  .glass-card {
+    background: linear-gradient(180deg, rgba(28, 31, 39, 0.78) 0%, rgba(16, 18, 23, 0.92) 100%);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(161, 161, 170, 0.16);
+    box-shadow:
+      inset 0 1px 0 rgba(255, 255, 255, 0.05),
+      0 18px 40px -24px rgba(0, 0, 0, 0.9);
+    @apply rounded-2xl transition-colors duration-200;
+  }
+
+  .glass-panel {
+    background: rgba(16, 18, 23, 0.86);
+    backdrop-filter: blur(24px);
+    -webkit-backdrop-filter: blur(24px);
+    border: 1px solid rgba(161, 161, 170, 0.14);
+    @apply rounded-2xl;
+  }
+
+  .glow-border {
+    box-shadow:
+      inset 0 1px 0 rgba(255, 255, 255, 0.07),
+      0 0 0 1px rgba(239, 68, 68, 0.3),
+      0 20px 50px -18px rgba(239, 68, 68, 0.2),
+      0 12px 36px -16px rgba(0, 0, 0, 0.7);
+  }
+
+  .gradient-text {
+    @apply bg-gradient-to-r from-[#F87171] via-[#EF4444] to-[#E5E7EB] bg-clip-text text-transparent;
+  }
+
+  .btn-primary {
+    background: linear-gradient(135deg, #ef4444 0%, #dc2626 55%, #b91c1c 100%);
+    box-shadow:
+      inset 0 1px 0 rgba(255, 255, 255, 0.2),
+      0 8px 24px -6px rgba(239, 68, 68, 0.48);
+    @apply inline-flex items-center justify-center gap-2 rounded-xl px-5 py-2.5 text-sm font-semibold text-white transition-all duration-200 hover:brightness-110 active:scale-[0.98] disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+
+  .btn-secondary {
+    background: rgba(28, 31, 39, 0.8);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.05);
+    @apply inline-flex items-center justify-center gap-2 rounded-xl border border-zinc-400/20 px-4 py-2.5 text-sm font-medium text-[#F9FAFB] transition-all duration-200 hover:border-[#EF4444]/50 hover:bg-[#262A34] active:scale-[0.98] disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+
+  .shiny-text {
+    background: linear-gradient(
+      120deg,
+      rgba(212, 212, 216, 0.7) 40%,
+      rgba(255, 255, 255, 1) 50%,
+      rgba(248, 113, 113, 0.9) 60%
+    );
+    background-size: 220% 100%;
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    animation: safar-shine 5s linear infinite;
+  }
+}

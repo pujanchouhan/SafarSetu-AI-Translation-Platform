@@ -1,0 +1,176 @@
+English,Target_Language,Category
+Hello,ਸਤ ਸ੍ਰੀ ਅਕਾਲ,Greetings
+Hello how are you?,ਸਤ ਸ੍ਰੀ ਅਕਾਲ ਤੁਸੀਂ ਕਿਵੇਂ ਹੋ?,Greetings
+I am fine thank you.,ਮੈਂ ਠੀਕ ਹਾਂ ਧੰਨਵਾਦ।,Greetings
+Good morning,ਸ਼ੁਭ ਸਵੇਰ,Greetings
+Good night,ਸ਼ੁਭ ਰਾਤ,Greetings
+Nice to meet you.,ਤੁਹਾਨੂੰ ਮਿਲ ਕੇ ਵਧੀਆ ਲੱਗਿਆ।,Greetings
+What is your name?,ਤੁਹਾਡਾ ਨਾਮ ਕੀ ਹੈ?,Greetings
+My name is Aman.,ਮੇਰਾ ਨਾਮ ਅਮਨ ਹੈ।,Greetings
+Where are you from?,ਤੁਸੀਂ ਕਿੱਥੋਂ ਦੇ ਹੋ?,Greetings
+I am from Punjab.,ਮੈਂ ਪੰਜਾਬ ਤੋਂ ਹਾਂ।,Greetings
+Thank you very much.,ਤੁਹਾਡਾ ਬਹੁਤ ਧੰਨਵਾਦ।,Greetings
+Excuse me please.,ਮਾਫ਼ ਕਰਨਾ ਜੀ।,Greetings
+I am sorry.,ਮੈਨੂੰ ਅਫ਼ਸੋਸ ਹੈ।,Greetings
+Do you speak English?,ਕੀ ਤੁਸੀਂ ਅੰਗਰੇਜ਼ੀ ਬੋਲਦੇ ਹੋ?,Greetings
+I do not understand.,ਮੈਨੂੰ ਸਮਝ ਨਹੀਂ ਆਇਆ।,Greetings
+Please speak slowly.,ਕਿਰਪਾ ਕਰਕੇ ਹੌਲੀ ਬੋਲੋ।,Greetings
+Please help me.,ਕਿਰਪਾ ਕਰਕੇ ਮੇਰੀ ਮਦਦ ਕਰੋ।,Greetings
+Have a safe journey.,ਤੁਹਾਡਾ ਸਫ਼ਰ ਸੁਰੱਖਿਅਤ ਹੋਵੇ।,Greetings
+Where is the railway station?,ਰੇਲਵੇ ਸਟੇਸ਼ਨ ਕਿੱਥੇ ਹੈ?,Directions
+Where is the bus stand?,ਬੱਸ ਅੱਡਾ ਕਿੱਥੇ ਹੈ?,Directions
+Where is the nearest hospital?,ਸਭ ਤੋਂ ਨੇੜਲਾ ਹਸਪਤਾਲ ਕਿੱਥੇ ਹੈ?,Directions
+Where is the police station?,ਪੁਲਿਸ ਥਾਣਾ ਕਿੱਥੇ ਹੈ?,Directions
+Where is the airport?,ਹਵਾਈ ਅੱਡਾ ਕਿੱਥੇ ਹੈ?,Directions
+Where is the market?,ਬਾਜ਼ਾਰ ਕਿੱਥੇ ਹੈ?,Directions
+Where is the nearest pharmacy?,ਸਭ ਤੋਂ ਨੇੜਲੀ ਦਵਾਈਆਂ ਦੀ ਦੁਕਾਨ ਕਿੱਥੇ ਹੈ?,Directions
+Where is the nearest ATM?,ਸਭ ਤੋਂ ਨੇੜਲਾ ਏਟੀਐਮ ਕਿੱਥੇ ਹੈ?,Directions
+Where is the washroom?,ਬਾਥਰੂਮ ਕਿੱਥੇ ਹੈ?,Directions
+How far is the railway station?,ਰੇਲਵੇ ਸਟੇਸ਼ਨ ਕਿੰਨੀ ਦੂਰ ਹੈ?,Directions
+How far is the airport?,ਹਵਾਈ ਅੱਡਾ ਕਿੰਨੀ ਦੂਰ ਹੈ?,Directions
+Go straight ahead.,ਸਿੱਧੇ ਅੱਗੇ ਜਾਓ।,Directions
+Turn left here.,ਇੱਥੋਂ ਖੱਬੇ ਮੁੜੋ।,Directions
+Turn right here.,ਇੱਥੋਂ ਸੱਜੇ ਮੁੜੋ।,Directions
+Turn left at the corner.,ਮੋੜ ਤੋਂ ਖੱਬੇ ਮੁੜੋ।,Directions
+Turn right at the corner.,ਮੋੜ ਤੋਂ ਸੱਜੇ ਮੁੜੋ।,Directions
+Is it near here?,ਕੀ ਇਹ ਇੱਥੋਂ ਨੇੜੇ ਹੈ?,Directions
+Is it far from here?,ਕੀ ਇਹ ਇੱਥੋਂ ਦੂਰ ਹੈ?,Directions
+I am lost please help me.,ਮੈਂ ਰਸਤਾ ਭੁੱਲ ਗਿਆ ਹਾਂ ਕਿਰਪਾ ਕਰਕੇ ਮਦਦ ਕਰੋ।,Directions
+Can you show me the way?,ਕੀ ਤੁਸੀਂ ਮੈਨੂੰ ਰਸਤਾ ਦੱਸ ਸਕਦੇ ਹੋ?,Directions
+How much is the taxi fare?,ਟੈਕਸੀ ਦਾ ਕਿਰਾਇਆ ਕਿੰਨਾ ਹੈ?,Transportation
+How much is the auto fare?,ਆਟੋ ਦਾ ਕਿਰਾਇਆ ਕਿੰਨਾ ਹੈ?,Transportation
+Please take me to the station.,ਕਿਰਪਾ ਕਰਕੇ ਮੈਨੂੰ ਸਟੇਸ਼ਨ ਲੈ ਚੱਲੋ।,Transportation
+Please take me to the airport.,ਕਿਰਪਾ ਕਰਕੇ ਮੈਨੂੰ ਹਵਾਈ ਅੱਡੇ ਲੈ ਚੱਲੋ।,Transportation
+Please take me to this address.,ਕਿਰਪਾ ਕਰਕੇ ਮੈਨੂੰ ਇਸ ਪਤੇ 'ਤੇ ਲੈ ਚੱਲੋ।,Transportation
+Please take me to the hotel.,ਕਿਰਪਾ ਕਰਕੇ ਮੈਨੂੰ ਹੋਟਲ ਲੈ ਚੱਲੋ।,Transportation
+Stop the car here please.,ਕਿਰਪਾ ਕਰਕੇ ਗੱਡੀ ਇੱਥੇ ਰੋਕੋ।,Transportation
+When does the next train leave?,ਅਗਲੀ ਗੱਡੀ ਕਦੋਂ ਚੱਲੇਗੀ?,Transportation
+When does the next bus arrive?,ਅਗਲੀ ਬੱਸ ਕਦੋਂ ਆਵੇਗੀ?,Transportation
+Where is the ticket counter?,ਟਿਕਟ ਕਾਊਂਟਰ ਕਿੱਥੇ ਹੈ?,Transportation
+I want one ticket to Amritsar.,ਮੈਨੂੰ ਅੰਮ੍ਰਿਤਸਰ ਦੀ ਇੱਕ ਟਿਕਟ ਚਾਹੀਦੀ ਹੈ।,Transportation
+How much does one ticket cost?,ਇੱਕ ਟਿਕਟ ਦੀ ਕੀਮਤ ਕਿੰਨੀ ਹੈ?,Transportation
+Is this seat empty?,ਕੀ ਇਹ ਸੀਟ ਖਾਲੀ ਹੈ?,Transportation
+Is the train on time?,ਕੀ ਗੱਡੀ ਸਮੇਂ ਸਿਰ ਹੈ?,Transportation
+Please drive slowly.,ਕਿਰਪਾ ਕਰਕੇ ਗੱਡੀ ਹੌਲੀ ਚਲਾਓ।,Transportation
+I missed my train.,ਮੇਰੀ ਗੱਡੀ ਨਿਕਲ ਗਈ ਹੈ।,Transportation
+I missed my bus.,ਮੇਰੀ ਬੱਸ ਨਿਕਲ ਗਈ ਹੈ।,Transportation
+Where can I find a taxi?,ਮੈਨੂੰ ਟੈਕਸੀ ਕਿੱਥੋਂ ਮਿਲ ਸਕਦੀ ਹੈ?,Transportation
+I have a hotel reservation.,ਮੇਰੀ ਹੋਟਲ ਵਿੱਚ ਬੁਕਿੰਗ ਹੈ।,Hotels
+Do you have a room available?,ਕੀ ਤੁਹਾਡੇ ਕੋਲ ਕੋਈ ਕਮਰਾ ਖਾਲੀ ਹੈ?,Hotels
+Do you have a room for tonight?,ਕੀ ਅੱਜ ਰਾਤ ਲਈ ਕਮਰਾ ਖਾਲੀ ਹੈ?,Hotels
+I want a single room.,ਮੈਨੂੰ ਇੱਕ ਸਿੰਗਲ ਕਮਰਾ ਚਾਹੀਦਾ ਹੈ।,Hotels
+What is the price per night?,ਇੱਕ ਰਾਤ ਦਾ ਕਿਰਾਇਆ ਕਿੰਨਾ ਹੈ?,Hotels
+Please give me the room key.,ਕਿਰਪਾ ਕਰਕੇ ਮੈਨੂੰ ਕਮਰੇ ਦੀ ਚਾਬੀ ਦਿਓ।,Hotels
+I locked my key inside the room.,ਮੇਰੀ ਚਾਬੀ ਕਮਰੇ ਦੇ ਅੰਦਰ ਰਹਿ ਗਈ ਹੈ।,Hotels
+What is the Wi-Fi password?,ਵਾਈ-ਫਾਈ ਦਾ ਪਾਸਵਰਡ ਕੀ ਹੈ?,Hotels
+The Wi-Fi is not working.,ਵਾਈ-ਫਾਈ ਕੰਮ ਨਹੀਂ ਕਰ ਰਿਹਾ ਹੈ।,Hotels
+There is no hot water.,ਗਰਮ ਪਾਣੀ ਨਹੀਂ ਆ ਰਿਹਾ ਹੈ।,Hotels
+Please clean my room.,ਕਿਰਪਾ ਕਰਕੇ ਮੇਰਾ ਕਮਰਾ ਸਾਫ਼ ਕਰਵਾ ਦਿਓ।,Hotels
+Please bring an extra blanket.,ਕਿਰਪਾ ਕਰਕੇ ਇੱਕ ਵਾਧੂ ਕੰਬਲ ਲੈ ਆਓ।,Hotels
+What time is check-out?,ਚੈੱਕ-ਆਊਟ ਦਾ ਸਮਾਂ ਕੀ ਹੈ?,Hotels
+I want to pay in cash.,ਮੈਂ ਨਕਦ ਭੁਗਤਾਨ ਕਰਨਾ ਚਾਹੁੰਦਾ ਹਾਂ।,Hotels
+Please give me my bill.,ਕਿਰਪਾ ਕਰਕੇ ਮੈਨੂੰ ਮੇਰਾ ਬਿੱਲ ਦਿਓ।,Hotels
+I am very hungry.,ਮੈਨੂੰ ਬਹੁਤ ਭੁੱਖ ਲੱਗੀ ਹੈ।,Restaurants
+I am thirsty.,ਮੈਨੂੰ ਪਿਆਸ ਲੱਗੀ ਹੈ।,Restaurants
+Please give me drinking water.,ਕਿਰਪਾ ਕਰਕੇ ਮੈਨੂੰ ਪੀਣ ਵਾਲਾ ਪਾਣੀ ਦਿਓ।,Restaurants
+Can I see the menu please?,ਕੀ ਮੈਂ ਮੇਨੂ ਦੇਖ ਸਕਦਾ ਹਾਂ?,Restaurants
+I am vegetarian.,ਮੈਂ ਸ਼ਾਕਾਹਾਰੀ ਹਾਂ।,Restaurants
+Please make it less spicy.,ਕਿਰਪਾ ਕਰਕੇ ਇਸਨੂੰ ਘੱਟ ਤਿੱਖਾ ਬਣਾਓ।,Restaurants
+Please bring hot tea.,ਕਿਰਪਾ ਕਰਕੇ ਗਰਮ ਚਾਹ ਲੈ ਆਓ।,Restaurants
+This food is very delicious.,ਇਹ ਖਾਣਾ ਬਹੁਤ ਸੁਆਦ ਹੈ।,Restaurants
+Please bring the bill.,ਕਿਰਪਾ ਕਰਕੇ ਬਿੱਲ ਲੈ ਆਓ।,Restaurants
+I have a food allergy to nuts.,ਮੈਨੂੰ ਮੇਵਿਆਂ ਤੋਂ ਐਲਰਜੀ ਹੈ।,Restaurants
+Where can I wash my hands?,ਮੈਂ ਆਪਣੇ ਹੱਥ ਕਿੱਥੇ ਧੋ ਸਕਦਾ ਹਾਂ?,Restaurants
+Can I pay with UPI?,ਕੀ ਮੈਂ ਯੂਪੀਆਈ ਨਾਲ ਭੁਗਤਾਨ ਕਰ ਸਕਦਾ ਹਾਂ?,Restaurants
+I need a doctor.,ਮੈਨੂੰ ਡਾਕਟਰ ਦੀ ਲੋੜ ਹੈ।,Medical
+I need a doctor immediately.,ਮੈਨੂੰ ਤੁਰੰਤ ਡਾਕਟਰ ਦੀ ਲੋੜ ਹੈ।,Medical
+Please take me to the hospital.,ਕਿਰਪਾ ਕਰਕੇ ਮੈਨੂੰ ਹਸਪਤਾਲ ਲੈ ਚੱਲੋ।,Medical
+I am not feeling well.,ਮੇਰੀ ਸਿਹਤ ਠੀਕ ਨਹੀਂ ਹੈ।,Medical
+I have a high fever.,ਮੈਨੂੰ ਤੇਜ਼ ਬੁਖਾਰ ਹੈ।,Medical
+I have a severe headache.,ਮੇਰੇ ਸਿਰ ਵਿੱਚ ਤੇਜ਼ ਦਰਦ ਹੈ।,Medical
+I have stomach pain.,ਮੇਰੇ ਪੇਟ ਵਿੱਚ ਦਰਦ ਹੈ।,Medical
+I am having chest pain.,ਮੇਰੀ ਛਾਤੀ ਵਿੱਚ ਦਰਦ ਹੋ ਰਿਹਾ ਹੈ।,Medical
+I cannot breathe properly.,ਮੈਨੂੰ ਠੀਕ ਤਰ੍ਹਾਂ ਸਾਹ ਨਹੀਂ ਆ ਰਿਹਾ।,Medical
+I am allergic to this medicine.,ਮੈਨੂੰ ਇਸ ਦਵਾਈ ਤੋਂ ਐਲਰਜੀ ਹੈ।,Medical
+Please give me pain medicine.,ਕਿਰਪਾ ਕਰਕੇ ਮੈਨੂੰ ਦਰਦ ਦੀ ਦਵਾਈ ਦਿਓ।,Medical
+My child is very sick.,ਮੇਰਾ ਬੱਚਾ ਬਹੁਤ ਬਿਮਾਰ ਹੈ।,Medical
+I need a bandage and antiseptic.,ਮੈਨੂੰ ਪੱਟੀ ਅਤੇ ਐਂਟੀਸੈਪਟਿਕ ਚਾਹੀਦੀ ਹੈ।,Medical
+Call the police.,ਪੁਲਿਸ ਨੂੰ ਬੁਲਾਓ।,Police
+I need police help.,ਮੈਨੂੰ ਪੁਲਿਸ ਦੀ ਮਦਦ ਚਾਹੀਦੀ ਹੈ।,Police
+Someone stole my bag.,ਕਿਸੇ ਨੇ ਮੇਰਾ ਬੈਗ ਚੋਰੀ ਕਰ ਲਿਆ ਹੈ।,Police
+Someone stole my wallet.,ਕਿਸੇ ਨੇ ਮੇਰਾ ਬਟੂਆ ਚੋਰੀ ਕਰ ਲਿਆ ਹੈ।,Police
+Someone stole my phone.,ਕਿਸੇ ਨੇ ਮੇਰਾ ਫ਼ੋਨ ਚੋਰੀ ਕਰ ਲਿਆ ਹੈ।,Police
+Someone stole my passport.,ਕਿਸੇ ਨੇ ਮੇਰਾ ਪਾਸਪੋਰਟ ਚੋਰੀ ਕਰ ਲਿਆ ਹੈ।,Police
+I want to file a complaint.,ਮੈਂ ਸ਼ਿਕਾਇਤ ਦਰਜ ਕਰਵਾਉਣੀ ਚਾਹੁੰਦਾ ਹਾਂ।,Police
+I lost my passport.,ਮੇਰਾ ਪਾਸਪੋਰਟ ਗੁੰਮ ਗਿਆ ਹੈ।,Police
+I do not feel safe here.,ਮੈਂ ਇੱਥੇ ਸੁਰੱਖਿਅਤ ਮਹਿਸੂਸ ਨਹੀਂ ਕਰ ਰਿਹਾ।,Police
+Please contact my embassy.,ਕਿਰਪਾ ਕਰਕੇ ਮੇਰੇ ਦੂਤਾਵਾਸ ਨਾਲ ਸੰਪਰਕ ਕਰੋ।,Police
+Help it is an emergency.,ਬਚਾਓ ਇਹ ਐਮਰਜੈਂਸੀ ਹੈ।,Emergencies
+Call an ambulance right now.,ਹੁਣੇ ਐਂਬੂਲੈਂਸ ਬੁਲਾਓ।,Emergencies
+Call the fire brigade.,ਫਾਇਰ ਬ੍ਰਿਗੇਡ ਨੂੰ ਬੁਲਾਓ।,Emergencies
+There has been a road accident.,ਇੱਥੇ ਸੜਕ ਹਾਦਸਾ ਹੋ ਗਿਆ ਹੈ।,Emergencies
+Someone is badly injured.,ਕੋਈ ਗੰਭੀਰ ਜ਼ਖ਼ਮੀ ਹੈ।,Emergencies
+My friend is missing.,ਮੇਰਾ ਦੋਸਤ ਗੁੰਮ ਗਿਆ ਹੈ।,Emergencies
+My child is missing.,ਮੇਰਾ ਬੱਚਾ ਗੁੰਮ ਗਿਆ ਹੈ।,Emergencies
+Please let me use your phone.,ਕਿਰਪਾ ਕਰਕੇ ਮੈਨੂੰ ਆਪਣਾ ਫ਼ੋਨ ਵਰਤਣ ਦਿਓ।,Emergencies
+I need to call my family urgently.,ਮੈਨੂੰ ਤੁਰੰਤ ਆਪਣੇ ਪਰਿਵਾਰ ਨੂੰ ਫ਼ੋਨ ਕਰਨਾ ਹੈ।,Emergencies
+Stay calm everything will be okay.,ਸ਼ਾਂਤ ਰਹੋ ਸਭ ਠੀਕ ਹੋ ਜਾਵੇਗਾ।,Emergencies
+Where is the emergency exit?,ਐਮਰਜੈਂਸੀ ਨਿਕਾਸ ਕਿੱਥੇ ਹੈ?,Emergencies
+I have no money left.,ਮੇਰੇ ਕੋਲ ਪੈਸੇ ਨਹੀਂ ਬਚੇ ਹਨ।,Emergencies
+How much does this cost?,ਇਸਦੀ ਕੀਮਤ ਕਿੰਨੀ ਹੈ?,Shopping
+That is too expensive.,ਇਹ ਬਹੁਤ ਮਹਿੰਗਾ ਹੈ।,Shopping
+Can you reduce the price?,ਕੀ ਤੁਸੀਂ ਕੀਮਤ ਘੱਟ ਕਰ ਸਕਦੇ ਹੋ?,Shopping
+I want to buy this one.,ਮੈਂ ਇਹ ਖਰੀਦਣਾ ਚਾਹੁੰਦਾ ਹਾਂ।,Shopping
+Do you accept digital payment?,ਕੀ ਤੁਸੀਂ ਡਿਜੀਟਲ ਭੁਗਤਾਨ ਲੈਂਦੇ ਹੋ?,Shopping
+Please give me a carry bag.,ਕਿਰਪਾ ਕਰਕੇ ਮੈਨੂੰ ਇੱਕ ਥੈਲਾ ਦਿਓ।,Shopping
+Where is the grocery store?,ਕਰਿਆਨੇ ਦੀ ਦੁਕਾਨ ਕਿੱਥੇ ਹੈ?,Shopping
+Where can I buy a SIM card?,ਮੈਂ ਸਿਮ ਕਾਰਡ ਕਿੱਥੋਂ ਖਰੀਦ ਸਕਦਾ ਹਾਂ?,Shopping
+What time does the market open?,ਬਾਜ਼ਾਰ ਕਿੰਨੇ ਵਜੇ ਖੁੱਲ੍ਹਦਾ ਹੈ?,Shopping
+What time is it right now?,ਹੁਣੇ ਕਿੰਨੇ ਵਜੇ ਹਨ?,General communication
+I need to charge my phone.,ਮੈਨੂੰ ਆਪਣਾ ਫ਼ੋਨ ਚਾਰਜ ਕਰਨਾ ਹੈ।,General communication
+Is there free Wi-Fi here?,ਕੀ ਇੱਥੇ ਮੁਫ਼ਤ ਵਾਈ-ਫਾਈ ਹੈ?,General communication
+Can you write it down?,ਕੀ ਤੁਸੀਂ ਇਹ ਲਿਖ ਸਕਦੇ ਹੋ?,General communication
+Wait here for me.,ਇੱਥੇ ਮੇਰਾ ਇੰਤਜ਼ਾਰ ਕਰੋ।,General communication
+I will come back soon.,ਮੈਂ ਜਲਦੀ ਵਾਪਸ ਆਵਾਂਗਾ।,General communication
+Where do you work?,ਤੁਸੀਂ ਕਿੱਥੇ ਕੰਮ ਕਰਦੇ ਹੋ?,General communication
+I need to send money home.,ਮੈਨੂੰ ਘਰ ਪੈਸੇ ਭੇਜਣੇ ਹਨ।,General communication
+Can you help me fill this form?,ਕੀ ਤੁਸੀਂ ਇਹ ਫ਼ਾਰਮ ਭਰਨ ਵਿੱਚ ਮਦਦ ਕਰ ਸਕਦੇ ਹੋ?,General communication
+Everything is clear now.,ਹੁਣ ਸਭ ਕੁਝ ਸਾਫ਼ ਹੈ।,General communication
+Do not worry about it.,ਇਸਦੀ ਚਿੰਤਾ ਨਾ ਕਰੋ।,General communication
+Let us go together.,ਆਓ ਇਕੱਠੇ ਚੱਲੀਏ।,General communication
+"Hello, how are you?","ਸਤ ਸ੍ਰੀ ਅਕਾਲ, ਤੁਸੀਂ ਕਿਵੇਂ ਹੋ?",Greetings
+Thank you very much,ਤੁਹਾਡਾ ਬਹੁਤ ਧੰਨਵਾਦ,Greetings
+Please help me,ਕਿਰਪਾ ਕਰਕੇ ਮੇਰੀ ਮਦਦ ਕਰੋ,Greetings
+Excuse me,ਮਾਫ਼ ਕਰਨਾ,Greetings
+I do not understand,ਮੈਨੂੰ ਸਮਝ ਨਹੀਂ ਆਇਆ,Greetings
+Nice to meet you,ਤੁਹਾਨੂੰ ਮਿਲ ਕੇ ਵਧੀਆ ਲੱਗਿਆ,Greetings
+Go straight ahead,ਸਿੱਧੇ ਅੱਗੇ ਜਾਓ,Directions
+Turn left at the next corner,ਅਗਲੇ ਮੋੜ ਤੋਂ ਖੱਬੇ ਮੁੜੋ,Directions
+Turn right here,ਇੱਥੋਂ ਸੱਜੇ ਮੁੜੋ,Directions
+"I am lost, please show me the way","ਮੈਂ ਰਸਤਾ ਭੁੱਲ ਗਿਆ ਹਾਂ, ਕਿਰਪਾ ਕਰਕੇ ਰਸਤਾ ਦੱਸੋ",Directions
+Please take me to this address,ਕਿਰਪਾ ਕਰਕੇ ਮੈਨੂੰ ਇਸ ਪਤੇ 'ਤੇ ਲੈ ਚੱਲੋ,Transportation
+Stop the vehicle here please,ਕਿਰਪਾ ਕਰਕੇ ਗੱਡੀ ਇੱਥੇ ਰੋਕੋ,Transportation
+"I missed my train, where is the ticket counter?","ਮੇਰੀ ਗੱਡੀ ਨਿਕਲ ਗਈ ਹੈ, ਟਿਕਟ ਕਾਊਂਟਰ ਕਿੱਥੇ ਹੈ?",Transportation
+I have a hotel reservation,ਮੇਰੀ ਹੋਟਲ ਵਿੱਚ ਬੁਕਿੰਗ ਹੈ,Hotels
+Do you have a room available tonight?,ਕੀ ਅੱਜ ਰਾਤ ਲਈ ਕਮਰਾ ਖਾਲੀ ਹੈ?,Hotels
+I locked my key inside the room,ਮੇਰੀ ਚਾਬੀ ਕਮਰੇ ਦੇ ਅੰਦਰ ਰਹਿ ਗਈ ਹੈ,Hotels
+Please give me drinking water,ਕਿਰਪਾ ਕਰਕੇ ਮੈਨੂੰ ਪੀਣ ਵਾਲਾ ਪਾਣੀ ਦਿਓ,Restaurants
+I am vegetarian,ਮੈਂ ਸ਼ਾਕਾਹਾਰੀ ਹਾਂ,Restaurants
+Please make it less spicy,ਕਿਰਪਾ ਕਰਕੇ ਇਸਨੂੰ ਘੱਟ ਤਿੱਖਾ ਬਣਾਓ,Restaurants
+Please bring the bill,ਕਿਰਪਾ ਕਰਕੇ ਬਿੱਲ ਲੈ ਆਓ,Restaurants
+I have a food allergy to nuts,ਮੈਨੂੰ ਮੇਵਿਆਂ ਤੋਂ ਐਲਰਜੀ ਹੈ,Restaurants
+I need a doctor immediately,ਮੈਨੂੰ ਤੁਰੰਤ ਡਾਕਟਰ ਦੀ ਲੋੜ ਹੈ,Medical
+Please take me to the hospital,ਕਿਰਪਾ ਕਰਕੇ ਮੈਨੂੰ ਹਸਪਤਾਲ ਲੈ ਚੱਲੋ,Medical
+I am having chest pain,ਮੇਰੀ ਛਾਤੀ ਵਿੱਚ ਦਰਦ ਹੋ ਰਿਹਾ ਹੈ,Medical
+I am allergic to this medicine,ਮੈਨੂੰ ਇਸ ਦਵਾਈ ਤੋਂ ਐਲਰਜੀ ਹੈ,Medical
+I cannot breathe properly,ਮੈਨੂੰ ਠੀਕ ਤਰ੍ਹਾਂ ਸਾਹ ਨਹੀਂ ਆ ਰਿਹਾ,Medical
+Call an ambulance right now,ਹੁਣੇ ਐਂਬੂਲੈਂਸ ਬੁਲਾਓ,Emergencies
+Call the police,ਪੁਲਿਸ ਨੂੰ ਬੁਲਾਓ,Emergencies
+Help! It is an emergency,ਬਚਾਓ! ਇਹ ਐਮਰਜੈਂਸੀ ਹੈ,Emergencies
+Someone stole my bag and passport,ਕਿਸੇ ਨੇ ਮੇਰਾ ਬੈਗ ਅਤੇ ਪਾਸਪੋਰਟ ਚੋਰੀ ਕਰ ਲਿਆ ਹੈ,Emergencies
+Where is the nearest police station?,ਸਭ ਤੋਂ ਨੇੜਲਾ ਪੁਲਿਸ ਥਾਣਾ ਕਿੱਥੇ ਹੈ?,Emergencies
+There has been a road accident,ਇੱਥੇ ਸੜਕ ਹਾਦਸਾ ਹੋ ਗਿਆ ਹੈ,Emergencies
+"My friend is missing, please help us find them","ਮੇਰਾ ਦੋਸਤ ਗੁੰਮ ਗਿਆ ਹੈ, ਕਿਰਪਾ ਕਰਕੇ ਲੱਭਣ ਵਿੱਚ ਮਦਦ ਕਰੋ",Emergencies
+Please let me use your phone to call my family,ਕਿਰਪਾ ਕਰਕੇ ਮੈਨੂੰ ਆਪਣੇ ਪਰਿਵਾਰ ਨੂੰ ਫ਼ੋਨ ਕਰਨ ਲਈ ਆਪਣਾ ਫ਼ੋਨ ਦਿਓ,Emergencies
+Do you accept digital payment or UPI?,ਕੀ ਤੁਸੀਂ ਡਿਜੀਟਲ ਭੁਗਤਾਨ ਜਾਂ ਯੂਪੀਆਈ ਲੈਂਦੇ ਹੋ?,Shopping
+Can you reduce the price a little?,ਕੀ ਤੁਸੀਂ ਕੀਮਤ ਥੋੜ੍ਹੀ ਘੱਟ ਕਰ ਸਕਦੇ ਹੋ?,Shopping

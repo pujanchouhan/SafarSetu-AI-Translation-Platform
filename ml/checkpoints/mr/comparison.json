@@ -1,0 +1,22 @@
+{
+  "language": "mr",
+  "models": {
+    "bahdanau": {
+      "corpus_bleu": 1.01,
+      "bleu_1": 20.15,
+      "bleu_2": 1.01,
+      "test_samples": 75,
+      "best_train_loss": 6.596,
+      "best_val_loss": 6.0011,
+      "epochs_completed": 13,
+      "best_epoch": 1,
+      "embedding_dim": 128,
+      "encoder_units": 192,
+      "decoder_units": 192,
+      "batch_size": 32,
+      "learning_rate": 0.0015,
+      "total_parameters": 1629472,
+      "training_seconds": 43.79
+    }
+  }
+}
